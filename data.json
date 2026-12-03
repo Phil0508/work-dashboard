@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 05:48:03 KST",
+  "last_updated": "2026-12-04 06:04:03 KST",
   "generated_by": "refresh_data.py",
   "desi": {
-    "total_views": 5376,
+    "total_views": 5382,
     "video_count": 13,
     "top": [
       {
@@ -21,7 +21,7 @@
     "status": "ok"
   },
   "korean": {
-    "total_views": 342063,
+    "total_views": 341887,
     "video_count": 237,
     "top": [
       {
@@ -248,12 +248,12 @@
     "desi_kst": {
       "time": "11:30",
       "date": "2026-12-04",
-      "in_minutes": 341
+      "in_minutes": 325
     },
     "korean": {
       "time": "08:00",
       "date": "2026-12-04",
-      "in_minutes": 131
+      "in_minutes": 115
     }
   },
   "today": "2026-12-04"
