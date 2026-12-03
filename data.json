@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 05:01:29 KST",
+  "last_updated": "2026-12-04 05:15:50 KST",
   "generated_by": "refresh_data.py",
   "desi": {
     "total_views": 5343,
@@ -18,7 +18,7 @@
         "views": 721
       }
     ],
-    "status": "ok"
+    "status": "stale"
   },
   "korean": {
     "total_views": 340422,
@@ -37,127 +37,21 @@
         "views": 7600
       }
     ],
-    "status": "ok"
+    "status": "stale"
   },
   "episodes": {
-    "today": [
-      {
-        "id": "in12",
-        "channel": "desi",
-        "time": "00:26",
-        "date": "2026-12-04",
-        "title": "Ashwin to Gambhir: Why Drag Patriotism In?",
-        "url": "https://youtube.com/shorts/eZKu5Fw5dI8"
-      },
-      {
-        "id": "in13",
-        "channel": "desi",
-        "time": "02:08",
-        "date": "2026-12-04",
-        "title": "Ashwin: Stokes Is a 'Worse Gamble' for CSK",
-        "url": "https://youtube.com/shorts/DBS3chWkWZU"
-      }
-    ],
-    "yesterday": [
-      {
-        "id": "in08",
-        "channel": "desi",
-        "time": "00:22",
-        "date": "2026-12-03",
-        "title": "Hardik Ruled Out: 'He Only Wants IPL'",
-        "url": "https://youtube.com/shorts/6RX_8YvHO3g"
-      },
-      {
-        "id": "in09",
-        "channel": "desi",
-        "time": "01:57",
-        "date": "2026-12-03",
-        "title": "De Villiers: Vaibhav Is 2027 Game-Changer",
-        "url": "https://youtube.com/shorts/3nk4E-ztnQc"
-      },
-      {
-        "id": "EP241",
-        "channel": "korean",
-        "time": "08:45",
-        "date": "2026-12-03",
-        "title": "넷플릭스만 봐도 BBC 수신료 내라는 영국 근황",
-        "url": "https://www.youtube.com/shorts/TtD5fHh3Wdo"
-      },
-      {
-        "id": "EP242",
-        "channel": "korean",
-        "time": "11:10",
-        "date": "2026-12-03",
-        "title": "AI 노래가 인기가요 1위 차지한 근황",
-        "url": "https://youtube.com/shorts/AFV7LCoMzWk"
-      },
-      {
-        "id": "in10",
-        "channel": "desi",
-        "time": "12:36",
-        "date": "2026-12-03",
-        "title": "Abhishek's 140: 38-Ball Hundred Stuns Mumbai",
-        "url": "https://www.youtube.com/shorts/Ksy-h6BKo6g"
-      },
-      {
-        "id": "EP243",
-        "channel": "korean",
-        "time": "13:40",
-        "date": "2026-12-03",
-        "title": "이경규 영상에 일본인 아내가 직접 댓글 단 근황",
-        "url": "https://youtube.com/shorts/rgqY6u1mDMw"
-      },
-      {
-        "id": "EP244",
-        "channel": "korean",
-        "time": "15:42",
-        "date": "2026-12-03",
-        "title": "엔화 161엔대 박살, 원엔 19년 만에 최저 찍은 근황",
-        "url": "https://youtube.com/shorts/MGwTcSW8jtI"
-      },
-      {
-        "id": "EP245",
-        "channel": "korean",
-        "time": "17:45",
-        "date": "2026-12-03",
-        "title": "김세의 6개월 만에 보석, 유튜브 금지 조건 근황",
-        "url": "https://youtube.com/shorts/tDDXXIGWNQc"
-      },
-      {
-        "id": "in11",
-        "channel": "desi",
-        "time": "18:45",
-        "date": "2026-12-03",
-        "title": "Jitesh's 22-Ball 57* Seals 224 Chase",
-        "url": "https://youtube.com/shorts/vbG-L-voZqE"
-      },
-      {
-        "id": "EP246",
-        "channel": "korean",
-        "time": "20:35",
-        "date": "2026-12-03",
-        "title": "흉기 든 범인 앞에 진검 들고 막아선 검도 유단자 근황",
-        "url": "https://youtube.com/shorts/OpMSh5Cj7ZA"
-      },
-      {
-        "id": "EP247",
-        "channel": "korean",
-        "time": "23:09",
-        "date": "2026-12-03",
-        "title": "워잭밈에 가르마 더하고 상표 출원한 유튜버 근황",
-        "url": "https://youtube.com/shorts/T5vCbAEYbX4"
-      }
-    ]
+    "today": [],
+    "yesterday": []
   },
   "today_counts": {
     "korean": 0,
-    "desi": 2,
-    "total": 2
+    "desi": 0,
+    "total": 0
   },
   "yesterday_counts": {
-    "korean": 7,
-    "desi": 4,
-    "total": 11
+    "korean": 0,
+    "desi": 0,
+    "total": 0
   },
   "deadlines": [
     {
@@ -248,12 +142,12 @@
     "desi_kst": {
       "time": "11:30",
       "date": "2026-12-04",
-      "in_minutes": 388
+      "in_minutes": 374
     },
     "korean": {
       "time": "08:00",
       "date": "2026-12-04",
-      "in_minutes": 178
+      "in_minutes": 164
     }
   },
   "today": "2026-12-04"
