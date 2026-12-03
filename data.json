@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 05:16:32 KST",
+  "last_updated": "2026-12-04 05:32:03 KST",
   "generated_by": "refresh_data.py",
   "desi": {
-    "total_views": 5348,
+    "total_views": 5330,
     "video_count": 13,
     "top": [
       {
@@ -248,12 +248,12 @@
     "desi_kst": {
       "time": "11:30",
       "date": "2026-12-04",
-      "in_minutes": 373
+      "in_minutes": 357
     },
     "korean": {
       "time": "08:00",
       "date": "2026-12-04",
-      "in_minutes": 163
+      "in_minutes": 147
     }
   },
   "today": "2026-12-04"
