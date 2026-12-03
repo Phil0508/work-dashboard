@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>작업 대시보드 — 실시간</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #e9edf4;
+    --card: #ffffff;
+    --ink: #1c2333;
+    --muted: #7a8499;
+    --line: #e6eaf1;
+    --accent: #7c5cff;
+    --teal: #2dd4bf;
+    --amber: #f59e0b;
+    --red: #ef4444;
+    --green: #22c55e;
+    --rail: #1e293b;
+    --radius: 22px;
+    --shadow: 0 8px 28px rgba(30, 41, 59, .08);
+  }
+  body {
+    font-family: -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: linear-gradient(160deg, #eef1f7 0%, #e2e8f2 55%, #dde6f3 100%);
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+  }
+  /* left icon rail */
+  .rail {
+    width: 64px; flex: 0 0 64px; background: var(--rail);
+    display: flex; flex-direction: column; align-items: center;
+    padding: 18px 0; gap: 8px; position: sticky; top: 0; height: 100vh;
+  }
+  .rail .logo {
+    width: 38px; height: 38px; border-radius: 12px; background: var(--accent);
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 19px; margin-bottom: 10px;
+  }
+  .rail button {
+    width: 42px; height: 42px; border: none; border-radius: 13px;
+    background: transparent; color: #94a3b8; font-size: 19px; cursor: pointer;
+  }
+  .rail button.active { background: #334155; color: #fff; }
+  .rail .spacer { flex: 1; }
+  .live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green);
+    box-shadow: 0 0 0 4px rgba(34,197,94,.18); }
+  /* main */
+  main { flex: 1; padding: 26px 30px 40px; max-width: 1180px; margin: 0 auto; width: 100%; }
+  header { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  h1 { font-size: 30px; font-weight: 800; letter-spacing: -.5px; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .updated {
+    margin-left: auto; font-size: 12.5px; color: var(--muted);
+    background: #fff; border: 1px solid var(--line); border-radius: 999px;
+    padding: 7px 13px; display: flex; align-items: center; gap: 7px;
+  }
+  .pills { display: flex; gap: 10px; margin: 18px 0 20px; flex-wrap: wrap; }
+  .pill {
+    border-radius: 999px; padding: 10px 18px; font-size: 14px; font-weight: 700;
+    background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow);
+  }
+  .pill.hot { background: #fff7e6; border-color: #fde68a; color: #92400e; }
+  .pill b { font-size: 16px; }
+  /* stat cards */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .card {
+    background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 20px 22px;
+  }
+  .card h3 { font-size: 13.5px; color: var(--muted); font-weight: 600; display: flex; justify-content: space-between; }
+  .big { font-size: 40px; font-weight: 800; letter-spacing: -1px; margin: 8px 0 2px; }
+  .big small { font-size: 16px; font-weight: 600; color: var(--muted); }
+  .card .note { font-size: 13px; color: var(--teal); font-weight: 700; }
+  .card .note.warn { color: var(--amber); }
+  .card .note.dim { color: var(--muted); font-weight: 500; }
+  /* grid */
+  .grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 16px; margin-top: 16px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+  .card h2 { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+  .card .desc { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+  .ep { display: flex; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); align-items: baseline; }
+  .ep:first-of-type { border-top: none; }
+  .ep .t { color: var(--muted); font-size: 12.5px; width: 44px; flex: 0 0 44px; }
+  .ep a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14.5px; }
+  .ep a:hover { color: var(--accent); }
+  .ep .ch { font-size: 11.5px; border-radius: 999px; padding: 2px 8px; font-weight: 700; }
+  .ch.k { background: #ede9fe; color: #6d28d9; }
+  .ch.d { background: #ccfbf1; color: #0f766e; }
+  .empty { color: var(--muted); font-size: 14px; padding: 12px 0; }
+  /* donut */
+  .donut-wrap { display: flex; align-items: center; gap: 18px; }
+  .legend { font-size: 13.5px; line-height: 1.9; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 7px; }
+  /* bars */
+  .bar-row { margin: 10px 0; }
+  .bar-row .lbl { display: flex; justify-content: space-between; font-size: 13.5px; margin-bottom: 5px; }
+  .bar-row .lbl b { font-weight: 700; }
+  .bar { height: 10px; background: #eef1f6; border-radius: 999px; overflow: hidden; }
+  .bar > div { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), #a78bfa); }
+  .bar.teal > div { background: linear-gradient(90deg, var(--teal), #5eead4); }
+  /* clock + calendar */
+  .clock-card { display: flex; gap: 20px; align-items: center; }
+  .clock { width: 128px; height: 128px; flex: 0 0 128px; }
+  .clock-face { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+  .clock text { font-size: 9px; fill: #94a3b8; }
+  .hand { stroke: #1c2333; stroke-linecap: round; }
+  .hand.s { stroke: var(--red); stroke-width: 1.2; }
+  .clock-now { font-size: 30px; font-weight: 800; }
+  .clock-date { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .cal { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .cal table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: center; }
+  .cal th { color: var(--muted); font-weight: 600; padding: 4px 0; }
+  .cal td { padding: 6px 0; border-radius: 8px; position: relative; }
+  .cal td.today { background: var(--accent); color: #fff; font-weight: 800; }
+  .cal td.mark::after { content: ""; position: absolute; left: 50%; bottom: 1px;
+    transform: translateX(-50%); width: 5px; height: 5px; border-radius: 50%; background: var(--amber); }
+  .cal td.today.mark::after { background: #fff; }
+  /* todos */
+  .todo { display: flex; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); cursor: pointer; }
+  .todo:first-of-type { border-top: none; }
+  .todo .box { width: 20px; height: 20px; border-radius: 6px; border: 2px solid #cbd5e1; flex: 0 0 20px;
+    display: flex; align-items: center; justify-content: center; font-size: 13px; color: #fff; }
+  .todo.done .box { background: var(--green); border-color: var(--green); }
+  .todo.done .txt { text-decoration: line-through; color: var(--muted); }
+  .todo .txt { font-size: 14.5px; font-weight: 600; }
+  .todo .due { margin-left: auto; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  /* deadlines */
+  .dl { display: flex; gap: 10px; align-items: baseline; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+  .dl:first-of-type { border-top: none; }
+  .dl .d { margin-left: auto; font-weight: 800; font-size: 13px; white-space: nowrap; }
+  .dl .d.today { color: var(--red); }
+  .dl .d.soon { color: var(--amber); }
+  .dl .d.later { color: var(--muted); }
+  footer { margin-top: 22px; color: var(--muted); font-size: 12.5px; text-align: center; }
+  @media (max-width: 900px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .grid, .grid2 { grid-template-columns: 1fr; }
+    .rail { display: none; }
+    main { padding: 18px 16px 32px; }
+  }
+</style>
+</head>
+<body>
+  <nav class="rail" aria-label="메뉴">
+    <div class="logo">작</div>
+    <button class="active" title="대시보드">▦</button>
+    <button title="쇼츠">▶</button>
+    <button title="공모전">🏆</button>
+    <button title="할 일">☑</button>
+    <div class="spacer"></div>
+    <div class="live-dot" title="실시간 연결"></div>
+  </nav>
+  <main>
+    <header>
+      <h1>작업 대시보드</h1>
+      <span class="sub" id="subtitle">—</span>
+      <span class="updated"><span class="live-dot"></span><span id="updated">연결 중…</span></span>
+    </header>
+    <div class="pills" id="pills"></div>
+
+    <section class="stats">
+      <div class="card"><h3>오늘 업로드 완료 <span>📺</span></h3>
+        <div class="big"><span id="upToday">–</span><small> 편</small></div>
+        <div class="note" id="upTodayNote">—</div></div>
+      <div class="card"><h3>Desi Scoop 조회수 <span>👁</span></h3>
+        <div class="big"><span id="desiViews">–</span><small> 회</small></div>
+        <div class="note" id="desiNote">—</div></div>
+      <div class="card"><h3>짧은 근황 조회수 <span>👁</span></h3>
+        <div class="big"><span id="korViews">–</span><small> 회</small></div>
+        <div class="note" id="korNote">—</div></div>
+      <div class="card"><h3>다음 슬롯 <span>⏰</span></h3>
+        <div class="big"><span id="nextSlot">–</span></div>
+        <div class="note dim" id="nextSlotNote">—</div></div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>오늘 일정</h2>
+        <div class="desc">지금 시각과 이번 달 핵심 날짜</div>
+        <div class="clock-card">
+          <svg class="clock" viewBox="0 0 100 100">
+            <circle class="clock-face" cx="50" cy="50" r="47"/>
+            <g id="ticks"></g>
+            <line id="hHand" class="hand" x1="50" y1="50" x2="50" y2="30" stroke-width="3.5"/>
+            <line id="mHand" class="hand" x1="50" y1="50" x2="50" y2="16" stroke-width="2.2"/>
+            <line id="sHand" class="hand s" x1="50" y1="54" x2="50" y2="12"/>
+            <circle cx="50" cy="50" r="3" fill="#1c2333"/>
+          </svg>
+          <div>
+            <div class="clock-now" id="clockNow">—</div>
+            <div class="clock-date" id="clockDate">—</div>
+            <div class="clock-date" id="clockNext">—</div>
+          </div>
+        </div>
+        <div class="cal" id="calendar"></div>
+      </div>
+
+      <div class="card">
+        <h2>오늘 슬롯 진행</h2>
+        <div class="desc">짧은 근황 7슬롯 + Desi 5슬롯 = 하루 12편</div>
+        <div class="donut-wrap">
+          <svg width="150" height="150" viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="48" fill="none" stroke="#eef1f6" stroke-width="16"/>
+            <circle id="donutK" cx="60" cy="60" r="48" fill="none" stroke="#7c5cff" stroke-width="16"
+              stroke-linecap="round" transform="rotate(-90 60 60)"/>
+            <circle id="donutD" cx="60" cy="60" r="48" fill="none" stroke="#2dd4bf" stroke-width="16"
+              stroke-linecap="round" transform="rotate(-90 60 60)"/>
+            <text id="donutTxt" x="60" y="66" text-anchor="middle" font-size="22" font-weight="800" fill="#1c2333">–</text>
+          </svg>
+          <div class="legend" id="donutLegend"></div>
+        </div>
+        <div style="margin-top:18px">
+          <h2 style="font-size:15px">조회수 Top</h2>
+          <div id="topBars"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>업로드 타임라인</h2>
+        <div class="desc">일일 로그 기준 실제 게시 기록</div>
+        <div id="timeline"></div>
+      </div>
+      <div class="card">
+        <h2>할 일</h2>
+        <div class="desc">탭해서 완료 표시 (이 브라우저에만 저장)</div>
+        <div id="todos"></div>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>마감 · 일정</h2>
+        <div class="desc">공모전·시험 일정</div>
+        <div id="deadlines"></div>
+      </div>
+      <div class="card">
+        <h2>어제 업로드</h2>
+        <div class="desc">전날 게시 기록</div>
+        <div id="yesterday"></div>
+      </div>
+    </div>
+
+    <footer>VM에서 15분마다 데이터 갱신 · 화면은 2분마다 새로고침 · 조회수는 YouTube 실측, 실패 시 직전 값 유지</footer>
+  </main>
+
+<script>
+const $ = id => document.getElementById(id);
+const fmt = n => (n == null ? '확인 중' : Number(n).toLocaleString('en-US'));
+let data = null;
+
+// clock ticks
+(function () {
+  let s = '';
+  for (let i = 0; i < 12; i++) {
+    const a = i * 30 * Math.PI / 180, r1 = 42, r2 = i % 3 === 0 ? 37 : 39.5;
+    s += `<line x1="${50 + r1 * Math.sin(a)}" y1="${50 - r1 * Math.cos(a)}" x2="${50 + r2 * Math.sin(a)}" y2="${50 - r2 * Math.cos(a)}" stroke="#94a3b8" stroke-width="${i % 3 === 0 ? 1.6 : 1}"/>`;
+  }
+  $('ticks').innerHTML = s;
+})();
+
+function tickClock() {
+  const now = new Date();
+  const h = now.getHours() % 12, m = now.getMinutes(), s = now.getSeconds();
+  const set = (el, deg) => $(el).setAttribute('transform', `rotate(${deg} 50 50)`);
+  set('hHand', (h + m / 60) * 30); set('mHand', (m + s / 60) * 6); set('sHand', s * 6);
+  const days = ['일','월','화','수','목','금','토'];
+  $('clockNow').textContent = now.toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit', hour12: true });
+  $('clockDate').textContent = `${now.getMonth() + 1}월 ${now.getDate()}일 ${days[now.getDay()]}요일`;
+}
+setInterval(tickClock, 1000); tickClock();
+
+function dday(dateStr) {
+  const now = new Date(); now.setHours(0,0,0,0);
+  const d = new Date(dateStr + 'T00:00:00');
+  const diff = Math.round((d - now) / 86400000);
+  if (diff === 0) return { txt: '오늘', cls: 'today' };
+  if (diff === 1) return { txt: '내일', cls: 'soon' };
+  if (diff < 0) return { txt: `D+${-diff}`, cls: 'later' };
+  return { txt: `D-${diff}`, cls: diff <= 3 ? 'soon' : 'later' };
+}
+
+function renderCalendar() {
+  const now = new Date();
+  const y = now.getFullYear(), mo = now.getMonth();
+  const first = new Date(y, mo, 1).getDay();
+  const daysIn = new Date(y, mo + 1, 0).getDate();
+  const marks = {};
+  (data?.deadlines || []).forEach(d => {
+    const dd = new Date(d.date + 'T00:00:00');
+    if (dd.getFullYear() === y && dd.getMonth() === mo) marks[dd.getDate()] = (marks[dd.getDate()] || 0) + 1;
+  });
+  let html = `<table><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr>`;
+  for (let i = 0; i < first; i++) html += '<td></td>';
+  for (let d = 1; d <= daysIn; d++) {
+    const cls = [d === now.getDate() ? 'today' : '', marks[d] ? 'mark' : ''].join(' ');
+    html += `<td class="${cls}">${d}</td>`;
+    if ((first + d) % 7 === 0) html += '</tr><tr>';
+  }
+  html += '</tr></table>';
+  $('calendar').innerHTML = `<div style="font-weight:800;margin-bottom:6px">${y}년 ${mo + 1}월</div>` + html;
+}
+
+function epRow(e) {
+  return `<div class="ep"><span class="t">${e.time || ''}</span>
+    <span class="ch ${e.channel === 'korean' ? 'k' : 'd'}">${e.channel === 'korean' ? '짧은 근황' : 'Desi'}</span>
+    <a href="${e.url}" target="_blank" rel="noopener">${e.id} ${e.title}</a></div>`;
+}
+
+function render() {
+  if (!data) return;
+  const now = new Date();
+  const days = ['일','월','화','수','목','금','토'];
+  $('subtitle').textContent =
+    `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일 ${days[now.getDay()]}요일 · 대전 — 실시간 연동 대시보드`;
+  $('updated').textContent = '갱신 ' + (data.last_updated || '—');
+
+  // pills: nearest deadline
+  const upcoming = (data.deadlines || []).map(d => ({ ...d, ...dday(d.date) }))
+    .filter(d => d.txt === '오늘' || d.txt === '내일' || d.txt.startsWith('D-'))
+    .sort((a, b) => a.date.localeCompare(b.date))[0];
+  const pills = [];
+  if (upcoming) pills.push(`<span class="pill hot">⏰ ${upcoming.txt} ${upcoming.time || ''} ${upcoming.label}</span>`);
+  if (data.desi?.total_views != null)
+    pills.push(`<span class="pill">Desi 누적 <b>${fmt(data.desi.total_views)}회</b></span>`);
+  $('pills').innerHTML = pills.join('');
+
+  // stat cards
+  const tc = data.today_counts || { korean: 0, desi: 0, total: 0 };
+  $('upToday').textContent = tc.total;
+  $('upTodayNote').textContent = `짧은 근황 ${tc.korean} · Desi ${tc.desi}`;
+  $('desiViews').textContent = fmt(data.desi?.total_views);
+  $('desiNote').textContent = data.desi?.status === 'stale' ? '직전 값 유지 (조회 실패)' :
+    (data.desi?.video_count != null ? `${data.desi.video_count}편 합계 · 1위 ${fmt(data.desi.top?.[0]?.views)}회` : '확인 중');
+  $('korViews').textContent = fmt(data.korean?.total_views);
+  $('korNote').textContent = data.korean?.status === 'stale' ? '직전 값 유지 (조회 실패)' :
+    (data.korean?.video_count != null ? `${data.korean.video_count}편 합계 · 1위 ${fmt(data.korean.top?.[0]?.views)}회` : '확인 중');
+
+  // next slot
+  const ns = data.next_slots || {};
+  const cand = [ns.korean, ns.desi_kst].filter(Boolean)
+    .sort((a, b) => a.in_minutes - b.in_minutes)[0];
+  if (cand) {
+    const which = cand === ns.korean ? '짧은 근황' : 'Desi Scoop';
+    $('nextSlot').textContent = cand.time;
+    $('nextSlotNote').textContent = `${which} · ${cand.in_minutes < 60 ? cand.in_minutes + '분 후' : Math.floor(cand.in_minutes / 60) + '시간 ' + (cand.in_minutes % 60) + '분 후'}`;
+    $('clockNext').textContent = `다음 슬롯 ${cand.time} · ${which}`;
+  }
+
+  // donut: today published / 12 slots
+  const done = tc.total, total = 12;
+  const C = 2 * Math.PI * 48;
+  const kFrac = tc.korean / total, dFrac = tc.desi / total;
+  const dk = $('donutK'), dd = $('donutD');
+  dk.setAttribute('stroke-dasharray', `${kFrac * C} ${C}`);
+  dd.setAttribute('stroke-dasharray', `${dFrac * C} ${C}`);
+  dd.setAttribute('stroke-dashoffset', String(-kFrac * C));
+  $('donutTxt').textContent = `${done}/12`;
+  $('donutLegend').innerHTML =
+    `<div><i style="background:#7c5cff"></i>짧은 근황 ${tc.korean}/7</div>` +
+    `<div><i style="background:#2dd4bf"></i>Desi Scoop ${tc.desi}/5</div>` +
+    `<div><i style="background:#eef1f6"></i>남은 슬롯 ${total - done}편</div>`;
+
+  // top bars
+  const tops = [
+    ...(data.desi?.top || []).map(v => ({ ...v, ch: 'Desi' })),
+    ...(data.korean?.top || []).map(v => ({ ...v, ch: '짧은 근황' })),
+  ].sort((a, b) => b.views - a.views).slice(0, 5);
+  const max = tops.length ? tops[0].views : 1;
+  $('topBars').innerHTML = tops.length ? tops.map((v, i) =>
+    `<div class="bar-row"><div class="lbl"><span>${v.ch} · ${v.title}</span><b>${fmt(v.views)}회</b></div>
+     <div class="bar ${i % 2 ? 'teal' : ''}"><div style="width:${Math.max(4, v.views / max * 100)}%"></div></div></div>`).join('')
+    : '<div class="empty">조회수 확인 중…</div>';
+
+  // timeline
+  const eps = data.episodes?.today || [];
+  $('timeline').innerHTML = eps.length ? eps.map(epRow).join('')
+    : '<div class="empty">오늘 아직 게시된 편이 없어요.</div>';
+  const yeps = data.episodes?.yesterday || [];
+  $('yesterday').innerHTML = yeps.length ? yeps.map(epRow).join('')
+    : '<div class="empty">어제 게시 기록이 없어요.</div>';
+
+  // todos (server list + local done state)
+  const doneSet = JSON.parse(localStorage.getItem('dash-todos-done') || '[]');
+  $('todos').innerHTML = (data.todos || []).map((t, i) => {
+    const done = doneSet.includes(i) || t.done;
+    return `<div class="todo ${done ? 'done' : ''}" data-i="${i}">
+      <span class="box">${done ? '✓' : ''}</span><span class="txt">${t.label}</span>
+      <span class="due">${t.due}</span></div>`;
+  }).join('') || '<div class="empty">할 일이 없어요.</div>';
+  document.querySelectorAll('.todo').forEach(el => el.addEventListener('click', () => {
+    const i = Number(el.dataset.i);
+    let s = JSON.parse(localStorage.getItem('dash-todos-done') || '[]');
+    s = s.includes(i) ? s.filter(x => x !== i) : [...s, i];
+    localStorage.setItem('dash-todos-done', JSON.stringify(s));
+    render();
+  }));
+
+  // deadlines
+  $('deadlines').innerHTML = (data.deadlines || []).map(d => {
+    const dd = dday(d.date);
+    return `<div class="dl"><span>${d.label}${d.time ? ' · ' + d.time : ''}${d.note ? `<br><span style="color:var(--muted);font-size:12.5px">${d.note}</span>` : ''}</span>
+      <span class="d ${dd.cls}">${dd.txt} · ${d.date.slice(5)}</span></div>`;
+  }).join('') || '<div class="empty">마감 일정이 없어요.</div>';
+
+  renderCalendar();
+}
+
+async function load() {
+  try {
+    const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+    data = await r.json();
+    render();
+  } catch (e) {
+    $('updated').textContent = '서버 연결 실패 — 직전 화면 유지';
+  }
+}
+load();
+setInterval(load, 120000);
+</script>
+</body>
+</html>
