@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 06:20:03 KST",
+  "last_updated": "2026-12-04 06:36:03 KST",
   "generated_by": "refresh_data.py",
   "desi": {
     "total_views": 5382,
@@ -248,12 +248,12 @@
     "desi_kst": {
       "time": "11:30",
       "date": "2026-12-04",
-      "in_minutes": 309
+      "in_minutes": 293
     },
     "korean": {
       "time": "08:00",
       "date": "2026-12-04",
-      "in_minutes": 99
+      "in_minutes": 83
     }
   },
   "today": "2026-12-04"
