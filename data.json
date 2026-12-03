@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 05:32:03 KST",
+  "last_updated": "2026-12-04 05:48:03 KST",
   "generated_by": "refresh_data.py",
   "desi": {
-    "total_views": 5330,
+    "total_views": 5376,
     "video_count": 13,
     "top": [
       {
@@ -11,17 +11,17 @@
       },
       {
         "title": "Shastri to Gambhir: 'Experience Optional'",
-        "views": 991
+        "views": 996
       },
       {
         "title": "Stokes: 'Dhoni Louder Than Jesus'",
-        "views": 721
+        "views": 724
       }
     ],
     "status": "ok"
   },
   "korean": {
-    "total_views": 341422,
+    "total_views": 342063,
     "video_count": 237,
     "top": [
       {
@@ -248,12 +248,12 @@
     "desi_kst": {
       "time": "11:30",
       "date": "2026-12-04",
-      "in_minutes": 357
+      "in_minutes": 341
     },
     "korean": {
       "time": "08:00",
       "date": "2026-12-04",
-      "in_minutes": 147
+      "in_minutes": 131
     }
   },
   "today": "2026-12-04"
