@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "last_updated": "2026-12-06 05:15:38 KST",
+  "last_updated": "2026-12-06 05:17:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -82,7 +82,9 @@
           "tiktok_url": null,
           "published_at": null
         }
-      ]
+      ],
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -101,7 +103,17 @@
           "youtube_url": "https://youtube.com/shorts/4aZpUWJT7vg",
           "tiktok_url": null,
           "published_at": "02:08",
-          "ist": "22:00"
+          "ist": "22:00",
+          "stats": {
+            "youtube": {
+              "views": 86,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-06 05:17",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "11:30",
@@ -147,7 +159,9 @@
           "published_at": null,
           "ist": "20:00"
         }
-      ]
+      ],
+      "views_youtube": 86,
+      "views_tiktok": null
     },
     {
       "id": "ullim",
@@ -167,7 +181,9 @@
           "tiktok_url": null,
           "published_at": null
         }
-      ]
+      ],
+      "views_youtube": null,
+      "views_tiktok": null
     }
   ],
   "totals": {
@@ -176,13 +192,15 @@
     "tiktok_done": 0,
     "tiktok_total": 7,
     "done": 1,
-    "total": 20
+    "total": 20,
+    "views_youtube": 86,
+    "views_tiktok": null
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "08:00",
     "date": "2026-12-06",
-    "in_minutes": 164
+    "in_minutes": 162
   },
   "yesterday": {
     "date": "2026-12-05",
@@ -191,6 +209,8 @@
     "tiktok_done": 7,
     "tiktok_total": 7,
     "done": 20,
-    "total": 20
+    "total": 20,
+    "views_youtube": 13239,
+    "views_tiktok": 944
   }
 }
