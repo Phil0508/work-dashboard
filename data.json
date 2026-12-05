@@ -1,260 +1,196 @@
 {
-  "last_updated": "2026-12-04 06:36:03 KST",
+  "today": "2026-12-06",
+  "last_updated": "2026-12-06 04:54:57 KST",
   "generated_by": "refresh_data.py",
-  "desi": {
-    "total_views": 5382,
-    "video_count": 13,
-    "top": [
-      {
-        "title": "Gambhir Blasts Critics: 'Never Held a Bat'",
-        "views": 1100
-      },
-      {
-        "title": "Shastri to Gambhir: 'Experience Optional'",
-        "views": 996
-      },
-      {
-        "title": "Stokes: 'Dhoni Louder Than Jesus'",
-        "views": 724
-      }
-    ],
-    "status": "ok"
-  },
-  "korean": {
-    "total_views": 342063,
-    "video_count": 237,
-    "top": [
-      {
-        "title": "불꽃야구 안우진 자막 논란에 댓글 폭발한 근황",
-        "views": 20000
-      },
-      {
-        "title": "내 자리라며 KTX에서 1시간 버틴 민폐 승객 근황",
-        "views": 8400
-      },
-      {
-        "title": "콜 오브 듀티 엔딩 뒤에 숨겨진 이야기 근황",
-        "views": 7600
-      }
-    ],
-    "status": "ok"
-  },
-  "episodes": {
-    "today": [
-      {
-        "id": "in12",
-        "channel": "desi",
-        "time": "00:26",
-        "date": "2026-12-04",
-        "title": "Ashwin to Gambhir: Why Drag Patriotism In?",
-        "url": "https://youtube.com/shorts/eZKu5Fw5dI8"
-      },
-      {
-        "id": "in13",
-        "channel": "desi",
-        "time": "02:08",
-        "date": "2026-12-04",
-        "title": "Ashwin: Stokes Is a 'Worse Gamble' for CSK",
-        "url": "https://youtube.com/shorts/DBS3chWkWZU"
-      }
-    ],
-    "yesterday": [
-      {
-        "id": "in08",
-        "channel": "desi",
-        "time": "00:22",
-        "date": "2026-12-03",
-        "title": "Hardik Ruled Out: 'He Only Wants IPL'",
-        "url": "https://youtube.com/shorts/6RX_8YvHO3g"
-      },
-      {
-        "id": "in09",
-        "channel": "desi",
-        "time": "01:57",
-        "date": "2026-12-03",
-        "title": "De Villiers: Vaibhav Is 2027 Game-Changer",
-        "url": "https://youtube.com/shorts/3nk4E-ztnQc"
-      },
-      {
-        "id": "EP241",
-        "channel": "korean",
-        "time": "08:45",
-        "date": "2026-12-03",
-        "title": "넷플릭스만 봐도 BBC 수신료 내라는 영국 근황",
-        "url": "https://www.youtube.com/shorts/TtD5fHh3Wdo"
-      },
-      {
-        "id": "EP242",
-        "channel": "korean",
-        "time": "11:10",
-        "date": "2026-12-03",
-        "title": "AI 노래가 인기가요 1위 차지한 근황",
-        "url": "https://youtube.com/shorts/AFV7LCoMzWk"
-      },
-      {
-        "id": "in10",
-        "channel": "desi",
-        "time": "12:36",
-        "date": "2026-12-03",
-        "title": "Abhishek's 140: 38-Ball Hundred Stuns Mumbai",
-        "url": "https://www.youtube.com/shorts/Ksy-h6BKo6g"
-      },
-      {
-        "id": "EP243",
-        "channel": "korean",
-        "time": "13:40",
-        "date": "2026-12-03",
-        "title": "이경규 영상에 일본인 아내가 직접 댓글 단 근황",
-        "url": "https://youtube.com/shorts/rgqY6u1mDMw"
-      },
-      {
-        "id": "EP244",
-        "channel": "korean",
-        "time": "15:42",
-        "date": "2026-12-03",
-        "title": "엔화 161엔대 박살, 원엔 19년 만에 최저 찍은 근황",
-        "url": "https://youtube.com/shorts/MGwTcSW8jtI"
-      },
-      {
-        "id": "EP245",
-        "channel": "korean",
-        "time": "17:45",
-        "date": "2026-12-03",
-        "title": "김세의 6개월 만에 보석, 유튜브 금지 조건 근황",
-        "url": "https://youtube.com/shorts/tDDXXIGWNQc"
-      },
-      {
-        "id": "in11",
-        "channel": "desi",
-        "time": "18:45",
-        "date": "2026-12-03",
-        "title": "Jitesh's 22-Ball 57* Seals 224 Chase",
-        "url": "https://youtube.com/shorts/vbG-L-voZqE"
-      },
-      {
-        "id": "EP246",
-        "channel": "korean",
-        "time": "20:35",
-        "date": "2026-12-03",
-        "title": "흉기 든 범인 앞에 진검 들고 막아선 검도 유단자 근황",
-        "url": "https://youtube.com/shorts/OpMSh5Cj7ZA"
-      },
-      {
-        "id": "EP247",
-        "channel": "korean",
-        "time": "23:09",
-        "date": "2026-12-03",
-        "title": "워잭밈에 가르마 더하고 상표 출원한 유튜버 근황",
-        "url": "https://youtube.com/shorts/T5vCbAEYbX4"
-      }
-    ]
-  },
-  "today_counts": {
-    "korean": 0,
-    "desi": 2,
-    "total": 2
-  },
-  "yesterday_counts": {
-    "korean": 7,
-    "desi": 4,
-    "total": 11
-  },
-  "deadlines": [
+  "channels": [
     {
-      "date": "2026-12-04",
-      "kind": "contest",
-      "label": "건강보험 공모전(RE:BOOM) 마감",
-      "note": "설문 숫자 받으면 PPT 4쪽 채워서 제출",
-      "time": "18:00"
+      "id": "korean",
+      "name": "짧은 근황",
+      "handle": "@jjalpeun.geunhwang",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "slots": [
+        {
+          "slot": "08:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        },
+        {
+          "slot": "10:30",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        },
+        {
+          "slot": "13:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        },
+        {
+          "slot": "15:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        },
+        {
+          "slot": "17:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        },
+        {
+          "slot": "20:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        },
+        {
+          "slot": "22:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        }
+      ]
     },
     {
-      "date": "2026-12-05",
-      "kind": "exam",
-      "label": "시험",
-      "note": "과목 미확인",
-      "time": "10:00~10:50"
+      "id": "desi",
+      "name": "Desi Scoop",
+      "handle": "@desiscoopofficial",
+      "platforms": [
+        "YouTube"
+      ],
+      "slots": [
+        {
+          "slot": "01:30",
+          "status": "done",
+          "overdue": false,
+          "episode": "in23",
+          "title": "Jadeja Back, Axar Out: 'Regressive Step'?",
+          "youtube_url": "https://youtube.com/shorts/4aZpUWJT7vg",
+          "tiktok_url": null,
+          "published_at": "02:08",
+          "ist": "22:00"
+        },
+        {
+          "slot": "11:30",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null,
+          "ist": "08:00"
+        },
+        {
+          "slot": "14:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null,
+          "ist": "10:30"
+        },
+        {
+          "slot": "18:30",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null,
+          "ist": "15:00"
+        },
+        {
+          "slot": "23:30",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null,
+          "ist": "20:00"
+        }
+      ]
     },
     {
-      "date": "2026-12-06",
-      "kind": "contest",
-      "label": "경륜·경정 공모전 마감",
-      "note": "",
-      "time": ""
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "contest",
-      "label": "시범도시 공모전 마감",
-      "note": "",
-      "time": ""
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "contest",
-      "label": "장기실종아동찾기 영상 공모전 마감",
-      "note": "",
-      "time": ""
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "contest",
-      "label": "단종 공모전 마감",
-      "note": "",
-      "time": ""
-    },
-    {
-      "date": "2027-01-05",
-      "kind": "contest",
-      "label": "KPR 공모전 마감",
-      "note": "",
-      "time": ""
-    },
-    {
-      "date": "2027-01-15",
-      "kind": "contest",
-      "label": "상주 공모전 마감",
-      "note": "제출 전 사용자 확인 필요",
-      "time": "18:00"
+      "id": "ullim",
+      "name": "울림극장",
+      "handle": "@ullimgeukjang",
+      "platforms": [
+        "YouTube"
+      ],
+      "slots": [
+        {
+          "slot": "08:00",
+          "status": "pending",
+          "overdue": false,
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
+        }
+      ]
     }
   ],
-  "todos": [
-    {
-      "done": false,
-      "due": "2026-12-04",
-      "label": "건강보험 설문 보내기 (친구·단톡)"
-    },
-    {
-      "done": false,
-      "due": "2026-12-04",
-      "label": "설문 숫자 받으면 PPT 4쪽 채우기"
-    },
-    {
-      "done": false,
-      "due": "2026-12-04",
-      "label": "건강보험 공모전 제출 (18:00까지)"
-    },
-    {
-      "done": false,
-      "due": "2026-12-04",
-      "label": "FiPA 제출 여부 확인 (마감 12/3 지남)"
-    },
-    {
-      "done": false,
-      "due": "2026-12-05",
-      "label": "시험 준비 (12/5 10:00)"
-    }
-  ],
-  "next_slots": {
-    "desi_kst": {
-      "time": "11:30",
-      "date": "2026-12-04",
-      "in_minutes": 293
-    },
-    "korean": {
-      "time": "08:00",
-      "date": "2026-12-04",
-      "in_minutes": 83
-    }
+  "totals": {
+    "youtube_done": 1,
+    "youtube_total": 13,
+    "tiktok_done": 0,
+    "tiktok_total": 7,
+    "done": 1,
+    "total": 20
   },
-  "today": "2026-12-04"
+  "next_slot": {
+    "channel": "짧은 근황",
+    "time": "08:00",
+    "date": "2026-12-06",
+    "in_minutes": 185
+  },
+  "yesterday": {
+    "date": "2026-12-05",
+    "youtube_done": 13,
+    "youtube_total": 13,
+    "tiktok_done": 7,
+    "tiktok_total": 7,
+    "done": 20,
+    "total": 20
+  }
 }
