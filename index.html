@@ -102,6 +102,10 @@
   .slot .meta a { color: var(--muted); text-decoration: none; font-weight: 600; }
   .slot .meta a:hover { color: var(--ink); }
   .slot .meta .tt-missing { color: var(--gold); font-weight: 600; }
+  .slot .stats-line { font-size: 12.5px; color: var(--muted); margin-top: 3px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; font-variant-numeric: tabular-nums; }
+  .slot .stats-line b { color: var(--ink); font-weight: 700; }
+  .slot .stats-line .stale { color: var(--faint); font-size: 11.5px; font-weight: 500; }
+  .ch-views { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 8px; }
   .slot.pending .body { color: var(--faint); font-size: 14px; font-weight: 500; padding-top: 2px; }
   .slot.failed .body { color: var(--red); font-size: 14px; font-weight: 600; padding-top: 2px; }
   .badge { flex: 0 0 auto; font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 4px 10px; margin-top: 1px; white-space: nowrap; }
@@ -169,6 +173,23 @@ function badge(s) {
   return '<span class="badge pending">아직</span>';
 }
 
+function fmt(n) {
+  if (n === null || n === undefined) return '—';
+  if (n >= 10000) return (Math.round(n / 100) / 100).toFixed(1).replace(/\.0$/, '') + '만';
+  return n.toLocaleString('ko-KR');
+}
+
+function statsLine(st, label) {
+  if (!st) return '';
+  const parts = [
+    `${label ? label + ' ' : ''}조회수 <b>${fmt(st.views)}</b>`,
+    `좋아요 <b>${fmt(st.likes)}</b>`,
+    `댓글 <b>${fmt(st.comments)}</b>`
+  ];
+  const stale = st.stale && st.fetched_at ? ` <span class="stale">(${esc(st.fetched_at)} 기준)</span>` : '';
+  return `<div class="stats-line">${parts.join('<span>·</span>')}${stale}</div>`;
+}
+
 function slotRow(s, ch) {
   const ist = s.ist ? `<small>IST ${esc(s.ist)}</small>` : '';
   if (s.status === 'done') {
@@ -178,9 +199,11 @@ function slotRow(s, ch) {
         ? `<a href="${esc(s.tiktok_url)}" target="_blank" rel="noopener">틱톡 ↗</a>`
         : '<span class="tt-missing">틱톡 미게시</span>');
     }
+    const ytStats = statsLine(s.stats && s.stats.youtube, '');
+    const ttStats = s.stats && s.stats.tiktok ? statsLine(s.stats.tiktok, '틱톡') : '';
     return `<div class="slot done"><div class="t">${esc(s.slot)}${ist}</div>
       <div class="body"><div class="title"><a href="${esc(s.youtube_url)}" target="_blank" rel="noopener"><span class="ep">${esc(s.episode)}</span>${esc(s.title || '')}</a></div>
-      <div class="meta">${meta.join('<span>·</span>')}</div></div>${badge(s)}</div>`;
+      <div class="meta">${meta.join('<span>·</span>')}</div>${ytStats}${ttStats}</div>${badge(s)}</div>`;
   }
   if (s.status === 'failed') {
     return `<div class="slot failed"><div class="t">${esc(s.slot)}${ist}</div>
@@ -205,10 +228,12 @@ function render() {
   $('ytBar').style.width = ((t.youtube_done || 0) / 13 * 100) + '%';
   $('ttBar').style.width = ((t.tiktok_done || 0) / 7 * 100) + '%';
   $('allBar').style.width = ((t.done || 0) / 20 * 100) + '%';
-  $('ytNote').textContent = `짧은 근황 7 · Desi 5 · 울림극장 1 = 13편`;
-  $('ttNote').textContent = `짧은 근황 7편 동시 게시`;
-  $('allNote').textContent = t.done === 20 ? '오늘 20개 전부 올라갔어요' :
-    `남은 게시 ${20 - (t.done || 0)}개`;
+  const vy = t.views_youtube, vt = t.views_tiktok;
+  $('ytNote').textContent = `짧은 근황 7 · Desi 5 · 울림극장 1 = 13편${vy != null ? ' · 오늘 조회수 합계 ' + fmt(vy) + '회' : ''}`;
+  $('ttNote').textContent = `짧은 근황 7편 동시 게시${vt != null ? ' · 오늘 조회수 합계 ' + fmt(vt) + '회' : ''}`;
+  const allViews = (vy != null || vt != null) ? ' · 조회수 합계 ' + fmt((vy || 0) + (vt || 0)) + '회' : '';
+  $('allNote').textContent = (t.done === 20 ? '오늘 20개 전부 올라갔어요' :
+    `남은 게시 ${20 - (t.done || 0)}개`) + allViews;
 
   const ns = data.next_slot;
   $('nextPill').innerHTML = ns
@@ -221,11 +246,16 @@ function render() {
       p === 'YouTube'
         ? '<span class="chip yt"><i></i>YouTube</span>'
         : '<span class="chip tt"><i></i>TikTok</span>').join('');
+    const chViews = (ch.views_youtube != null || ch.views_tiktok != null)
+      ? `<div class="ch-views">${[
+          ch.views_youtube != null ? '유튜브 조회수 합계 ' + fmt(ch.views_youtube) + '회' : '',
+          ch.views_tiktok != null ? '틱톡 조회수 합계 ' + fmt(ch.views_tiktok) + '회' : ''
+        ].filter(Boolean).join(' · ')}</div>` : '';
     return `<div class="card ch-card"><div class="ch-accent ${esc(ch.id)}"></div>
       <div class="ch-head"><div class="row"><h2>${esc(ch.name)}</h2>
         <span class="handle">${esc(ch.handle)}</span>
         <span class="count">${done}<small>/${ch.slots.length}</small></span></div>
-        <div class="chips">${chips}</div></div>
+        <div class="chips">${chips}</div>${chViews}</div>
       ${ch.slots.map(s => slotRow(s, ch)).join('')}</div>`;
   }).join('');
 
@@ -233,9 +263,11 @@ function render() {
   const yDate = y.date ? new Date(y.date + 'T12:00:00') : null;
   const yLabel = yDate ? `어제(${yDate.getMonth() + 1}/${yDate.getDate()})` : '어제';
   const full = y.done === 20;
+  const yViews = (y.views_youtube != null || y.views_tiktok != null)
+    ? ` · 조회수 합계 ${fmt((y.views_youtube || 0) + (y.views_tiktok || 0))}회` : '';
   $('yesterday').innerHTML =
     `<span class="lbl">${yLabel}</span>
-     <span class="nums">유튜브 ${y.youtube_done ?? '–'}/13 · 틱톡 ${y.tiktok_done ?? '–'}/7 · 전체 ${y.done ?? '–'}/20</span>
+     <span class="nums">유튜브 ${y.youtube_done ?? '–'}/13 · 틱톡 ${y.tiktok_done ?? '–'}/7 · 전체 ${y.done ?? '–'}/20${yViews}</span>
      <span class="ok${full ? '' : ' part'}">${full ? '전부 올라감' : '일부 미게시'}</span>`;
 }
 
