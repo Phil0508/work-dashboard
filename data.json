@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "last_updated": "2026-12-06 05:20:31 KST",
+  "last_updated": "2026-12-06 05:22:39 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -200,7 +200,7 @@
     "channel": "짧은 근황",
     "time": "08:00",
     "date": "2026-12-06",
-    "in_minutes": 159
+    "in_minutes": 157
   },
   "yesterday": {
     "date": "2026-12-05",
