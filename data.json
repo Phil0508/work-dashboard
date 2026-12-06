@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "last_updated": "2026-12-06 13:15:34 KST",
+  "last_updated": "2026-12-06 13:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,7 +26,7 @@
               "views": 1185,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 13:00",
+              "fetched_at": "12-06 13:30",
               "stale": false
             },
             "tiktok": {
@@ -49,30 +49,46 @@
           "published_at": "11:16",
           "stats": {
             "youtube": {
-              "views": 387,
+              "views": 435,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 13:00",
+              "fetched_at": "12-06 13:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-06 13:00",
+              "fetched_at": "12-06 13:30",
               "stale": false
             }
           }
         },
         {
           "slot": "13:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP265",
+          "title": "대학생 AI 구독료, 내년부터 정부가 낸다 근황",
+          "youtube_url": "https://youtube.com/shorts/8PRzdiamuZ8",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716042987867802900",
+          "published_at": "13:30",
+          "stats": {
+            "youtube": {
+              "views": 43,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-06 13:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-06 13:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "15:00",
@@ -115,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1572,
+      "views_youtube": 1663,
       "views_tiktok": 0
     },
     {
@@ -159,10 +175,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 4,
+              "views": 10,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 13:00",
+              "fetched_at": "12-06 13:30",
               "stale": false
             },
             "tiktok": null
@@ -202,7 +218,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 108,
+      "views_youtube": 114,
       "views_tiktok": null
     },
     {
@@ -229,20 +245,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 4,
+    "youtube_done": 5,
     "youtube_total": 13,
-    "tiktok_done": 2,
+    "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 6,
+    "done": 8,
     "total": 20,
-    "views_youtube": 1680,
+    "views_youtube": 1777,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "14:00",
     "date": "2026-12-06",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-05",
@@ -252,7 +268,7 @@
     "tiktok_total": 7,
     "done": 20,
     "total": 20,
-    "views_youtube": 14312,
+    "views_youtube": 14316,
     "views_tiktok": 1072
   }
 }
