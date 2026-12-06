@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-06",
-  "last_updated": "2026-12-06 23:45:35 KST",
+  "today": "2026-12-07",
+  "last_updated": "2026-12-07 00:00:39 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,86 +14,38 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP263",
-          "title": "싱가포르 비하 발언 터진 한준호 근황",
-          "youtube_url": "https://youtube.com/shorts/pDHdLh-ZD8o",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7715967875076443400",
-          "published_at": "08:41",
-          "stats": {
-            "youtube": {
-              "views": 1234,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-06 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP264",
-          "title": "불륜을 제친 올해 이혼 이유 1위, 주식 투자 근황",
-          "youtube_url": "https://youtube.com/shorts/kxBaotwxVCM",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716008804306980104",
-          "published_at": "11:16",
-          "stats": {
-            "youtube": {
-              "views": 989,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP265",
-          "title": "대학생 AI 구독료, 내년부터 정부가 낸다 근황",
-          "youtube_url": "https://youtube.com/shorts/8PRzdiamuZ8",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716042987867802900",
-          "published_at": "13:30",
-          "stats": {
-            "youtube": {
-              "views": 1009,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -103,7 +55,7 @@
         {
           "slot": "17:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -112,59 +64,27 @@
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP268",
-          "title": "정청래, 김민석 체제에 공개 반기 든 근황",
-          "youtube_url": "https://youtube.com/shorts/4ARepUvI-FI",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716155632843230465",
-          "published_at": "20:46",
-          "stats": {
-            "youtube": {
-              "views": 941,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP269",
-          "title": "데뷔 전 SM 신인, 열애설에 편지까지 터진 근황",
-          "youtube_url": "https://youtube.com/shorts/f1bVld4wQEg",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716183995830078738",
-          "published_at": "22:36",
-          "stats": {
-            "youtube": {
-              "views": 615,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-06 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 4788,
-      "views_tiktok": 0
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -176,92 +96,52 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in23",
-          "title": "Jadeja Back, Axar Out: 'Regressive Step'?",
-          "youtube_url": "https://youtube.com/shorts/4aZpUWJT7vg",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:08",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 106,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in24",
-          "title": "Shedge to GT, Gurnoor to PBKS: Who Won?",
-          "youtube_url": "https://youtube.com/shorts/k_aTSORk8d0",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:19",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 31,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in25",
-          "title": "Chopra: Livingstone Is 'Binary Code'",
-          "youtube_url": "https://youtube.com/shorts/H5HscnxCnio",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "14:44",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 133,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in26",
-          "title": "Donald Picks 15-Year-Old in Next Fab Four",
-          "youtube_url": "https://youtube.com/shorts/J35MZ3DzQ1Y",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "19:26",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 140,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-06 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -270,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 410,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -284,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -297,30 +177,30 @@
     }
   ],
   "totals": {
+    "youtube_done": 0,
+    "youtube_total": 13,
+    "tiktok_done": 0,
+    "tiktok_total": 7,
+    "done": 0,
+    "total": 20,
+    "views_youtube": null,
+    "views_tiktok": null
+  },
+  "next_slot": {
+    "channel": "Desi Scoop",
+    "time": "01:30",
+    "date": "2026-12-07",
+    "in_minutes": 89
+  },
+  "yesterday": {
+    "date": "2026-12-06",
     "youtube_done": 9,
     "youtube_total": 13,
     "tiktok_done": 5,
     "tiktok_total": 7,
     "done": 14,
     "total": 20,
-    "views_youtube": 5198,
+    "views_youtube": 5235,
     "views_tiktok": 0
-  },
-  "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "01:30",
-    "date": "2026-12-07",
-    "in_minutes": 104
-  },
-  "yesterday": {
-    "date": "2026-12-05",
-    "youtube_done": 13,
-    "youtube_total": 13,
-    "tiktok_done": 7,
-    "tiktok_total": 7,
-    "done": 20,
-    "total": 20,
-    "views_youtube": 15334,
-    "views_tiktok": 1290
   }
 }
