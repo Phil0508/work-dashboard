@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "last_updated": "2026-12-06 19:15:40 KST",
+  "last_updated": "2026-12-06 19:30:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:41",
           "stats": {
             "youtube": {
-              "views": 1211,
+              "views": 1218,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 19:00",
+              "fetched_at": "12-06 19:30",
               "stale": false
             },
             "tiktok": {
@@ -52,14 +52,14 @@
               "views": 988,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 19:00",
+              "fetched_at": "12-06 19:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-06 19:00",
+              "fetched_at": "12-06 19:30",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 1007,
+              "views": 571,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 19:00",
+              "fetched_at": "12-06 19:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-06 19:00",
+              "fetched_at": "12-06 19:30",
               "stale": false
             }
           }
@@ -131,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3206,
+      "views_youtube": 2777,
       "views_tiktok": 0
     },
     {
@@ -175,10 +175,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 26,
+              "views": 27,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 19:00",
+              "fetched_at": "12-06 19:30",
               "stale": false
             },
             "tiktok": null
@@ -207,14 +207,24 @@
         },
         {
           "slot": "18:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in26",
+          "title": "Donald Picks 15-Year-Old in Next Fab Four",
+          "youtube_url": "https://youtube.com/shorts/J35MZ3DzQ1Y",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "15:00"
+          "published_at": "19:26",
+          "ist": "15:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-06 19:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "23:30",
@@ -228,7 +238,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 199,
+      "views_youtube": 200,
       "views_tiktok": null
     },
     {
@@ -255,20 +265,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 9,
+    "done": 10,
     "total": 20,
-    "views_youtube": 3405,
+    "views_youtube": 2977,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-06",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-05",
@@ -278,7 +288,7 @@
     "tiktok_total": 7,
     "done": 20,
     "total": 20,
-    "views_youtube": 15052,
+    "views_youtube": 15095,
     "views_tiktok": 1237
   }
 }
