@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 07:45:35 KST",
+  "last_updated": "2026-12-07 08:00:40 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -15,7 +15,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -106,10 +106,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 20,
+              "views": 23,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 07:30",
+              "fetched_at": "12-07 08:00",
               "stale": false
             },
             "tiktok": null
@@ -160,7 +160,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 20,
+      "views_youtube": 23,
       "views_tiktok": null
     },
     {
@@ -174,7 +174,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -193,14 +193,14 @@
     "tiktok_total": 7,
     "done": 1,
     "total": 20,
-    "views_youtube": 20,
+    "views_youtube": 23,
     "views_tiktok": null
   },
   "next_slot": {
     "channel": "짧은 근황",
-    "time": "08:00",
+    "time": "10:30",
     "date": "2026-12-07",
-    "in_minutes": 14
+    "in_minutes": 149
   },
   "yesterday": {
     "date": "2026-12-06",
@@ -210,7 +210,7 @@
     "tiktok_total": 7,
     "done": 15,
     "total": 20,
-    "views_youtube": 6026,
+    "views_youtube": 6027,
     "views_tiktok": 0
   }
 }
