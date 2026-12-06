@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "last_updated": "2026-12-06 11:15:36 KST",
+  "last_updated": "2026-12-06 11:30:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:41",
           "stats": {
             "youtube": {
-              "views": 889,
+              "views": 1070,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 11:00",
+              "fetched_at": "12-06 11:30",
               "stale": false
             },
             "tiktok": {
@@ -40,13 +40,29 @@
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP264",
+          "title": "불륜을 제친 올해 이혼 이유 1위, 주식 투자 근황",
+          "youtube_url": "https://youtube.com/shorts/kxBaotwxVCM",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716008804306980104",
+          "published_at": "11:16",
+          "stats": {
+            "youtube": {
+              "views": 213,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-06 11:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-06 11:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 889,
+      "views_youtube": 1283,
       "views_tiktok": 0
     },
     {
@@ -134,7 +150,7 @@
         {
           "slot": "11:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 992,
+    "views_youtube": 1386,
     "views_tiktok": 0
   },
   "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "11:30",
+    "channel": "짧은 근황",
+    "time": "13:00",
     "date": "2026-12-06",
-    "in_minutes": 14
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-05",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 20,
     "total": 20,
-    "views_youtube": 13981,
+    "views_youtube": 13999,
     "views_tiktok": 1028
   }
 }
