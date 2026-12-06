@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "last_updated": "2026-12-06 14:30:35 KST",
+  "last_updated": "2026-12-06 14:45:46 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -33,7 +33,7 @@
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-06 14:15",
+              "fetched_at": "12-06 14:45",
               "stale": false
             }
           }
@@ -157,7 +157,7 @@
               "views": 104,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-06 14:15",
+              "fetched_at": "12-06 14:45",
               "stale": false
             },
             "tiktok": null
@@ -186,14 +186,24 @@
         },
         {
           "slot": "14:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in25",
+          "title": "Chopra: Livingstone Is 'Binary Code'",
+          "youtube_url": "https://youtube.com/shorts/H5HscnxCnio",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "10:30"
+          "published_at": "14:44",
+          "ist": "10:30",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-06 14:45",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "18:30",
@@ -245,11 +255,11 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 8,
+    "done": 9,
     "total": 20,
     "views_youtube": 2475,
     "views_tiktok": 0
@@ -258,7 +268,7 @@
     "channel": "짧은 근황",
     "time": "15:00",
     "date": "2026-12-06",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-05",
@@ -268,7 +278,7 @@
     "tiktok_total": 7,
     "done": 20,
     "total": 20,
-    "views_youtube": 14521,
-    "views_tiktok": 1091
+    "views_youtube": 14469,
+    "views_tiktok": 1101
   }
 }
