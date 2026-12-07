@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 17:45:34 KST",
+  "last_updated": "2026-12-07 18:00:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "09:22",
           "stats": {
             "youtube": {
-              "views": 1183,
+              "views": 1184,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 17:30",
+              "fetched_at": "12-07 18:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 17:30",
+              "fetched_at": "12-07 18:00",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "10:59",
           "stats": {
             "youtube": {
-              "views": 1028,
+              "views": 717,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 17:30",
+              "fetched_at": "12-07 18:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 17:30",
+              "fetched_at": "12-07 18:00",
               "stale": false
             }
           }
@@ -86,13 +86,29 @@
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP274",
+          "title": "조종사 시험 '합격·실패·포기' 세 가지 버전, 한준호 사과 근황",
+          "youtube_url": "https://youtube.com/shorts/C_CISCMvaIM",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716482176379850036",
+          "published_at": "17:59",
+          "stats": {
+            "youtube": {
+              "views": 168,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-07 18:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-07 18:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -115,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2211,
+      "views_youtube": 2069,
       "views_tiktok": 0
     },
     {
@@ -138,10 +154,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 41,
+              "views": 47,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 17:30",
+              "fetched_at": "12-07 18:00",
               "stale": false
             },
             "tiktok": null
@@ -180,10 +196,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 0,
+              "views": 4,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 17:30",
+              "fetched_at": "12-07 18:00",
               "stale": false
             },
             "tiktok": null
@@ -212,7 +228,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 92,
+      "views_youtube": 102,
       "views_tiktok": null
     },
     {
@@ -239,20 +255,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
-    "tiktok_done": 2,
+    "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 7,
+    "done": 9,
     "total": 20,
-    "views_youtube": 2303,
+    "views_youtube": 2171,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-07",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-06",
@@ -262,7 +278,7 @@
     "tiktok_total": 7,
     "done": 15,
     "total": 20,
-    "views_youtube": 6201,
+    "views_youtube": 6210,
     "views_tiktok": 0
   }
 }
