@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 12:45:35 KST",
+  "last_updated": "2026-12-07 13:00:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "09:22",
           "stats": {
             "youtube": {
-              "views": 1061,
+              "views": 1106,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 12:30",
+              "fetched_at": "12-07 13:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 12:30",
+              "fetched_at": "12-07 13:00",
               "stale": false
             }
           }
@@ -52,14 +52,14 @@
               "views": 717,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 12:30",
+              "fetched_at": "12-07 13:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 12:30",
+              "fetched_at": "12-07 13:00",
               "stale": false
             }
           }
@@ -67,7 +67,7 @@
         {
           "slot": "13:00",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -115,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1778,
+      "views_youtube": 1823,
       "views_tiktok": 0
     },
     {
@@ -138,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 33,
+              "views": 36,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 12:30",
+              "fetched_at": "12-07 13:00",
               "stale": false
             },
             "tiktok": null
@@ -202,7 +202,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 33,
+      "views_youtube": 36,
       "views_tiktok": null
     },
     {
@@ -235,14 +235,14 @@
     "tiktok_total": 7,
     "done": 6,
     "total": 20,
-    "views_youtube": 1811,
+    "views_youtube": 1859,
     "views_tiktok": 0
   },
   "next_slot": {
-    "channel": "짧은 근황",
-    "time": "13:00",
+    "channel": "Desi Scoop",
+    "time": "14:00",
     "date": "2026-12-07",
-    "in_minutes": 14
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-06",
@@ -252,7 +252,7 @@
     "tiktok_total": 7,
     "done": 15,
     "total": 20,
-    "views_youtube": 6093,
+    "views_youtube": 6100,
     "views_tiktok": 0
   }
 }
