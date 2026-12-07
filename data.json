@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 19:45:34 KST",
+  "last_updated": "2026-12-07 20:00:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -52,14 +52,14 @@
               "views": 1032,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 19:30",
+              "fetched_at": "12-07 20:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 19:30",
+              "fetched_at": "12-07 20:00",
               "stale": false
             }
           }
@@ -95,17 +95,17 @@
           "published_at": "17:59",
           "stats": {
             "youtube": {
-              "views": 757,
+              "views": 767,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 19:30",
+              "fetched_at": "12-07 20:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 19:30",
+              "fetched_at": "12-07 20:00",
               "stale": false
             }
           }
@@ -113,7 +113,7 @@
         {
           "slot": "20:00",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -131,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2977,
+      "views_youtube": 2987,
       "views_tiktok": 0
     },
     {
@@ -261,14 +261,14 @@
     "tiktok_total": 7,
     "done": 9,
     "total": 20,
-    "views_youtube": 3118,
+    "views_youtube": 3128,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
-    "time": "20:00",
+    "time": "22:00",
     "date": "2026-12-07",
-    "in_minutes": 14
+    "in_minutes": 119
   },
   "yesterday": {
     "date": "2026-12-06",
