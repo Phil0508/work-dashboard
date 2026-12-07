@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 12:00:39 KST",
+  "last_updated": "2026-12-07 12:15:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -149,14 +149,24 @@
         },
         {
           "slot": "11:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in29",
+          "title": "Zaheer Abbas: BCCI Must Sit Gambhir Down",
+          "youtube_url": "https://youtube.com/shorts/4acUoGCSx6M",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "08:00"
+          "published_at": "12:14",
+          "ist": "08:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-07 12:15",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "14:00",
@@ -219,11 +229,11 @@
     }
   ],
   "totals": {
-    "youtube_done": 3,
+    "youtube_done": 4,
     "youtube_total": 13,
     "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 5,
+    "done": 6,
     "total": 20,
     "views_youtube": 1434,
     "views_tiktok": 0
@@ -232,7 +242,7 @@
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-07",
-    "in_minutes": 59
+    "in_minutes": 44
   },
   "yesterday": {
     "date": "2026-12-06",
@@ -242,7 +252,7 @@
     "tiktok_total": 7,
     "done": 15,
     "total": 20,
-    "views_youtube": 6053,
+    "views_youtube": 6093,
     "views_tiktok": 0
   }
 }
