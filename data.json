@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-07",
-  "last_updated": "2026-12-07 23:45:33 KST",
+  "today": "2026-12-08",
+  "last_updated": "2026-12-08 00:00:46 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,60 +14,28 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP270",
-          "title": "한준호 '파일럿 꿈' 발언에 진중권 '이건 병' 직격 근황",
-          "youtube_url": "https://youtube.com/shorts/Ni5BfG_8Z-c",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716350454350826773",
-          "published_at": "09:22",
-          "stats": {
-            "youtube": {
-              "views": 1228,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP271",
-          "title": "티파니 콘서트 취소되자 '결혼하니까 외면' 글에 댓글 폭발 근황",
-          "youtube_url": "https://youtube.com/shorts/Spol8cXKrDE",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716374688519195911",
-          "published_at": "10:59",
-          "stats": {
-            "youtube": {
-              "views": 1034,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-07 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -77,7 +45,7 @@
         {
           "slot": "15:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -86,34 +54,18 @@
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP274",
-          "title": "조종사 시험 '합격·실패·포기' 세 가지 버전, 한준호 사과 근황",
-          "youtube_url": "https://youtube.com/shorts/C_CISCMvaIM",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716482176379850036",
-          "published_at": "17:59",
-          "stats": {
-            "youtube": {
-              "views": 1102,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-07 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -123,7 +75,7 @@
         {
           "slot": "22:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -131,8 +83,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3364,
-      "views_tiktok": 0
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -144,92 +96,52 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in28",
-          "title": "Chopra: Drop Abhishek, Not Samson",
-          "youtube_url": "https://youtube.com/shorts/V5RB8D6L-Cs",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:17",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 50,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in29",
-          "title": "Zaheer Abbas: BCCI Must Sit Gambhir Down",
-          "youtube_url": "https://youtube.com/shorts/4acUoGCSx6M",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:14",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 113,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in30",
-          "title": "Ponting: Sandpapergate May Never End",
-          "youtube_url": "https://youtube.com/shorts/fiIoyWuIYxw",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "15:00",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 51,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in31",
-          "title": "Akhtar to Gambhir: Apologise or Resign",
-          "youtube_url": "https://youtube.com/shorts/SLG6OoRjrqg",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "22:42",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 5,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -238,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 219,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -251,54 +163,44 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP20",
-          "title": "매일 밤 막차 종점까지 가던 할머니… 비 오는 날 기사가 따라가 본 이유 😭",
-          "youtube_url": "https://youtube.com/shorts/Jp62XZF4_qE",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "22:41",
-          "stats": {
-            "youtube": {
-              "views": 247,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-07 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null
         }
       ],
-      "views_youtube": 247,
+      "views_youtube": null,
       "views_tiktok": null
     }
   ],
   "totals": {
+    "youtube_done": 0,
+    "youtube_total": 13,
+    "tiktok_done": 0,
+    "tiktok_total": 7,
+    "done": 0,
+    "total": 20,
+    "views_youtube": null,
+    "views_tiktok": null
+  },
+  "next_slot": {
+    "channel": "Desi Scoop",
+    "time": "01:30",
+    "date": "2026-12-08",
+    "in_minutes": 89
+  },
+  "yesterday": {
+    "date": "2026-12-07",
     "youtube_done": 8,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
     "done": 11,
     "total": 20,
-    "views_youtube": 3830,
-    "views_tiktok": 0
-  },
-  "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "01:30",
-    "date": "2026-12-08",
-    "in_minutes": 104
-  },
-  "yesterday": {
-    "date": "2026-12-06",
-    "youtube_done": 10,
-    "youtube_total": 13,
-    "tiktok_done": 5,
-    "tiktok_total": 7,
-    "done": 15,
-    "total": 20,
-    "views_youtube": 6260,
+    "views_youtube": 3881,
     "views_tiktok": 0
   }
 }
