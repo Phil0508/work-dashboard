@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 10:45:38 KST",
+  "last_updated": "2026-12-07 11:00:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,30 +23,46 @@
           "published_at": "09:22",
           "stats": {
             "youtube": {
-              "views": 651,
+              "views": 766,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 10:30",
+              "fetched_at": "12-07 11:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-07 10:30",
+              "fetched_at": "12-07 11:00",
               "stale": false
             }
           }
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP271",
+          "title": "티파니 콘서트 취소되자 '결혼하니까 외면' 글에 댓글 폭발 근황",
+          "youtube_url": "https://youtube.com/shorts/Spol8cXKrDE",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716374688519195911",
+          "published_at": "10:59",
+          "stats": {
+            "youtube": {
+              "views": 100,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-07 11:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-07 11:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 651,
+      "views_youtube": 866,
       "views_tiktok": 0
     },
     {
@@ -125,7 +141,7 @@
               "views": 28,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 10:30",
+              "fetched_at": "12-07 11:00",
               "stale": false
             },
             "tiktok": null
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 679,
+    "views_youtube": 894,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-07",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-06",
