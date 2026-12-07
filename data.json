@@ -1,6 +1,6 @@
 {
   "today": "2026-12-07",
-  "last_updated": "2026-12-07 18:30:36 KST",
+  "last_updated": "2026-12-07 18:46:44 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -178,7 +178,7 @@
               "views": 56,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-07 18:15",
+              "fetched_at": "12-07 18:46",
               "stale": false
             },
             "tiktok": null
@@ -268,7 +268,7 @@
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-07",
-    "in_minutes": 89
+    "in_minutes": 73
   },
   "yesterday": {
     "date": "2026-12-06",
@@ -278,7 +278,7 @@
     "tiktok_total": 7,
     "done": 15,
     "total": 20,
-    "views_youtube": 6186,
+    "views_youtube": 6199,
     "views_tiktok": 0
   }
 }
