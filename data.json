@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 08:30:41 KST",
+  "last_updated": "2026-12-09 08:45:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,13 +14,29 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP284",
+          "title": "하룻밤 새 음주운전 646명 적발, 단속 경찰도 술 마셨다 근황",
+          "youtube_url": "https://youtube.com/shorts/pxJMM6G84y8",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717081452374002996",
+          "published_at": "08:43",
+          "stats": {
+            "youtube": {
+              "views": 115,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-09 08:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-09 08:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "10:30",
@@ -83,8 +99,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": null,
-      "views_tiktok": null
+      "views_youtube": 115,
+      "views_tiktok": 0
     },
     {
       "id": "desi",
@@ -106,10 +122,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 11,
+              "views": 12,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 08:15",
+              "fetched_at": "12-09 08:45",
               "stale": false
             },
             "tiktok": null
@@ -160,7 +176,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 11,
+      "views_youtube": 12,
       "views_tiktok": null
     },
     {
@@ -187,20 +203,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 1,
+    "youtube_done": 2,
     "youtube_total": 13,
-    "tiktok_done": 0,
+    "tiktok_done": 1,
     "tiktok_total": 7,
-    "done": 1,
+    "done": 3,
     "total": 20,
-    "views_youtube": 11,
-    "views_tiktok": null
+    "views_youtube": 127,
+    "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-09",
-    "in_minutes": 119
+    "in_minutes": 104
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -210,7 +226,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5654,
+    "views_youtube": 5648,
     "views_tiktok": 13
   }
 }
