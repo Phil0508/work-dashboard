@@ -1,6 +1,6 @@
 {
   "today": "2026-12-08",
-  "last_updated": "2026-12-08 22:30:36 KST",
+  "last_updated": "2026-12-08 22:45:33 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -49,17 +49,17 @@
           "published_at": "11:05",
           "stats": {
             "youtube": {
-              "views": 1084,
+              "views": 1096,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             }
           }
@@ -127,17 +127,17 @@
           "published_at": "17:33",
           "stats": {
             "youtube": {
-              "views": 1082,
+              "views": 1214,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             }
           }
@@ -170,16 +170,32 @@
         },
         {
           "slot": "22:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP283",
+          "title": "페이코 606만명 정보 유출, CI까지 털렸다 근황",
+          "youtube_url": "https://youtube.com/shorts/OAwwrSXALh0",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716924185427119367",
+          "published_at": "22:32",
+          "stats": {
+            "youtube": {
+              "views": 69,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-08 22:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-08 22:45",
+              "stale": false
+            }
+          }
         }
       ],
-      "views_youtube": 4312,
+      "views_youtube": 4525,
       "views_tiktok": 0
     },
     {
@@ -205,7 +221,7 @@
               "views": 84,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             },
             "tiktok": null
@@ -223,10 +239,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 61,
+              "views": 49,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             },
             "tiktok": null
@@ -244,10 +260,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 28,
+              "views": 36,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             },
             "tiktok": null
@@ -268,7 +284,7 @@
               "views": 0,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 22:15",
+              "fetched_at": "12-08 22:45",
               "stale": false
             },
             "tiktok": null
@@ -286,7 +302,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 173,
+      "views_youtube": 169,
       "views_tiktok": null
     },
     {
@@ -313,20 +329,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 10,
+    "youtube_done": 11,
     "youtube_total": 13,
-    "tiktok_done": 6,
+    "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 16,
+    "done": 18,
     "total": 20,
-    "views_youtube": 4485,
+    "views_youtube": 4694,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-08",
-    "in_minutes": 59
+    "in_minutes": 44
   },
   "yesterday": {
     "date": "2026-12-07",
@@ -336,7 +352,7 @@
     "tiktok_total": 7,
     "done": 12,
     "total": 20,
-    "views_youtube": 6110,
+    "views_youtube": 6117,
     "views_tiktok": 0
   }
 }
