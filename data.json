@@ -1,6 +1,6 @@
 {
   "today": "2026-12-08",
-  "last_updated": "2026-12-08 08:45:37 KST",
+  "last_updated": "2026-12-08 09:00:45 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,13 +14,29 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP277",
+          "title": "청담동 아파트 배달 오토바이 금지, 노조 기자회견 예고 근황",
+          "youtube_url": "https://www.youtube.com/shorts/WK-Q1dJibYY",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716708470908636437",
+          "published_at": "08:57",
+          "stats": {
+            "youtube": {
+              "views": 313,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-08 09:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-08 09:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "10:30",
@@ -83,8 +99,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": null,
-      "views_tiktok": null
+      "views_youtube": 313,
+      "views_tiktok": 0
     },
     {
       "id": "desi",
@@ -187,20 +203,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 1,
+    "youtube_done": 2,
     "youtube_total": 13,
-    "tiktok_done": 0,
+    "tiktok_done": 1,
     "tiktok_total": 7,
-    "done": 1,
+    "done": 3,
     "total": 20,
-    "views_youtube": 42,
-    "views_tiktok": null
+    "views_youtube": 355,
+    "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-08",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-07",
@@ -210,7 +226,7 @@
     "tiktok_total": 7,
     "done": 12,
     "total": 20,
-    "views_youtube": 5566,
+    "views_youtube": 5567,
     "views_tiktok": 0
   }
 }
