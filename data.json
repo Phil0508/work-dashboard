@@ -1,6 +1,6 @@
 {
   "today": "2026-12-08",
-  "last_updated": "2026-12-08 20:45:34 KST",
+  "last_updated": "2026-12-08 21:00:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 1108,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 20:30",
+              "fetched_at": "12-08 21:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-08 20:30",
+              "fetched_at": "12-08 21:00",
               "stale": false
             }
           }
@@ -78,14 +78,14 @@
               "views": 5,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 20:30",
+              "fetched_at": "12-08 21:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-08 20:30",
+              "fetched_at": "12-08 21:00",
               "stale": false
             }
           }
@@ -101,17 +101,17 @@
           "published_at": "15:51",
           "stats": {
             "youtube": {
-              "views": 975,
+              "views": 688,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 20:30",
+              "fetched_at": "12-08 21:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-08 20:30",
+              "fetched_at": "12-08 21:00",
               "stale": false
             }
           }
@@ -144,13 +144,29 @@
         },
         {
           "slot": "20:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP282",
+          "title": "70명 주식 리딩방, 나 빼고 69명이 바람잡이였다 근황",
+          "youtube_url": "https://youtube.com/shorts/9SGJSVtdn-4",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716893454516653330",
+          "published_at": "20:48",
+          "stats": {
+            "youtube": {
+              "views": 5,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-08 21:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-08 21:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "22:00",
@@ -163,7 +179,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 4254,
+      "views_youtube": 3972,
       "views_tiktok": 0
     },
     {
@@ -297,20 +313,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 9,
+    "youtube_done": 10,
     "youtube_total": 13,
-    "tiktok_done": 5,
+    "tiktok_done": 6,
     "tiktok_total": 7,
-    "done": 14,
+    "done": 16,
     "total": 20,
-    "views_youtube": 4423,
+    "views_youtube": 4141,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "22:00",
     "date": "2026-12-08",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-07",
@@ -320,7 +336,7 @@
     "tiktok_total": 7,
     "done": 12,
     "total": 20,
-    "views_youtube": 5976,
+    "views_youtube": 5997,
     "views_tiktok": 0
   }
 }
