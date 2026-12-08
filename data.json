@@ -1,6 +1,6 @@
 {
   "today": "2026-12-08",
-  "last_updated": "2026-12-08 17:30:34 KST",
+  "last_updated": "2026-12-08 17:45:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -52,14 +52,14 @@
               "views": 1047,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 17:15",
+              "fetched_at": "12-08 17:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-08 17:15",
+              "fetched_at": "12-08 17:45",
               "stale": false
             }
           }
@@ -118,13 +118,29 @@
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP281",
+          "title": "야스쿠니 논란 고고카레, 입장문 내고 오늘 명동 오픈 근황",
+          "youtube_url": "https://youtube.com/shorts/FyA2-CMoYss",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716846377447279890",
+          "published_at": "17:33",
+          "stats": {
+            "youtube": {
+              "views": 243,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-08 17:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-08 17:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -147,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2784,
+      "views_youtube": 3027,
       "views_tiktok": 0
     },
     {
@@ -170,10 +186,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 72,
+              "views": 82,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 17:15",
+              "fetched_at": "12-08 17:45",
               "stale": false
             },
             "tiktok": null
@@ -194,7 +210,7 @@
               "views": 19,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 17:15",
+              "fetched_at": "12-08 17:45",
               "stale": false
             },
             "tiktok": null
@@ -215,7 +231,7 @@
               "views": 0,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 17:15",
+              "fetched_at": "12-08 17:45",
               "stale": false
             },
             "tiktok": null
@@ -244,7 +260,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 91,
+      "views_youtube": 101,
       "views_tiktok": null
     },
     {
@@ -271,20 +287,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 7,
+    "youtube_done": 8,
     "youtube_total": 13,
-    "tiktok_done": 4,
+    "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 11,
+    "done": 13,
     "total": 20,
-    "views_youtube": 2875,
+    "views_youtube": 3128,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-08",
-    "in_minutes": 59
+    "in_minutes": 44
   },
   "yesterday": {
     "date": "2026-12-07",
@@ -294,7 +310,7 @@
     "tiktok_total": 7,
     "done": 12,
     "total": 20,
-    "views_youtube": 5926,
+    "views_youtube": 5916,
     "views_tiktok": 0
   }
 }
