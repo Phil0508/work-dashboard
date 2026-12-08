@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-08",
-  "last_updated": "2026-12-08 23:45:37 KST",
+  "today": "2026-12-09",
+  "last_updated": "2026-12-09 00:00:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,189 +14,77 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP277",
-          "title": "청담동 아파트 배달 오토바이 금지, 노조 기자회견 예고 근황",
-          "youtube_url": "https://www.youtube.com/shorts/WK-Q1dJibYY",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716708470908636437",
-          "published_at": "08:57",
-          "stats": {
-            "youtube": {
-              "views": 1114,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP278",
-          "title": "부산 산타버스, 올해도 민원으로 운행 중단 근황",
-          "youtube_url": "https://youtube.com/shorts/U109YQiFwCg",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716746016652872968",
-          "published_at": "11:05",
-          "stats": {
-            "youtube": {
-              "views": 1096,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP279",
-          "title": "촉법소년 13세로 하향 추진, 법무부 결정 근황",
-          "youtube_url": "https://youtube.com/shorts/ND4-2T114As",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716783785886403846",
-          "published_at": "13:26",
-          "stats": {
-            "youtube": {
-              "views": 5,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP280",
-          "title": "뉴진스 완전체 컴백은 없었다, 해린·혜인만 컴백 근황",
-          "youtube_url": "https://youtube.com/shorts/8e650vDUGik",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716818833432005896",
-          "published_at": "15:51",
-          "stats": {
-            "youtube": {
-              "views": 1039,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP281",
-          "title": "야스쿠니 논란 고고카레, 입장문 내고 오늘 명동 오픈 근황",
-          "youtube_url": "https://youtube.com/shorts/FyA2-CMoYss",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716846377447279890",
-          "published_at": "17:33",
-          "stats": {
-            "youtube": {
-              "views": 1164,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP282",
-          "title": "70명 주식 리딩방, 나 빼고 69명이 바람잡이였다 근황",
-          "youtube_url": "https://youtube.com/shorts/9SGJSVtdn-4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716893454516653330",
-          "published_at": "20:48",
-          "stats": {
-            "youtube": {
-              "views": 7,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP283",
-          "title": "페이코 606만명 정보 유출, CI까지 털렸다 근황",
-          "youtube_url": "https://youtube.com/shorts/OAwwrSXALh0",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716924185427119367",
-          "published_at": "22:32",
-          "stats": {
-            "youtube": {
-              "views": 330,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 4755,
-      "views_tiktok": 0
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -208,92 +96,52 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in33",
-          "title": "Ashwin: Iyer Axing Raises Many Questions",
-          "youtube_url": "https://youtube.com/shorts/2mySXk6sAUs",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:10",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 107,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in34",
-          "title": "Kapil Dev Slams Gambhir: 'Below the Belt'",
-          "youtube_url": "https://youtube.com/shorts/A-lZpR-JMQ4",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:14",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 63,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in35",
-          "title": "Ashwin: 'Cupboard Empty' Beyond Bumrah",
-          "youtube_url": "https://youtube.com/shorts/bEpL-6CA8tM",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "14:33",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 43,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in36",
-          "title": "Ashwin: Samson Must Score 600 Runs",
-          "youtube_url": "https://youtube.com/shorts/_MUWqIJGumE",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "19:14",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 21,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-08 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -302,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 234,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -316,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -329,30 +177,30 @@
     }
   ],
   "totals": {
+    "youtube_done": 0,
+    "youtube_total": 13,
+    "tiktok_done": 0,
+    "tiktok_total": 7,
+    "done": 0,
+    "total": 20,
+    "views_youtube": null,
+    "views_tiktok": null
+  },
+  "next_slot": {
+    "channel": "Desi Scoop",
+    "time": "01:30",
+    "date": "2026-12-09",
+    "in_minutes": 89
+  },
+  "yesterday": {
+    "date": "2026-12-08",
     "youtube_done": 11,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 4989,
-    "views_tiktok": 0
-  },
-  "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "01:30",
-    "date": "2026-12-09",
-    "in_minutes": 104
-  },
-  "yesterday": {
-    "date": "2026-12-07",
-    "youtube_done": 9,
-    "youtube_total": 13,
-    "tiktok_done": 3,
-    "tiktok_total": 7,
-    "done": 12,
-    "total": 20,
-    "views_youtube": 6135,
+    "views_youtube": 4993,
     "views_tiktok": 0
   }
 }
