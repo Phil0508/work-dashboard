@@ -1,6 +1,6 @@
 {
   "today": "2026-12-08",
-  "last_updated": "2026-12-08 11:00:38 KST",
+  "last_updated": "2026-12-08 11:15:33 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -40,13 +40,29 @@
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP278",
+          "title": "부산 산타버스, 올해도 민원으로 운행 중단 근황",
+          "youtube_url": "https://youtube.com/shorts/U109YQiFwCg",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7716746016652872968",
+          "published_at": "11:05",
+          "stats": {
+            "youtube": {
+              "views": 192,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-08 11:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-08 11:15",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 789,
+      "views_youtube": 981,
       "views_tiktok": 0
     },
     {
@@ -122,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 42,
+              "views": 56,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-08 10:45",
+              "fetched_at": "12-08 11:15",
               "stale": false
             },
             "tiktok": null
@@ -176,7 +192,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 42,
+      "views_youtube": 56,
       "views_tiktok": null
     },
     {
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 831,
+    "views_youtube": 1037,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-08",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-07",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 12,
     "total": 20,
-    "views_youtube": 5661,
+    "views_youtube": 5694,
     "views_tiktok": 0
   }
 }
