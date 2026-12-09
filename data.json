@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 10:00:35 KST",
+  "last_updated": "2026-12-09 10:15:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:43",
           "stats": {
             "youtube": {
-              "views": 589,
+              "views": 797,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 09:45",
+              "fetched_at": "12-09 10:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 09:45",
+              "fetched_at": "12-09 10:15",
               "stale": false
             }
           }
@@ -99,7 +99,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 589,
+      "views_youtube": 797,
       "views_tiktok": 0
     },
     {
@@ -122,10 +122,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 15,
+              "views": 12,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 09:45",
+              "fetched_at": "12-09 10:15",
               "stale": false
             },
             "tiktok": null
@@ -176,7 +176,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 15,
+      "views_youtube": 12,
       "views_tiktok": null
     },
     {
@@ -209,14 +209,14 @@
     "tiktok_total": 7,
     "done": 3,
     "total": 20,
-    "views_youtube": 604,
+    "views_youtube": 809,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-09",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -226,7 +226,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5681,
-    "views_tiktok": 21
+    "views_youtube": 5701,
+    "views_tiktok": 22
   }
 }
