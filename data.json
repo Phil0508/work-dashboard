@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 23:15:37 KST",
+  "last_updated": "2026-12-09 23:30:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -75,17 +75,17 @@
           "published_at": "13:54",
           "stats": {
             "youtube": {
-              "views": 1213,
+              "views": 1219,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 23:00",
+              "fetched_at": "12-09 23:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 23:00",
+              "fetched_at": "12-09 23:30",
               "stale": false
             }
           }
@@ -153,17 +153,17 @@
           "published_at": "21:26",
           "stats": {
             "youtube": {
-              "views": 755,
+              "views": 778,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 23:00",
+              "fetched_at": "12-09 23:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 23:00",
+              "fetched_at": "12-09 23:30",
               "stale": false
             }
           }
@@ -195,7 +195,7 @@
           }
         }
       ],
-      "views_youtube": 7800,
+      "views_youtube": 7829,
       "views_tiktok": 0
     },
     {
@@ -273,7 +273,7 @@
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -315,14 +315,14 @@
     "tiktok_total": 7,
     "done": 16,
     "total": 20,
-    "views_youtube": 8094,
+    "views_youtube": 8123,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
-    "time": "23:30",
-    "date": "2026-12-09",
-    "in_minutes": 14
+    "time": "01:30",
+    "date": "2026-12-10",
+    "in_minutes": 119
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -332,7 +332,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5928,
+    "views_youtube": 5924,
     "views_tiktok": 27
   }
 }
