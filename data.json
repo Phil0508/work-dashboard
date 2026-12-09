@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 13:45:34 KST",
+  "last_updated": "2026-12-09 14:00:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -66,13 +66,29 @@
         },
         {
           "slot": "13:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP286",
+          "title": "김유정, 백거짓 종영 직후 일본 사진에 갑론을박 근황",
+          "youtube_url": "https://youtube.com/shorts/HocmbcY58Ws",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717159426800635144",
+          "published_at": "13:54",
+          "stats": {
+            "youtube": {
+              "views": 221,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-09 14:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-09 14:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "15:00",
@@ -115,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2340,
+      "views_youtube": 2561,
       "views_tiktok": 0
     },
     {
@@ -171,7 +187,7 @@
         {
           "slot": "14:00",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -229,20 +245,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 4,
+    "youtube_done": 5,
     "youtube_total": 13,
-    "tiktok_done": 2,
+    "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 6,
+    "done": 8,
     "total": 20,
-    "views_youtube": 2383,
+    "views_youtube": 2604,
     "views_tiktok": 0
   },
   "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "14:00",
+    "channel": "짧은 근황",
+    "time": "15:00",
     "date": "2026-12-09",
-    "in_minutes": 14
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -252,7 +268,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5742,
+    "views_youtube": 5762,
     "views_tiktok": 25
   }
 }
