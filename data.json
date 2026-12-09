@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 17:30:33 KST",
+  "last_updated": "2026-12-09 17:45:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:43",
           "stats": {
             "youtube": {
-              "views": 1160,
+              "views": 1163,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:01",
           "stats": {
             "youtube": {
-              "views": 2049,
+              "views": 2122,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             }
           }
@@ -104,27 +104,43 @@
               "views": 741,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             }
           }
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP288",
+          "title": "'군대 안 갑니다' 웃던 이기혁, 두 달 만에 병역특례 서류 제출 근황",
+          "youtube_url": "https://www.youtube.com/shorts/www0j0POSGU",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717218349587107080",
+          "published_at": "17:38",
+          "stats": {
+            "youtube": {
+              "views": 192,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-09 17:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-09 17:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -147,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 5041,
+      "views_youtube": 5309,
       "views_tiktok": 0
     },
     {
@@ -173,7 +189,7 @@
               "views": 24,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             },
             "tiktok": null
@@ -191,10 +207,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 85,
+              "views": 108,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 17:15",
+              "fetched_at": "12-09 17:45",
               "stale": false
             },
             "tiktok": null
@@ -234,7 +250,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 109,
+      "views_youtube": 132,
       "views_tiktok": null
     },
     {
@@ -261,20 +277,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
-    "tiktok_done": 4,
+    "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 10,
+    "done": 12,
     "total": 20,
-    "views_youtube": 5150,
+    "views_youtube": 5441,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-09",
-    "in_minutes": 59
+    "in_minutes": 44
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -284,7 +300,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5841,
+    "views_youtube": 5834,
     "views_tiktok": 25
   }
 }
