@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 15:30:36 KST",
+  "last_updated": "2026-12-09 15:45:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 1160,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 15:15",
+              "fetched_at": "12-09 15:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 15:15",
+              "fetched_at": "12-09 15:45",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:01",
           "stats": {
             "youtube": {
-              "views": 1719,
+              "views": 1825,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 15:15",
+              "fetched_at": "12-09 15:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 15:15",
+              "fetched_at": "12-09 15:45",
               "stale": false
             }
           }
@@ -92,13 +92,29 @@
         },
         {
           "slot": "15:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP287",
+          "title": "SOOP 해킹당했다, 인증 토큰까지 털렸다 근황",
+          "youtube_url": "https://youtube.com/shorts/iMhihHqQOc8",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717188982060141876",
+          "published_at": "15:42",
+          "stats": {
+            "youtube": {
+              "views": 146,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-09 15:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-09 15:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "17:00",
@@ -131,7 +147,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3638,
+      "views_youtube": 3890,
       "views_tiktok": 0
     },
     {
@@ -157,7 +173,7 @@
               "views": 24,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 15:15",
+              "fetched_at": "12-09 15:45",
               "stale": false
             },
             "tiktok": null
@@ -178,7 +194,7 @@
               "views": 34,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 15:15",
+              "fetched_at": "12-09 15:45",
               "stale": false
             },
             "tiktok": null
@@ -245,20 +261,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
-    "tiktok_done": 3,
+    "tiktok_done": 4,
     "tiktok_total": 7,
-    "done": 8,
+    "done": 10,
     "total": 20,
-    "views_youtube": 3696,
+    "views_youtube": 3948,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "17:00",
     "date": "2026-12-09",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -268,7 +284,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5778,
+    "views_youtube": 5828,
     "views_tiktok": 25
   }
 }
