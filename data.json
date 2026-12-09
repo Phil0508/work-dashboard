@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 22:15:36 KST",
+  "last_updated": "2026-12-09 22:30:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -75,17 +75,17 @@
           "published_at": "13:54",
           "stats": {
             "youtube": {
-              "views": 1198,
+              "views": 1213,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:00",
+              "fetched_at": "12-09 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 22:00",
+              "fetched_at": "12-09 22:30",
               "stale": false
             }
           }
@@ -153,17 +153,17 @@
           "published_at": "21:26",
           "stats": {
             "youtube": {
-              "views": 513,
+              "views": 738,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:00",
+              "fetched_at": "12-09 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 22:00",
+              "fetched_at": "12-09 22:30",
               "stale": false
             }
           }
@@ -179,7 +179,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 7050,
+      "views_youtube": 7290,
       "views_tiktok": 0
     },
     {
@@ -299,14 +299,14 @@
     "tiktok_total": 7,
     "done": 14,
     "total": 20,
-    "views_youtube": 7264,
+    "views_youtube": 7504,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-09",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -316,7 +316,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5892,
+    "views_youtube": 5894,
     "views_tiktok": 26
   }
 }
