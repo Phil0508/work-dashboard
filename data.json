@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-09",
-  "last_updated": "2026-12-09 23:45:36 KST",
+  "today": "2026-12-10",
+  "last_updated": "2026-12-10 00:00:43 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,189 +14,77 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP284",
-          "title": "하룻밤 새 음주운전 646명 적발, 단속 경찰도 술 마셨다 근황",
-          "youtube_url": "https://youtube.com/shorts/pxJMM6G84y8",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717081452374002996",
-          "published_at": "08:43",
-          "stats": {
-            "youtube": {
-              "views": 1164,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP285",
-          "title": "로다주, 시무 리우 패싱에 또 터진 인종차별 논란 근황",
-          "youtube_url": "https://youtube.com/shorts/GYbKmMeUpEs",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717117577952021766",
-          "published_at": "11:01",
-          "stats": {
-            "youtube": {
-              "views": 2423,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP286",
-          "title": "김유정, 백거짓 종영 직후 일본 사진에 갑론을박 근황",
-          "youtube_url": "https://youtube.com/shorts/HocmbcY58Ws",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717159426800635144",
-          "published_at": "13:54",
-          "stats": {
-            "youtube": {
-              "views": 1219,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP287",
-          "title": "SOOP 해킹당했다, 인증 토큰까지 털렸다 근황",
-          "youtube_url": "https://youtube.com/shorts/iMhihHqQOc8",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717188982060141876",
-          "published_at": "15:42",
-          "stats": {
-            "youtube": {
-              "views": 1036,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP288",
-          "title": "'군대 안 갑니다' 웃던 이기혁, 두 달 만에 병역특례 서류 제출 근황",
-          "youtube_url": "https://www.youtube.com/shorts/www0j0POSGU",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717218349587107080",
-          "published_at": "17:38",
-          "stats": {
-            "youtube": {
-              "views": 706,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP289",
-          "title": "닝닝 '개소리 하시고 계세요', 댓글 저격에 누리꾼 맞대응 근황",
-          "youtube_url": "https://youtube.com/shorts/Fzp_YOgnbpI",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717274441549417736",
-          "published_at": "21:26",
-          "stats": {
-            "youtube": {
-              "views": 778,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP290",
-          "title": "스탬프 1695만 개 증발, 컴포즈커피에 과징금 13억 근황",
-          "youtube_url": "https://youtube.com/shorts/0a1TEcTupK0",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717304154531663105",
-          "published_at": "23:03",
-          "stats": {
-            "youtube": {
-              "views": 477,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 7803,
-      "views_tiktok": 0
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -208,50 +96,30 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in38",
-          "title": "Cummins: We Failed Smith and Warner",
-          "youtube_url": "https://youtube.com/shorts/FxqL5mgz1Fo",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:09",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 30,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in39",
-          "title": "Ashwin: India's Bowling Cupboard Is Empty",
-          "youtube_url": "https://youtube.com/shorts/3cner490SH0",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:03",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 189,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-09 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -262,7 +130,7 @@
         {
           "slot": "18:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -273,7 +141,7 @@
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -282,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 219,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -296,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -309,30 +177,30 @@
     }
   ],
   "totals": {
+    "youtube_done": 0,
+    "youtube_total": 13,
+    "tiktok_done": 0,
+    "tiktok_total": 7,
+    "done": 0,
+    "total": 20,
+    "views_youtube": null,
+    "views_tiktok": null
+  },
+  "next_slot": {
+    "channel": "Desi Scoop",
+    "time": "01:30",
+    "date": "2026-12-10",
+    "in_minutes": 89
+  },
+  "yesterday": {
+    "date": "2026-12-09",
     "youtube_done": 9,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
     "done": 16,
     "total": 20,
-    "views_youtube": 8022,
+    "views_youtube": 8053,
     "views_tiktok": 0
-  },
-  "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "01:30",
-    "date": "2026-12-10",
-    "in_minutes": 104
-  },
-  "yesterday": {
-    "date": "2026-12-08",
-    "youtube_done": 11,
-    "youtube_total": 13,
-    "tiktok_done": 7,
-    "tiktok_total": 7,
-    "done": 18,
-    "total": 20,
-    "views_youtube": 5917,
-    "views_tiktok": 27
   }
 }
