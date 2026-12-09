@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 23:00:53 KST",
+  "last_updated": "2026-12-09 23:15:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 1164,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             }
           }
@@ -52,14 +52,14 @@
               "views": 2423,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             }
           }
@@ -101,17 +101,17 @@
           "published_at": "15:42",
           "stats": {
             "youtube": {
-              "views": 1028,
+              "views": 1036,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             }
           }
@@ -127,17 +127,17 @@
           "published_at": "17:38",
           "stats": {
             "youtube": {
-              "views": 706,
+              "views": 1028,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             }
           }
@@ -170,16 +170,32 @@
         },
         {
           "slot": "22:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP290",
+          "title": "스탬프 1695만 개 증발, 컴포즈커피에 과징금 13억 근황",
+          "youtube_url": "https://youtube.com/shorts/0a1TEcTupK0",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717304154531663105",
+          "published_at": "23:03",
+          "stats": {
+            "youtube": {
+              "views": 181,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-09 23:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-09 23:15",
+              "stale": false
+            }
+          }
         }
       ],
-      "views_youtube": 7289,
+      "views_youtube": 7800,
       "views_tiktok": 0
     },
     {
@@ -205,7 +221,7 @@
               "views": 37,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             },
             "tiktok": null
@@ -223,10 +239,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 246,
+              "views": 257,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 22:45",
+              "fetched_at": "12-09 23:15",
               "stale": false
             },
             "tiktok": null
@@ -266,7 +282,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 283,
+      "views_youtube": 294,
       "views_tiktok": null
     },
     {
@@ -293,20 +309,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 8,
+    "youtube_done": 9,
     "youtube_total": 13,
-    "tiktok_done": 6,
+    "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 14,
+    "done": 16,
     "total": 20,
-    "views_youtube": 7572,
+    "views_youtube": 8094,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-09",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -316,7 +332,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5907,
+    "views_youtube": 5928,
     "views_tiktok": 27
   }
 }
