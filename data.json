@@ -1,6 +1,6 @@
 {
   "today": "2026-12-09",
-  "last_updated": "2026-12-09 11:00:36 KST",
+  "last_updated": "2026-12-09 11:15:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,30 +23,46 @@
           "published_at": "08:43",
           "stats": {
             "youtube": {
-              "views": 813,
+              "views": 855,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 10:45",
+              "fetched_at": "12-09 11:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-09 10:45",
+              "fetched_at": "12-09 11:15",
               "stale": false
             }
           }
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP285",
+          "title": "로다주, 시무 리우 패싱에 또 터진 인종차별 논란 근황",
+          "youtube_url": "https://youtube.com/shorts/GYbKmMeUpEs",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717117577952021766",
+          "published_at": "11:01",
+          "stats": {
+            "youtube": {
+              "views": 217,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-09 11:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-09 11:15",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 813,
+      "views_youtube": 1072,
       "views_tiktok": 0
     },
     {
@@ -122,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 21,
+              "views": 12,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-09 10:45",
+              "fetched_at": "12-09 11:15",
               "stale": false
             },
             "tiktok": null
@@ -176,7 +192,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 21,
+      "views_youtube": 12,
       "views_tiktok": null
     },
     {
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 834,
+    "views_youtube": 1084,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-09",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-08",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 5711,
+    "views_youtube": 5714,
     "views_tiktok": 23
   }
 }
