@@ -1,6 +1,6 @@
 {
   "today": "2026-12-10",
-  "last_updated": "2026-12-10 11:45:37 KST",
+  "last_updated": "2026-12-10 12:00:44 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -40,13 +40,29 @@
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP292",
+          "title": "아스팔트 눕자·의원직 던져, 조희대 탄핵 표결 앞둔 국회 근황",
+          "youtube_url": "https://youtube.com/shorts/mK-sKTudsxA",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717501244524334356",
+          "published_at": "11:42",
+          "stats": {
+            "youtube": {
+              "views": 179,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-10 12:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-10 12:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 766,
+      "views_youtube": 945,
       "views_tiktok": 0
     },
     {
@@ -193,20 +209,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 1,
+    "youtube_done": 2,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 2,
+    "done": 4,
     "total": 20,
-    "views_youtube": 766,
+    "views_youtube": 945,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-10",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-09",
@@ -216,7 +232,7 @@
     "tiktok_total": 7,
     "done": 16,
     "total": 20,
-    "views_youtube": 10123,
+    "views_youtube": 10134,
     "views_tiktok": 0
   }
 }
