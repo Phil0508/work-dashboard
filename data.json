@@ -1,6 +1,6 @@
 {
   "today": "2026-12-10",
-  "last_updated": "2026-12-10 10:00:42 KST",
+  "last_updated": "2026-12-10 10:15:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,13 +14,29 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP291",
+          "title": "초등 덧셈 4연속 오답, 한준호 청문회 앞두고 논란 3개 근황",
+          "youtube_url": "https://youtube.com/shorts/JaO4UDy7zrk",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7717461546133114113",
+          "published_at": "10:01",
+          "stats": {
+            "youtube": {
+              "views": 607,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-10 10:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-10 10:15",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "10:30",
@@ -83,8 +99,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": null,
-      "views_tiktok": null
+      "views_youtube": 607,
+      "views_tiktok": 0
     },
     {
       "id": "desi",
@@ -177,20 +193,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 0,
+    "youtube_done": 1,
     "youtube_total": 13,
-    "tiktok_done": 0,
+    "tiktok_done": 1,
     "tiktok_total": 7,
-    "done": 0,
+    "done": 2,
     "total": 20,
-    "views_youtube": null,
-    "views_tiktok": null
+    "views_youtube": 607,
+    "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-10",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-09",
@@ -200,7 +216,7 @@
     "tiktok_total": 7,
     "done": 16,
     "total": 20,
-    "views_youtube": 10062,
+    "views_youtube": 10097,
     "views_tiktok": 0
   }
 }
