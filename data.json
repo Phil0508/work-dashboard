@@ -1,6 +1,6 @@
 {
   "today": "2026-12-13",
-  "last_updated": "2026-12-13 00:02:03 KST",
+  "last_updated": "2026-12-13 00:15:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -190,15 +190,15 @@
     "channel": "Desi Scoop",
     "time": "01:30",
     "date": "2026-12-13",
-    "in_minutes": 87
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-12",
-    "youtube_done": 11,
+    "youtube_done": 12,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 18,
+    "done": 19,
     "total": 20,
     "views_youtube": 7546,
     "views_tiktok": 0
