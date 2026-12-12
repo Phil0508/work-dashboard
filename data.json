@@ -1,6 +1,6 @@
 {
   "today": "2026-12-13",
-  "last_updated": "2026-12-13 01:45:34 KST",
+  "last_updated": "2026-12-13 02:00:33 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -96,14 +96,24 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in58",
+          "title": "Mendis: 'We Don't Look at Names'",
+          "youtube_url": "https://youtube.com/shorts/J7tcK2VAlg0",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "22:00"
+          "published_at": "01:30",
+          "ist": "22:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-13 02:00",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "11:30",
@@ -150,7 +160,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": null,
+      "views_youtube": 0,
       "views_tiktok": null
     },
     {
@@ -177,20 +187,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 0,
+    "youtube_done": 1,
     "youtube_total": 13,
     "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 0,
+    "done": 1,
     "total": 20,
-    "views_youtube": null,
+    "views_youtube": 0,
     "views_tiktok": null
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "08:00",
     "date": "2026-12-13",
-    "in_minutes": 374
+    "in_minutes": 359
   },
   "yesterday": {
     "date": "2026-12-12",
@@ -200,7 +210,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8650,
+    "views_youtube": 8775,
     "views_tiktok": 0
   }
 }
