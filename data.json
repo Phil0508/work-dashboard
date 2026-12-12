@@ -1,6 +1,6 @@
 {
   "today": "2026-12-13",
-  "last_updated": "2026-12-13 08:00:52 KST",
+  "last_updated": "2026-12-13 08:15:39 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -173,25 +173,35 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "EP24",
+          "title": "매일 새벽 산 입구 돌계단을 빗자루로 쓸던 할아버지… 정작 한 번도 산에 오르지 못한 이유 😭",
+          "youtube_url": "https://youtube.com/shorts/pS6i3A6bPag",
           "tiktok_url": null,
-          "published_at": null
+          "published_at": "08:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-13 08:15",
+              "stale": false
+            },
+            "tiktok": null
+          }
         }
       ],
-      "views_youtube": null,
+      "views_youtube": 0,
       "views_tiktok": null
     }
   ],
   "totals": {
-    "youtube_done": 1,
+    "youtube_done": 2,
     "youtube_total": 13,
     "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 1,
+    "done": 2,
     "total": 20,
     "views_youtube": 26,
     "views_tiktok": null
@@ -200,7 +210,7 @@
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-13",
-    "in_minutes": 149
+    "in_minutes": 134
   },
   "yesterday": {
     "date": "2026-12-12",
@@ -210,7 +220,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 10154,
+    "views_youtube": 10164,
     "views_tiktok": 0
   }
 }
