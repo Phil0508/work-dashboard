@@ -1,6 +1,6 @@
 {
   "today": "2026-12-13",
-  "last_updated": "2026-12-13 23:15:40 KST",
+  "last_updated": "2026-12-13 23:30:41 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -106,10 +106,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 95,
+              "views": 106,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-13 23:00",
+              "fetched_at": "12-13 23:30",
               "stale": false
             },
             "tiktok": null
@@ -151,7 +151,7 @@
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -160,7 +160,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 95,
+      "views_youtube": 106,
       "views_tiktok": null
     },
     {
@@ -203,14 +203,14 @@
     "tiktok_total": 7,
     "done": 2,
     "total": 20,
-    "views_youtube": 439,
+    "views_youtube": 450,
     "views_tiktok": null
   },
   "next_slot": {
     "channel": "Desi Scoop",
-    "time": "23:30",
-    "date": "2026-12-13",
-    "in_minutes": 14
+    "time": "01:30",
+    "date": "2026-12-14",
+    "in_minutes": 119
   },
   "yesterday": {
     "date": "2026-12-12",
@@ -220,7 +220,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 11147,
+    "views_youtube": 11149,
     "views_tiktok": 0
   }
 }
