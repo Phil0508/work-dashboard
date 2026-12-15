@@ -1,6 +1,6 @@
 {
   "today": "2026-12-16",
-  "last_updated": "2026-12-16 08:15:43 KST",
+  "last_updated": "2026-12-16 08:30:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -173,25 +173,35 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "EP27",
+          "title": "한겨울 새벽 모든 집 초인종을 눌러 대던 경비 할아버지… 짜증 내며 문을 연 주민들이 잠시 뒤 마주한 광경 😭",
+          "youtube_url": "https://youtube.com/shorts/hsnJY0DaMDQ",
           "tiktok_url": null,
-          "published_at": null
+          "published_at": "08:30",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-16 08:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         }
       ],
-      "views_youtube": null,
+      "views_youtube": 0,
       "views_tiktok": null
     }
   ],
   "totals": {
-    "youtube_done": 1,
+    "youtube_done": 2,
     "youtube_total": 13,
     "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 1,
+    "done": 2,
     "total": 20,
     "views_youtube": 253,
     "views_tiktok": null
@@ -200,7 +210,7 @@
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-16",
-    "in_minutes": 134
+    "in_minutes": 119
   },
   "yesterday": {
     "date": "2026-12-15",
@@ -210,7 +220,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 16363,
+    "views_youtube": 16360,
     "views_tiktok": 24
   }
 }
