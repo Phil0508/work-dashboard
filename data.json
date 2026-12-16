@@ -1,6 +1,6 @@
 {
   "today": "2026-12-16",
-  "last_updated": "2026-12-16 14:15:35 KST",
+  "last_updated": "2026-12-16 14:30:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1170,
+              "views": 1105,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 14:00",
+              "fetched_at": "12-16 14:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 14:00",
+              "fetched_at": "12-16 14:30",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 92,
+              "views": 109,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 14:00",
+              "fetched_at": "12-16 14:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 14:00",
+              "fetched_at": "12-16 14:30",
               "stale": false
             }
           }
@@ -131,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2297,
+      "views_youtube": 2249,
       "views_tiktok": 0
     },
     {
@@ -186,14 +186,24 @@
         },
         {
           "slot": "14:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in75",
+          "title": "Kaif: Even Chappell Didn't Attack Like This",
+          "youtube_url": "https://youtube.com/shorts/fzyonrqJWzE",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "10:30"
+          "published_at": "14:30",
+          "ist": "10:30",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-16 14:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "18:30",
@@ -240,35 +250,35 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 149,
+              "views": 164,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 14:00",
+              "fetched_at": "12-16 14:30",
               "stale": false
             },
             "tiktok": null
           }
         }
       ],
-      "views_youtube": 149,
+      "views_youtube": 164,
       "views_tiktok": null
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 9,
+    "done": 10,
     "total": 20,
-    "views_youtube": 2799,
+    "views_youtube": 2766,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "15:00",
     "date": "2026-12-16",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-15",
@@ -278,7 +288,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 16725,
+    "views_youtube": 16732,
     "views_tiktok": 24
   }
 }
