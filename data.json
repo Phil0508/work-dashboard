@@ -1,6 +1,6 @@
 {
   "today": "2026-12-16",
-  "last_updated": "2026-12-16 11:30:34 KST",
+  "last_updated": "2026-12-16 11:45:33 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 120,
+              "views": 405,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 11:15",
+              "fetched_at": "12-16 11:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 11:15",
+              "fetched_at": "12-16 11:45",
               "stale": false
             }
           }
@@ -115,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1014,
+      "views_youtube": 1299,
       "views_tiktok": 0
     },
     {
@@ -138,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 281,
+              "views": 253,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 11:15",
+              "fetched_at": "12-16 11:45",
               "stale": false
             },
             "tiktok": null
@@ -149,14 +149,24 @@
         },
         {
           "slot": "11:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in74",
+          "title": "Kaif: Kohli Gesture Shows Team Mistrust",
+          "youtube_url": "https://youtube.com/shorts/XCb7_Df5R9c",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "08:00"
+          "published_at": "12:00",
+          "ist": "08:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-16 11:45",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "14:00",
@@ -192,7 +202,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 281,
+      "views_youtube": 253,
       "views_tiktok": null
     },
     {
@@ -229,20 +239,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 4,
+    "youtube_done": 5,
     "youtube_total": 13,
     "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 6,
+    "done": 7,
     "total": 20,
-    "views_youtube": 1390,
+    "views_youtube": 1647,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-16",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-15",
@@ -252,7 +262,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 16591,
+    "views_youtube": 16596,
     "views_tiktok": 24
   }
 }
