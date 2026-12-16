@@ -1,6 +1,6 @@
 {
   "today": "2026-12-16",
-  "last_updated": "2026-12-16 20:30:45 KST",
+  "last_updated": "2026-12-16 20:45:47 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -52,14 +52,14 @@
               "views": 1150,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 20:15",
+              "fetched_at": "12-16 20:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 20:15",
+              "fetched_at": "12-16 20:45",
               "stale": false
             }
           }
@@ -127,30 +127,46 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 839,
+              "views": 1061,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 20:15",
+              "fetched_at": "12-16 20:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 20:15",
+              "fetched_at": "12-16 20:45",
               "stale": false
             }
           }
         },
         {
           "slot": "20:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP338",
+          "title": "\\",
+          "youtube_url": "https://youtube.com/shorts/683B9OBRYjE",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7719862819553889543",
+          "published_at": "20:30",
+          "stats": {
+            "youtube": {
+              "views": 42,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-16 20:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-16 20:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "22:00",
@@ -163,7 +179,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 4069,
+      "views_youtube": 4333,
       "views_tiktok": 0
     },
     {
@@ -186,10 +202,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 371,
+              "views": 350,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 20:15",
+              "fetched_at": "12-16 20:45",
               "stale": false
             },
             "tiktok": null
@@ -207,10 +223,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 333,
+              "views": 345,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 20:15",
+              "fetched_at": "12-16 20:45",
               "stale": false
             },
             "tiktok": null
@@ -270,7 +286,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 1125,
+      "views_youtube": 1116,
       "views_tiktok": null
     },
     {
@@ -307,20 +323,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 10,
+    "youtube_done": 11,
     "youtube_total": 13,
-    "tiktok_done": 5,
+    "tiktok_done": 6,
     "tiktok_total": 7,
-    "done": 15,
+    "done": 17,
     "total": 20,
-    "views_youtube": 5625,
+    "views_youtube": 5880,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "22:00",
     "date": "2026-12-16",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-15",
@@ -330,7 +346,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 16937,
+    "views_youtube": 16939,
     "views_tiktok": 24
   }
 }
