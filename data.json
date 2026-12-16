@@ -1,6 +1,6 @@
 {
   "today": "2026-12-16",
-  "last_updated": "2026-12-16 18:45:40 KST",
+  "last_updated": "2026-12-16 19:00:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1185,
+              "views": 1205,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 258,
+              "views": 282,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             }
           }
@@ -101,17 +101,17 @@
           "published_at": "15:30",
           "stats": {
             "youtube": {
-              "views": 491,
+              "views": 515,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             }
           }
@@ -163,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3767,
+      "views_youtube": 3835,
       "views_tiktok": 0
     },
     {
@@ -228,10 +228,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 274,
+              "views": 307,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             },
             "tiktok": null
@@ -239,14 +239,24 @@
         },
         {
           "slot": "18:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in76",
+          "title": "Shastri: Remember Whose Badge You Wear",
+          "youtube_url": "https://youtube.com/shorts/5x5mudEjoAg",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "15:00"
+          "published_at": "19:00",
+          "ist": "15:00",
+          "stats": {
+            "youtube": {
+              "views": 1,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-16 19:00",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "23:30",
@@ -260,7 +270,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 882,
+      "views_youtube": 916,
       "views_tiktok": null
     },
     {
@@ -282,35 +292,35 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 330,
+              "views": 359,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-16 18:30",
+              "fetched_at": "12-16 19:00",
               "stale": false
             },
             "tiktok": null
           }
         }
       ],
-      "views_youtube": 330,
+      "views_youtube": 359,
       "views_tiktok": null
     }
   ],
   "totals": {
-    "youtube_done": 9,
+    "youtube_done": 10,
     "youtube_total": 13,
     "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 14,
+    "done": 15,
     "total": 20,
-    "views_youtube": 4979,
+    "views_youtube": 5110,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-16",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-15",
@@ -320,7 +330,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 16838,
+    "views_youtube": 16846,
     "views_tiktok": 24
   }
 }
