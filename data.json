@@ -1,6 +1,6 @@
 {
   "today": "2026-12-17",
-  "last_updated": "2026-12-17 08:30:36 KST",
+  "last_updated": "2026-12-17 08:45:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -198,17 +198,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 0,
+              "views": 3,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-17 08:15",
+              "fetched_at": "12-17 08:45",
               "stale": false
             },
             "tiktok": null
           }
         }
       ],
-      "views_youtube": 0,
+      "views_youtube": 3,
       "views_tiktok": null
     }
   ],
@@ -219,14 +219,14 @@
     "tiktok_total": 7,
     "done": 4,
     "total": 20,
-    "views_youtube": 364,
+    "views_youtube": 367,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-17",
-    "in_minutes": 119
+    "in_minutes": 104
   },
   "yesterday": {
     "date": "2026-12-16",
@@ -236,7 +236,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 10203,
+    "views_youtube": 10173,
     "views_tiktok": 0
   }
 }
