@@ -1,6 +1,6 @@
 {
   "today": "2026-12-17",
-  "last_updated": "2026-12-17 18:45:36 KST",
+  "last_updated": "2026-12-17 19:00:40 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -33,7 +33,7 @@
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-17 18:30",
+              "fetched_at": "12-17 19:00",
               "stale": false
             }
           }
@@ -85,7 +85,7 @@
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-17 18:30",
+              "fetched_at": "12-17 19:00",
               "stale": false
             }
           }
@@ -111,7 +111,7 @@
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-17 18:30",
+              "fetched_at": "12-17 19:00",
               "stale": false
             }
           }
@@ -173,7 +173,7 @@
               "views": 341,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-17 18:30",
+              "fetched_at": "12-17 19:00",
               "stale": false
             },
             "tiktok": null
@@ -215,7 +215,7 @@
               "views": 50,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-17 18:30",
+              "fetched_at": "12-17 19:00",
               "stale": false
             },
             "tiktok": null
@@ -223,14 +223,24 @@
         },
         {
           "slot": "18:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in81",
+          "title": "Livingstone, Marsh Banned For Life?",
+          "youtube_url": "https://youtube.com/shorts/0kZDn_RC24E",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "15:00"
+          "published_at": "19:00",
+          "ist": "15:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-17 19:00",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "23:30",
@@ -266,35 +276,35 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 993,
+              "views": 1005,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-17 18:30",
+              "fetched_at": "12-17 19:00",
               "stale": false
             },
             "tiktok": null
           }
         }
       ],
-      "views_youtube": 993,
+      "views_youtube": 1005,
       "views_tiktok": null
     }
   ],
   "totals": {
-    "youtube_done": 8,
+    "youtube_done": 9,
     "youtube_total": 13,
     "tiktok_done": 4,
     "tiktok_total": 7,
-    "done": 12,
+    "done": 13,
     "total": 20,
-    "views_youtube": 6028,
+    "views_youtube": 6040,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-17",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-16",
@@ -304,7 +314,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 10717,
+    "views_youtube": 10718,
     "views_tiktok": 0
   }
 }
