@@ -1,6 +1,6 @@
 {
   "today": "2026-12-17",
-  "last_updated": "2026-12-17 11:00:34 KST",
+  "last_updated": "2026-12-17 11:15:39 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -40,13 +40,29 @@
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP341",
+          "title": "\\",
+          "youtube_url": "https://youtube.com/shorts/-z98PLyqMOg",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7720090204521925889",
+          "published_at": "11:00",
+          "stats": {
+            "youtube": {
+              "views": 53,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-17 11:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-17 11:15",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 832,
+      "views_youtube": 885,
       "views_tiktok": 0
     },
     {
@@ -198,35 +214,35 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 372,
+              "views": 484,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-17 10:46",
+              "fetched_at": "12-17 11:15",
               "stale": false
             },
             "tiktok": null
           }
         }
       ],
-      "views_youtube": 372,
+      "views_youtube": 484,
       "views_tiktok": null
     }
   ],
   "totals": {
-    "youtube_done": 3,
+    "youtube_done": 4,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 4,
+    "done": 6,
     "total": 20,
-    "views_youtube": 1499,
+    "views_youtube": 1664,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-17",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-16",
@@ -236,7 +252,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 10387,
+    "views_youtube": 10444,
     "views_tiktok": 0
   }
 }
