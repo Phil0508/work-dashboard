@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-18",
-  "last_updated": "2026-12-18 23:45:49 KST",
+  "today": "2026-12-19",
+  "last_updated": "2026-12-19 00:00:43 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -15,7 +15,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -25,7 +25,7 @@
         {
           "slot": "10:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -35,7 +35,7 @@
         {
           "slot": "13:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -45,7 +45,7 @@
         {
           "slot": "15:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -55,7 +55,7 @@
         {
           "slot": "17:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -65,7 +65,7 @@
         {
           "slot": "20:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -75,7 +75,7 @@
         {
           "slot": "22:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -96,29 +96,19 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in83",
-          "title": "Gavaskar: 'Don't Question Rohit's Place'",
-          "youtube_url": "https://youtube.com/shorts/bTFpD9fuG7I",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:00",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 154,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-18 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -129,7 +119,7 @@
         {
           "slot": "14:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -140,7 +130,7 @@
         {
           "slot": "18:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -151,7 +141,7 @@
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -160,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 154,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -174,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -187,6 +177,23 @@
     }
   ],
   "totals": {
+    "youtube_done": 0,
+    "youtube_total": 13,
+    "tiktok_done": 0,
+    "tiktok_total": 7,
+    "done": 0,
+    "total": 20,
+    "views_youtube": null,
+    "views_tiktok": null
+  },
+  "next_slot": {
+    "channel": "Desi Scoop",
+    "time": "01:30",
+    "date": "2026-12-19",
+    "in_minutes": 89
+  },
+  "yesterday": {
+    "date": "2026-12-18",
     "youtube_done": 1,
     "youtube_total": 13,
     "tiktok_done": 0,
@@ -195,22 +202,5 @@
     "total": 20,
     "views_youtube": 154,
     "views_tiktok": null
-  },
-  "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "01:30",
-    "date": "2026-12-19",
-    "in_minutes": 104
-  },
-  "yesterday": {
-    "date": "2026-12-17",
-    "youtube_done": 9,
-    "youtube_total": 13,
-    "tiktok_done": 4,
-    "tiktok_total": 7,
-    "done": 13,
-    "total": 20,
-    "views_youtube": 7996,
-    "views_tiktok": 0
   }
 }
