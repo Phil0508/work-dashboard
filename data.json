@@ -1,6 +1,6 @@
 {
   "today": "2026-12-19",
-  "last_updated": "2026-12-19 22:15:37 KST",
+  "last_updated": "2026-12-19 22:30:38 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -33,7 +33,7 @@
               "views": 90,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-19 22:00",
+              "fetched_at": "12-19 22:30",
               "stale": false
             }
           }
@@ -59,7 +59,7 @@
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-19 22:00",
+              "fetched_at": "12-19 22:30",
               "stale": false
             }
           }
@@ -78,14 +78,14 @@
               "views": 912,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 22:00",
+              "fetched_at": "12-19 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 9,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-19 22:00",
+              "fetched_at": "12-19 22:30",
               "stale": false
             }
           }
@@ -101,17 +101,17 @@
           "published_at": "15:30",
           "stats": {
             "youtube": {
-              "views": 492,
+              "views": 510,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 22:00",
+              "fetched_at": "12-19 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-19 22:00",
+              "fetched_at": "12-19 22:30",
               "stale": false
             }
           }
@@ -170,16 +170,32 @@
         },
         {
           "slot": "22:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP355",
+          "title": "같은 팀인데 인사 좀 해주세요",
+          "youtube_url": "https://youtube.com/shorts/0a_cze5-j28",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721003993064951092",
+          "published_at": "22:30",
+          "stats": {
+            "youtube": {
+              "views": 2,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-19 22:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-19 22:30",
+              "stale": false
+            }
+          }
         }
       ],
-      "views_youtube": 5136,
+      "views_youtube": 5156,
       "views_tiktok": 138
     },
     {
@@ -313,20 +329,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 10,
+    "youtube_done": 11,
     "youtube_total": 13,
-    "tiktok_done": 6,
+    "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 16,
+    "done": 18,
     "total": 20,
-    "views_youtube": 5383,
+    "views_youtube": 5403,
     "views_tiktok": 138
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-19",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-18",
@@ -337,6 +353,6 @@
     "done": 11,
     "total": 20,
     "views_youtube": 2991,
-    "views_tiktok": 352
+    "views_tiktok": 355
   }
 }
