@@ -1,6 +1,6 @@
 {
   "today": "2026-12-19",
-  "last_updated": "2026-12-19 17:00:37 KST",
+  "last_updated": "2026-12-19 17:15:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1072,
+              "views": 1102,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 16:45",
+              "fetched_at": "12-19 17:15",
               "stale": false
             },
             "tiktok": {
@@ -52,7 +52,7 @@
               "views": 1118,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 16:45",
+              "fetched_at": "12-19 17:15",
               "stale": false
             },
             "tiktok": {
@@ -118,13 +118,29 @@
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP353",
+          "title": "조공 바치듯이 줄 건데",
+          "youtube_url": "https://youtube.com/shorts/uFoFAq0qEOY",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7720925221259201798",
+          "published_at": "17:30",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-19 17:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-19 17:15",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -147,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2872,
+      "views_youtube": 2902,
       "views_tiktok": 89
     },
     {
@@ -170,10 +186,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 124,
+              "views": 141,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 16:45",
+              "fetched_at": "12-19 17:15",
               "stale": false
             },
             "tiktok": null
@@ -191,10 +207,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 0,
+              "views": 22,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 16:45",
+              "fetched_at": "12-19 17:15",
               "stale": false
             },
             "tiktok": null
@@ -215,7 +231,7 @@
               "views": 0,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 16:45",
+              "fetched_at": "12-19 17:15",
               "stale": false
             },
             "tiktok": null
@@ -244,7 +260,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 124,
+      "views_youtube": 163,
       "views_tiktok": null
     },
     {
@@ -271,20 +287,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 7,
+    "youtube_done": 8,
     "youtube_total": 13,
-    "tiktok_done": 4,
+    "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 11,
+    "done": 13,
     "total": 20,
-    "views_youtube": 2996,
+    "views_youtube": 3065,
     "views_tiktok": 89
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-19",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-18",
@@ -294,7 +310,7 @@
     "tiktok_total": 7,
     "done": 11,
     "total": 20,
-    "views_youtube": 2950,
+    "views_youtube": 2956,
     "views_tiktok": 328
   }
 }
