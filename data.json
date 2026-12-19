@@ -1,6 +1,6 @@
 {
   "today": "2026-12-19",
-  "last_updated": "2026-12-19 18:30:34 KST",
+  "last_updated": "2026-12-19 18:45:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1072,
+              "views": 1117,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             },
             "tiktok": {
@@ -52,7 +52,7 @@
               "views": 1118,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             },
             "tiktok": {
@@ -127,17 +127,17 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 40,
+              "views": 35,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             }
           }
@@ -163,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3241,
+      "views_youtube": 3281,
       "views_tiktok": 91
     },
     {
@@ -189,7 +189,7 @@
               "views": 144,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             },
             "tiktok": null
@@ -210,7 +210,7 @@
               "views": 19,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             },
             "tiktok": null
@@ -228,10 +228,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 19,
+              "views": 0,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-19 18:15",
+              "fetched_at": "12-19 18:45",
               "stale": false
             },
             "tiktok": null
@@ -239,14 +239,24 @@
         },
         {
           "slot": "18:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in91",
+          "title": "Gavaskar's Pocket Dig At Gambhir?",
+          "youtube_url": "https://youtube.com/shorts/Wa3O3ycJktc",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "15:00"
+          "published_at": "19:00",
+          "ist": "15:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-19 18:45",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "23:30",
@@ -260,7 +270,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 182,
+      "views_youtube": 163,
       "views_tiktok": null
     },
     {
@@ -287,20 +297,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 8,
+    "youtube_done": 9,
     "youtube_total": 13,
     "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 13,
+    "done": 14,
     "total": 20,
-    "views_youtube": 3423,
+    "views_youtube": 3444,
     "views_tiktok": 91
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-19",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-18",
@@ -310,7 +320,7 @@
     "tiktok_total": 7,
     "done": 11,
     "total": 20,
-    "views_youtube": 2959,
+    "views_youtube": 2966,
     "views_tiktok": 330
   }
 }
