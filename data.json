@@ -1,6 +1,6 @@
 {
   "today": "2026-12-19",
-  "last_updated": "2026-12-19 12:30:37 KST",
+  "last_updated": "2026-12-19 12:33:54 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,23 +14,55 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP349",
+          "title": "저거 직접 튀긴 거였어?",
+          "youtube_url": "https://youtube.com/shorts/bX9mkEVx1j8",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7720792630442921217",
+          "published_at": "08:30",
+          "stats": {
+            "youtube": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            },
+            "tiktok": {
+              "views": 47,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-19 12:33",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP350",
+          "title": "룸메도 저렇게는 안 산다",
+          "youtube_url": "https://youtube.com/shorts/tbHKYUf17NU",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7720826844181695750",
+          "published_at": "11:00",
+          "stats": {
+            "youtube": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-19 12:33",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -84,7 +116,7 @@
         }
       ],
       "views_youtube": null,
-      "views_tiktok": null
+      "views_tiktok": 47
     },
     {
       "id": "desi",
@@ -96,25 +128,45 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in88",
+          "title": "Gambhir Sacked, Rohit Captain Again?",
+          "youtube_url": "https://youtube.com/shorts/JUURIWxzAf0",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "22:00"
+          "published_at": "02:00",
+          "ist": "22:00",
+          "stats": {
+            "youtube": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "11:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in89",
+          "title": "Salman vs SRK: Fake Booking Row?",
+          "youtube_url": "https://youtube.com/shorts/XdRUsJFKjZU",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "08:00"
+          "published_at": "12:00",
+          "ist": "08:00",
+          "stats": {
+            "youtube": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "14:00",
@@ -177,30 +229,30 @@
     }
   ],
   "totals": {
-    "youtube_done": 0,
+    "youtube_done": 4,
     "youtube_total": 13,
-    "tiktok_done": 0,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 0,
+    "done": 6,
     "total": 20,
     "views_youtube": null,
-    "views_tiktok": null
+    "views_tiktok": 47
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-19",
-    "in_minutes": 29
+    "in_minutes": 26
   },
   "yesterday": {
     "date": "2026-12-18",
-    "youtube_done": 1,
+    "youtube_done": 8,
     "youtube_total": 13,
-    "tiktok_done": 0,
+    "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 1,
+    "done": 11,
     "total": 20,
     "views_youtube": 240,
-    "views_tiktok": null
+    "views_tiktok": 289
   }
 }
