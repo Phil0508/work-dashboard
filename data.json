@@ -1,6 +1,6 @@
 {
   "today": "2026-12-19",
-  "last_updated": "2026-12-19 10:45:38 KST",
+  "last_updated": "2026-12-19 11:01:05 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -190,7 +190,7 @@
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-19",
-    "in_minutes": 44
+    "in_minutes": 28
   },
   "yesterday": {
     "date": "2026-12-18",
