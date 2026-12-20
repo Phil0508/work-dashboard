@@ -1,6 +1,6 @@
 {
   "today": "2026-12-20",
-  "last_updated": "2026-12-20 18:45:36 KST",
+  "last_updated": "2026-12-20 19:00:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 1279,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 1117,
+              "views": 814,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 202,
+              "views": 410,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             }
           }
@@ -127,17 +127,17 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 161,
+              "views": 417,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             }
           }
@@ -163,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3044,
+      "views_youtube": 3205,
       "views_tiktok": 13
     },
     {
@@ -197,10 +197,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 44,
+              "views": 108,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             },
             "tiktok": null
@@ -218,10 +218,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 169,
+              "views": 180,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:30",
+              "fetched_at": "12-20 19:00",
               "stale": false
             },
             "tiktok": null
@@ -229,14 +229,24 @@
         },
         {
           "slot": "18:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in96",
+          "title": "Gambhir's Tense Chat With BCCI Boss?",
+          "youtube_url": "https://youtube.com/shorts/4ljHD84D5dE",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "15:00"
+          "published_at": "19:00",
+          "ist": "15:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-20 19:00",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "23:30",
@@ -250,7 +260,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 213,
+      "views_youtube": 288,
       "views_tiktok": null
     },
     {
@@ -277,20 +287,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 7,
+    "youtube_done": 8,
     "youtube_total": 13,
     "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 12,
+    "done": 13,
     "total": 20,
-    "views_youtube": 3257,
+    "views_youtube": 3493,
     "views_tiktok": 13
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-20",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-19",
