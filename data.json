@@ -1,6 +1,6 @@
 {
   "today": "2026-12-20",
-  "last_updated": "2026-12-20 18:15:35 KST",
+  "last_updated": "2026-12-20 18:30:38 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1249,
+              "views": 1279,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 814,
+              "views": 1117,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 403,
+              "views": 202,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             }
           }
@@ -127,17 +127,17 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 92,
+              "views": 161,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             }
           }
@@ -163,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2872,
+      "views_youtube": 3073,
       "views_tiktok": 13
     },
     {
@@ -200,7 +200,7 @@
               "views": 44,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             },
             "tiktok": null
@@ -218,10 +218,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 152,
+              "views": 169,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 18:00",
+              "fetched_at": "12-20 18:30",
               "stale": false
             },
             "tiktok": null
@@ -230,7 +230,7 @@
         {
           "slot": "18:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -250,7 +250,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 196,
+      "views_youtube": 213,
       "views_tiktok": null
     },
     {
@@ -283,14 +283,14 @@
     "tiktok_total": 7,
     "done": 12,
     "total": 20,
-    "views_youtube": 3068,
+    "views_youtube": 3286,
     "views_tiktok": 13
   },
   "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "18:30",
+    "channel": "짧은 근황",
+    "time": "20:00",
     "date": "2026-12-20",
-    "in_minutes": 14
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-19",
