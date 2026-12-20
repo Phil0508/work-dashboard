@@ -1,6 +1,6 @@
 {
   "today": "2026-12-20",
-  "last_updated": "2026-12-20 22:45:35 KST",
+  "last_updated": "2026-12-20 23:00:43 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1305,
+              "views": 1314,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 1157,
+              "views": 1146,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 639,
+              "views": 631,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             }
           }
@@ -130,14 +130,14 @@
               "views": 744,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             }
           }
@@ -156,14 +156,14 @@
               "views": 862,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             }
           }
@@ -179,24 +179,24 @@
           "published_at": "22:30",
           "stats": {
             "youtube": {
-              "views": 22,
+              "views": 96,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": {
-              "views": 5,
+              "views": 11,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             }
           }
         }
       ],
-      "views_youtube": 5236,
-      "views_tiktok": 18
+      "views_youtube": 5300,
+      "views_tiktok": 24
     },
     {
       "id": "desi",
@@ -229,10 +229,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 183,
+              "views": 212,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": null
@@ -250,10 +250,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 251,
+              "views": 257,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": null
@@ -274,7 +274,7 @@
               "views": 100,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 22:30",
+              "fetched_at": "12-20 23:00",
               "stale": false
             },
             "tiktok": null
@@ -292,7 +292,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 534,
+      "views_youtube": 569,
       "views_tiktok": null
     },
     {
@@ -325,14 +325,14 @@
     "tiktok_total": 7,
     "done": 17,
     "total": 20,
-    "views_youtube": 5770,
-    "views_tiktok": 18
+    "views_youtube": 5869,
+    "views_tiktok": 24
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-20",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-19",
@@ -342,7 +342,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 10829,
+    "views_youtube": 10830,
     "views_tiktok": 353
   }
 }
