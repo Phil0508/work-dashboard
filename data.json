@@ -1,6 +1,6 @@
 {
   "today": "2026-12-20",
-  "last_updated": "2026-12-20 11:15:37 KST",
+  "last_updated": "2026-12-20 11:30:38 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 852,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 11:00",
+              "fetched_at": "12-20 11:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 11:00",
+              "fetched_at": "12-20 11:30",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 24,
+              "views": 102,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 11:00",
+              "fetched_at": "12-20 11:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 11:00",
+              "fetched_at": "12-20 11:30",
               "stale": false
             }
           }
@@ -115,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 876,
+      "views_youtube": 954,
       "views_tiktok": 0
     },
     {
@@ -140,7 +140,7 @@
         {
           "slot": "11:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -215,14 +215,14 @@
     "tiktok_total": 7,
     "done": 4,
     "total": 20,
-    "views_youtube": 876,
+    "views_youtube": 954,
     "views_tiktok": 0
   },
   "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "11:30",
+    "channel": "짧은 근황",
+    "time": "13:00",
     "date": "2026-12-20",
-    "in_minutes": 14
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-19",
