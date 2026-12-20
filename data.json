@@ -1,6 +1,6 @@
 {
   "today": "2026-12-20",
-  "last_updated": "2026-12-20 15:30:35 KST",
+  "last_updated": "2026-12-20 15:45:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -92,13 +92,29 @@
         },
         {
           "slot": "15:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP359",
+          "title": "초등학생들을 동원했네요",
+          "youtube_url": "https://youtube.com/shorts/WiqJvTU_GY4",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721270258480254229",
+          "published_at": "15:30",
+          "stats": {
+            "youtube": {
+              "views": 16,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-20 15:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 1,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-20 15:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "17:00",
@@ -131,8 +147,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2307,
-      "views_tiktok": 0
+      "views_youtube": 2323,
+      "views_tiktok": 1
     },
     {
       "id": "desi",
@@ -245,20 +261,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
-    "tiktok_done": 3,
+    "tiktok_done": 4,
     "tiktok_total": 7,
-    "done": 8,
+    "done": 10,
     "total": 20,
-    "views_youtube": 2358,
-    "views_tiktok": 0
+    "views_youtube": 2374,
+    "views_tiktok": 1
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "17:00",
     "date": "2026-12-20",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-19",
@@ -268,7 +284,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 10197,
-    "views_tiktok": 310
+    "views_youtube": 10283,
+    "views_tiktok": 312
   }
 }
