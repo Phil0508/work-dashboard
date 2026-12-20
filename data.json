@@ -1,6 +1,6 @@
 {
   "today": "2026-12-20",
-  "last_updated": "2026-12-20 17:15:38 KST",
+  "last_updated": "2026-12-20 17:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 1231,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 814,
+              "views": 1117,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             }
           }
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 403,
+              "views": 408,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             }
           }
@@ -118,13 +118,29 @@
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP360",
+          "title": "다 된 밥에 전현무 뿌리기",
+          "youtube_url": "https://youtube.com/shorts/z3-wADoqriM",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721299686921096469",
+          "published_at": "17:30",
+          "stats": {
+            "youtube": {
+              "views": 10,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-20 17:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-20 17:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -147,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2676,
+      "views_youtube": 2994,
       "views_tiktok": 13
     },
     {
@@ -181,10 +197,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 10,
+              "views": 64,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             },
             "tiktok": null
@@ -202,10 +218,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 103,
+              "views": 129,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-20 17:00",
+              "fetched_at": "12-20 17:30",
               "stale": false
             },
             "tiktok": null
@@ -234,7 +250,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 113,
+      "views_youtube": 193,
       "views_tiktok": null
     },
     {
@@ -261,20 +277,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
-    "tiktok_done": 4,
+    "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 10,
+    "done": 12,
     "total": 20,
-    "views_youtube": 2789,
+    "views_youtube": 3187,
     "views_tiktok": 13
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-20",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-19",
