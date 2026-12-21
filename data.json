@@ -1,6 +1,6 @@
 {
   "today": "2026-12-21",
-  "last_updated": "2026-12-21 19:15:36 KST",
+  "last_updated": "2026-12-21 19:30:39 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 666,
+              "views": 688,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": {
@@ -49,10 +49,10 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 778,
+              "views": 964,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": {
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 1097,
+              "views": 1128,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             }
           }
@@ -127,17 +127,17 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 0,
+              "views": 96,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             }
           }
@@ -163,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 3124,
+      "views_youtube": 3459,
       "views_tiktok": 0
     },
     {
@@ -189,7 +189,7 @@
               "views": 693,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": null
@@ -207,10 +207,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 761,
+              "views": 821,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": null
@@ -228,10 +228,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 53,
+              "views": 60,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": null
@@ -252,7 +252,7 @@
               "views": 3,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 19:00",
+              "fetched_at": "12-21 19:30",
               "stale": false
             },
             "tiktok": null
@@ -270,7 +270,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 1510,
+      "views_youtube": 1577,
       "views_tiktok": null
     },
     {
@@ -303,14 +303,14 @@
     "tiktok_total": 7,
     "done": 14,
     "total": 20,
-    "views_youtube": 4634,
+    "views_youtube": 5036,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-21",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-20",
@@ -320,7 +320,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 10319,
+    "views_youtube": 10351,
     "views_tiktok": 165
   }
 }
