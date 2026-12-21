@@ -1,6 +1,6 @@
 {
   "today": "2026-12-21",
-  "last_updated": "2026-12-21 10:45:37 KST",
+  "last_updated": "2026-12-21 11:00:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 404,
+              "views": 421,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 10:30",
+              "fetched_at": "12-21 11:00",
               "stale": false
             },
             "tiktok": {
@@ -40,13 +40,29 @@
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP364",
+          "title": "큐알 찍었으면 제대로 탄 거 맞지 않아?",
+          "youtube_url": "https://youtube.com/shorts/szf8LHZ4PmM",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7576459125702184210",
+          "published_at": "11:00",
+          "stats": {
+            "youtube": {
+              "views": 17,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-21 11:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 404,
+      "views_youtube": 438,
       "views_tiktok": null
     },
     {
@@ -122,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 660,
+              "views": 654,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 10:30",
+              "fetched_at": "12-21 11:00",
               "stale": false
             },
             "tiktok": null
@@ -176,7 +192,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 660,
+      "views_youtube": 654,
       "views_tiktok": null
     },
     {
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 1064,
+    "views_youtube": 1092,
     "views_tiktok": null
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-21",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-20",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 9541,
-    "views_tiktok": 125
+    "views_youtube": 9547,
+    "views_tiktok": 131
   }
 }
