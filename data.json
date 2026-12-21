@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 01:45:38 KST",
+  "last_updated": "2026-12-22 02:01:00 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -98,18 +98,18 @@
           "slot": "01:30",
           "status": "done",
           "overdue": false,
-          "episode": "in98",
-          "title": "Kohli-Gambhir Cold Handshake Again?",
-          "youtube_url": "https://youtube.com/shorts/0_JH9FE9Y-8",
+          "episode": "in103",
+          "title": "Kohli Provoked Gambhir With Chants?",
+          "youtube_url": "https://youtube.com/shorts/0aI1Pua3J1A",
           "tiktok_url": null,
           "published_at": "02:00",
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 235,
+              "views": 0,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 01:30",
+              "fetched_at": "12-22 02:01",
               "stale": false
             },
             "tiktok": null
@@ -160,7 +160,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 235,
+      "views_youtube": 0,
       "views_tiktok": null
     },
     {
@@ -193,14 +193,14 @@
     "tiktok_total": 7,
     "done": 1,
     "total": 20,
-    "views_youtube": 235,
+    "views_youtube": 0,
     "views_tiktok": null
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "08:00",
     "date": "2026-12-22",
-    "in_minutes": 374
+    "in_minutes": 358
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -210,7 +210,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9398,
+    "views_youtube": 9498,
     "views_tiktok": 1
   }
 }
