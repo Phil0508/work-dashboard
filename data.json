@@ -1,6 +1,6 @@
 {
   "today": "2026-12-21",
-  "last_updated": "2026-12-21 15:30:37 KST",
+  "last_updated": "2026-12-21 15:46:12 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -92,13 +92,29 @@
         },
         {
           "slot": "15:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP366",
+          "title": "다음 주 노려봅니다",
+          "youtube_url": "https://youtube.com/shorts/AV7dUfv1Jic",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721641203191647489",
+          "published_at": "15:30",
+          "stats": {
+            "youtube": {
+              "views": 17,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-21 15:46",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-21 15:46",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "17:00",
@@ -131,7 +147,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1875,
+      "views_youtube": 1892,
       "views_tiktok": 0
     },
     {
@@ -255,20 +271,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
-    "tiktok_done": 3,
+    "tiktok_done": 4,
     "tiktok_total": 7,
-    "done": 9,
+    "done": 11,
     "total": 20,
-    "views_youtube": 2898,
+    "views_youtube": 2915,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "17:00",
     "date": "2026-12-21",
-    "in_minutes": 89
+    "in_minutes": 73
   },
   "yesterday": {
     "date": "2026-12-20",
@@ -278,7 +294,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 9966,
+    "views_youtube": 9965,
     "views_tiktok": 165
   }
 }
