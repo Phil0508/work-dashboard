@@ -1,6 +1,6 @@
 {
   "today": "2026-12-21",
-  "last_updated": "2026-12-21 13:45:40 KST",
+  "last_updated": "2026-12-21 14:00:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 608,
+              "views": 617,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 13:30",
+              "fetched_at": "12-21 14:00",
               "stale": false
             },
             "tiktok": {
@@ -49,10 +49,10 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 323,
+              "views": 402,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 13:30",
+              "fetched_at": "12-21 14:00",
               "stale": false
             },
             "tiktok": {
@@ -66,13 +66,29 @@
         },
         {
           "slot": "13:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP365",
+          "title": "가요대전도 아니고 연예대상인데",
+          "youtube_url": "https://youtube.com/shorts/DaU4tttP6IU",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721614236304084232",
+          "published_at": "13:30",
+          "stats": {
+            "youtube": {
+              "views": 60,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-21 14:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-21 14:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "15:00",
@@ -115,8 +131,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": 931,
-      "views_tiktok": null
+      "views_youtube": 1079,
+      "views_tiktok": 0
     },
     {
       "id": "desi",
@@ -138,10 +154,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 678,
+              "views": 677,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 13:30",
+              "fetched_at": "12-21 14:00",
               "stale": false
             },
             "tiktok": null
@@ -159,10 +175,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 155,
+              "views": 208,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 13:30",
+              "fetched_at": "12-21 14:00",
               "stale": false
             },
             "tiktok": null
@@ -171,7 +187,7 @@
         {
           "slot": "14:00",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -202,7 +218,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 833,
+      "views_youtube": 885,
       "views_tiktok": null
     },
     {
@@ -229,20 +245,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 4,
+    "youtube_done": 5,
     "youtube_total": 13,
-    "tiktok_done": 2,
+    "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 6,
+    "done": 8,
     "total": 20,
-    "views_youtube": 1764,
-    "views_tiktok": null
+    "views_youtube": 1964,
+    "views_tiktok": 0
   },
   "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "14:00",
+    "channel": "짧은 근황",
+    "time": "15:00",
     "date": "2026-12-21",
-    "in_minutes": 14
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-20",
@@ -252,7 +268,7 @@
     "tiktok_total": 7,
     "done": 18,
     "total": 20,
-    "views_youtube": 9751,
-    "views_tiktok": 156
+    "views_youtube": 9848,
+    "views_tiktok": 161
   }
 }
