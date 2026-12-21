@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 08:15:47 KST",
+  "last_updated": "2026-12-22 08:30:50 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,13 +14,29 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP370",
+          "title": "딸기는 다 드셨는데요",
+          "youtube_url": "https://youtube.com/shorts/UJ3ee3nSHY0",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721901175364144390",
+          "published_at": "08:30",
+          "stats": {
+            "youtube": {
+              "views": 10,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-22 08:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 1,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-22 08:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "10:30",
@@ -83,8 +99,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": null,
-      "views_tiktok": null
+      "views_youtube": 10,
+      "views_tiktok": 1
     },
     {
       "id": "desi",
@@ -109,7 +125,7 @@
               "views": 133,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 08:00",
+              "fetched_at": "12-22 08:30",
               "stale": false
             },
             "tiktok": null
@@ -187,20 +203,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 1,
+    "youtube_done": 2,
     "youtube_total": 13,
-    "tiktok_done": 0,
+    "tiktok_done": 1,
     "tiktok_total": 7,
-    "done": 1,
+    "done": 3,
     "total": 20,
-    "views_youtube": 133,
-    "views_tiktok": null
+    "views_youtube": 143,
+    "views_tiktok": 1
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "10:30",
     "date": "2026-12-22",
-    "in_minutes": 134
+    "in_minutes": 119
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -210,7 +226,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 11395,
+    "views_youtube": 11540,
     "views_tiktok": 1
   }
 }
