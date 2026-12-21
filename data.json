@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-21",
-  "last_updated": "2026-12-21 23:45:40 KST",
+  "today": "2026-12-22",
+  "last_updated": "2026-12-22 00:01:05 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,189 +14,77 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP363",
-          "title": "이럴 때만 손발이 척척 맞네",
-          "youtube_url": "https://youtube.com/shorts/DbFzmY1M5q4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7576459619620408594",
-          "published_at": "08:30",
-          "stats": {
-            "youtube": {
-              "views": 763,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP364",
-          "title": "큐알 찍었으면 제대로 탄 거 맞지 않아?",
-          "youtube_url": "https://youtube.com/shorts/szf8LHZ4PmM",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7576459125702184210",
-          "published_at": "11:00",
-          "stats": {
-            "youtube": {
-              "views": 987,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP365",
-          "title": "가요대전도 아니고 연예대상인데",
-          "youtube_url": "https://youtube.com/shorts/DaU4tttP6IU",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721614236304084232",
-          "published_at": "13:30",
-          "stats": {
-            "youtube": {
-              "views": 1234,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP366",
-          "title": "다음 주 노려봅니다",
-          "youtube_url": "https://youtube.com/shorts/AV7dUfv1Jic",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721641203191647489",
-          "published_at": "15:30",
-          "stats": {
-            "youtube": {
-              "views": 729,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-21 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP367",
-          "title": "방탄은 방탄이다",
-          "youtube_url": "https://youtube.com/shorts/TCFrUcKe1n4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721669659220512001",
-          "published_at": "17:30",
-          "stats": {
-            "youtube": {
-              "views": 809,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP368",
-          "title": "이거 풀면 불이익 없다면서요",
-          "youtube_url": "https://youtube.com/shorts/xYnjHLbkMt4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721714716040645940",
-          "published_at": "20:30",
-          "stats": {
-            "youtube": {
-              "views": 725,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP369",
-          "title": "이거 웃을 일이 아닙니다",
-          "youtube_url": "https://youtube.com/shorts/17B_sYpHuvM",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7721746459267288372",
-          "published_at": "22:30",
-          "stats": {
-            "youtube": {
-              "views": 96,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 5343,
-      "views_tiktok": 0
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -210,18 +98,18 @@
           "slot": "01:30",
           "status": "done",
           "overdue": false,
-          "episode": "in93",
-          "title": "Azharuddin: 'Many Don't Want Gambhir'",
-          "youtube_url": "https://youtube.com/shorts/eiAokai5pGw",
+          "episode": "in98",
+          "title": "Kohli-Gambhir Cold Handshake Again?",
+          "youtube_url": "https://youtube.com/shorts/0_JH9FE9Y-8",
           "tiktok_url": null,
           "published_at": "02:00",
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 699,
+              "views": 197,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-21 23:30",
+              "fetched_at": "12-22 00:01",
               "stale": false
             },
             "tiktok": null
@@ -229,71 +117,41 @@
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in99",
-          "title": "Salman's 'Gaana Gawa Dunga' Insult?",
-          "youtube_url": "https://youtube.com/shorts/739IWYBS5yo",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:00",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 1068,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in100",
-          "title": "SRK's King Hit By Fake Review?",
-          "youtube_url": "https://youtube.com/shorts/iXlEzw869d0",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "14:30",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 71,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in101",
-          "title": "Isha Slams Alia-Ranveer 'Below Belt'?",
-          "youtube_url": "https://youtube.com/shorts/hNklK-uZxEM",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "19:00",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 412,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-21 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -302,7 +160,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 2250,
+      "views_youtube": 197,
       "views_tiktok": null
     },
     {
@@ -316,7 +174,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -329,30 +187,30 @@
     }
   ],
   "totals": {
-    "youtube_done": 11,
+    "youtube_done": 1,
     "youtube_total": 13,
-    "tiktok_done": 7,
+    "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 18,
+    "done": 1,
     "total": 20,
-    "views_youtube": 7593,
-    "views_tiktok": 0
+    "views_youtube": 197,
+    "views_tiktok": null
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "01:30",
     "date": "2026-12-22",
-    "in_minutes": 104
+    "in_minutes": 88
   },
   "yesterday": {
-    "date": "2026-12-20",
-    "youtube_done": 11,
+    "date": "2026-12-21",
+    "youtube_done": 12,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 18,
+    "done": 19,
     "total": 20,
-    "views_youtube": 10719,
-    "views_tiktok": 165
+    "views_youtube": 7999,
+    "views_tiktok": 1
   }
 }
