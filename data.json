@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 22:00:37 KST",
+  "last_updated": "2026-12-22 22:16:29 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -78,14 +78,14 @@
               "views": 171,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 21:45",
+              "fetched_at": "12-22 22:16",
               "stale": false
             },
             "tiktok": {
               "views": 1,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-22 21:45",
+              "fetched_at": "12-22 22:16",
               "stale": false
             }
           }
@@ -170,13 +170,29 @@
         },
         {
           "slot": "22:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP376",
+          "title": "이제 당첨만 되면 돼",
+          "youtube_url": "https://youtube.com/shorts/eUGNwx0dz4U",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722115421909962005",
+          "published_at": "22:30",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-22 22:16",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-22 22:16",
+              "stale": false
+            }
+          }
         }
       ],
       "views_youtube": 1622,
@@ -313,11 +329,11 @@
     }
   ],
   "totals": {
-    "youtube_done": 10,
+    "youtube_done": 11,
     "youtube_total": 13,
-    "tiktok_done": 6,
+    "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 16,
+    "done": 18,
     "total": 20,
     "views_youtube": 1970,
     "views_tiktok": 14
@@ -326,7 +342,7 @@
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-22",
-    "in_minutes": 89
+    "in_minutes": 73
   },
   "yesterday": {
     "date": "2026-12-21",
