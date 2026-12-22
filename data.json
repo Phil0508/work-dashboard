@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 10:15:41 KST",
+  "last_updated": "2026-12-22 10:30:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 423,
+              "views": 657,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 10:00",
+              "fetched_at": "12-22 10:30",
               "stale": false
             },
             "tiktok": {
               "views": 13,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-22 10:00",
+              "fetched_at": "12-22 10:30",
               "stale": false
             }
           }
@@ -41,7 +41,7 @@
         {
           "slot": "10:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -99,7 +99,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 423,
+      "views_youtube": 657,
       "views_tiktok": 13
     },
     {
@@ -125,7 +125,7 @@
               "views": 138,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 10:00",
+              "fetched_at": "12-22 10:30",
               "stale": false
             },
             "tiktok": null
@@ -209,14 +209,14 @@
     "tiktok_total": 7,
     "done": 3,
     "total": 20,
-    "views_youtube": 561,
+    "views_youtube": 795,
     "views_tiktok": 13
   },
   "next_slot": {
-    "channel": "짧은 근황",
-    "time": "10:30",
+    "channel": "Desi Scoop",
+    "time": "11:30",
     "date": "2026-12-22",
-    "in_minutes": 14
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -226,7 +226,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 11561,
+    "views_youtube": 11592,
     "views_tiktok": 1
   }
 }
