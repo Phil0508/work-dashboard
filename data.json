@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 17:45:35 KST",
+  "last_updated": "2026-12-22 18:00:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -26,14 +26,14 @@
               "views": 1055,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             },
             "tiktok": {
               "views": 13,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             }
           }
@@ -49,10 +49,10 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 59,
+              "views": 48,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             },
             "tiktok": {
@@ -104,27 +104,43 @@
               "views": 2,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             }
           }
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP374",
+          "title": "활동 불가능",
+          "youtube_url": "https://youtube.com/shorts/yIiX6-BAQAE",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722047059083283764",
+          "published_at": "17:30",
+          "stats": {
+            "youtube": {
+              "views": 4,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-22 18:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-22 18:00",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -147,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1240,
+      "views_youtube": 1233,
       "views_tiktok": 13
     },
     {
@@ -170,10 +186,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 151,
+              "views": 162,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             },
             "tiktok": null
@@ -191,10 +207,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 40,
+              "views": 44,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             },
             "tiktok": null
@@ -212,10 +228,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 11,
+              "views": 3,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 17:30",
+              "fetched_at": "12-22 18:00",
               "stale": false
             },
             "tiktok": null
@@ -244,7 +260,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 202,
+      "views_youtube": 209,
       "views_tiktok": null
     },
     {
@@ -271,11 +287,11 @@
     }
   ],
   "totals": {
-    "youtube_done": 7,
+    "youtube_done": 8,
     "youtube_total": 13,
-    "tiktok_done": 4,
+    "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 11,
+    "done": 13,
     "total": 20,
     "views_youtube": 1442,
     "views_tiktok": 13
@@ -284,7 +300,7 @@
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-22",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -294,7 +310,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 11714,
+    "views_youtube": 11716,
     "views_tiktok": 1
   }
 }
