@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 10:45:35 KST",
+  "last_updated": "2026-12-22 11:00:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,30 +23,46 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 657,
+              "views": 734,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 10:30",
+              "fetched_at": "12-22 11:00",
               "stale": false
             },
             "tiktok": {
               "views": 13,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-22 10:30",
+              "fetched_at": "12-22 11:00",
               "stale": false
             }
           }
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP371",
+          "title": "선의 입주민들 피해",
+          "youtube_url": "https://youtube.com/shorts/1ijX9nxgZRo",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7576459351358758162",
+          "published_at": "11:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-22 11:00",
+              "stale": false
+            },
+            "tiktok": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 657,
+      "views_youtube": 734,
       "views_tiktok": 13
     },
     {
@@ -122,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 138,
+              "views": 142,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 10:30",
+              "fetched_at": "12-22 11:00",
               "stale": false
             },
             "tiktok": null
@@ -176,7 +192,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 138,
+      "views_youtube": 142,
       "views_tiktok": null
     },
     {
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 795,
+    "views_youtube": 876,
     "views_tiktok": 13
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-22",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 11593,
+    "views_youtube": 11614,
     "views_tiktok": 1
   }
 }
