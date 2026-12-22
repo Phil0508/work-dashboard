@@ -1,6 +1,6 @@
 {
   "today": "2026-12-22",
-  "last_updated": "2026-12-22 14:15:40 KST",
+  "last_updated": "2026-12-22 14:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1031,
+              "views": 734,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 14:00",
+              "fetched_at": "12-22 14:30",
               "stale": false
             },
             "tiktok": {
               "views": 13,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-22 14:00",
+              "fetched_at": "12-22 14:30",
               "stale": false
             }
           }
@@ -52,7 +52,7 @@
               "views": 8,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 14:00",
+              "fetched_at": "12-22 14:30",
               "stale": false
             },
             "tiktok": {
@@ -131,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1041,
+      "views_youtube": 744,
       "views_tiktok": 13
     },
     {
@@ -154,10 +154,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 150,
+              "views": 151,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 14:00",
+              "fetched_at": "12-22 14:30",
               "stale": false
             },
             "tiktok": null
@@ -175,10 +175,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 18,
+              "views": 6,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-22 14:00",
+              "fetched_at": "12-22 14:30",
               "stale": false
             },
             "tiktok": null
@@ -186,14 +186,24 @@
         },
         {
           "slot": "14:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in105",
+          "title": "BCCI Dumps Rohit's Captaincy Comeback?",
+          "youtube_url": "https://youtube.com/shorts/dXkyuNJx3_8",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "10:30"
+          "published_at": "14:30",
+          "ist": "10:30",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-22 14:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "18:30",
@@ -218,7 +228,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 168,
+      "views_youtube": 157,
       "views_tiktok": null
     },
     {
@@ -245,20 +255,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 8,
+    "done": 9,
     "total": 20,
-    "views_youtube": 1209,
+    "views_youtube": 901,
     "views_tiktok": 13
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "15:00",
     "date": "2026-12-22",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -268,7 +278,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 11662,
+    "views_youtube": 11670,
     "views_tiktok": 1
   }
 }
