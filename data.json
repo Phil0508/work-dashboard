@@ -1,6 +1,6 @@
 {
   "today": "2026-12-23",
-  "last_updated": "2026-12-23 20:15:34 KST",
+  "last_updated": "2026-12-23 20:30:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1087,
+              "views": 1089,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             },
             "tiktok": {
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 539,
+              "views": 532,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             }
           }
@@ -101,17 +101,17 @@
           "published_at": "15:30",
           "stats": {
             "youtube": {
-              "views": 660,
+              "views": 671,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             }
           }
@@ -144,13 +144,29 @@
         },
         {
           "slot": "20:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP382",
+          "title": "아이유, '국밥 선결제 해줘' 댓글 폭주에 \\",
+          "youtube_url": "https://youtube.com/shorts/jyN29i-A5pc",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722456242483989780",
+          "published_at": "20:30",
+          "stats": {
+            "youtube": {
+              "views": 2,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-23 20:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-23 20:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "22:00",
@@ -163,7 +179,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2552,
+      "views_youtube": 2560,
       "views_tiktok": 1
     },
     {
@@ -186,10 +202,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 115,
+              "views": 120,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             },
             "tiktok": null
@@ -228,10 +244,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 33,
+              "views": 54,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             },
             "tiktok": null
@@ -249,10 +265,10 @@
           "ist": "15:00",
           "stats": {
             "youtube": {
-              "views": 7,
+              "views": 18,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 20:00",
+              "fetched_at": "12-23 20:30",
               "stale": false
             },
             "tiktok": null
@@ -270,7 +286,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 417,
+      "views_youtube": 454,
       "views_tiktok": null
     },
     {
@@ -297,20 +313,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 9,
+    "youtube_done": 10,
     "youtube_total": 13,
-    "tiktok_done": 5,
+    "tiktok_done": 6,
     "tiktok_total": 7,
-    "done": 14,
+    "done": 16,
     "total": 20,
-    "views_youtube": 2969,
+    "views_youtube": 3014,
     "views_tiktok": 1
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "22:00",
     "date": "2026-12-23",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-22",
@@ -320,7 +336,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9061,
+    "views_youtube": 9136,
     "views_tiktok": 14
   }
 }
