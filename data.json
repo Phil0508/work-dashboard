@@ -1,6 +1,6 @@
 {
   "today": "2026-12-23",
-  "last_updated": "2026-12-23 15:30:35 KST",
+  "last_updated": "2026-12-23 15:45:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 38,
+              "views": 44,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 15:15",
+              "fetched_at": "12-23 15:45",
               "stale": false
             },
             "tiktok": {
               "views": 1,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-23 15:15",
+              "fetched_at": "12-23 15:45",
               "stale": false
             }
           }
@@ -147,7 +147,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1101,
+      "views_youtube": 1107,
       "views_tiktok": 1
     },
     {
@@ -191,10 +191,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 98,
+              "views": 112,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 15:15",
+              "fetched_at": "12-23 15:45",
               "stale": false
             },
             "tiktok": null
@@ -244,7 +244,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 220,
+      "views_youtube": 234,
       "views_tiktok": null
     },
     {
@@ -277,14 +277,14 @@
     "tiktok_total": 7,
     "done": 11,
     "total": 20,
-    "views_youtube": 1321,
+    "views_youtube": 1341,
     "views_tiktok": 1
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "17:00",
     "date": "2026-12-23",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-22",
@@ -294,7 +294,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8504,
+    "views_youtube": 8495,
     "views_tiktok": 14
   }
 }
