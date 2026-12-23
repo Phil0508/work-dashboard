@@ -1,6 +1,6 @@
 {
   "today": "2026-12-23",
-  "last_updated": "2026-12-23 17:00:36 KST",
+  "last_updated": "2026-12-23 17:15:38 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 41,
+              "views": 44,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 16:45",
+              "fetched_at": "12-23 17:15",
               "stale": false
             },
             "tiktok": {
               "views": 1,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-23 16:45",
+              "fetched_at": "12-23 17:15",
               "stale": false
             }
           }
@@ -147,7 +147,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1734,
+      "views_youtube": 1737,
       "views_tiktok": 1
     },
     {
@@ -191,10 +191,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 154,
+              "views": 171,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 16:45",
+              "fetched_at": "12-23 17:15",
               "stale": false
             },
             "tiktok": null
@@ -244,7 +244,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 278,
+      "views_youtube": 295,
       "views_tiktok": null
     },
     {
@@ -277,14 +277,14 @@
     "tiktok_total": 7,
     "done": 11,
     "total": 20,
-    "views_youtube": 2012,
+    "views_youtube": 2032,
     "views_tiktok": 1
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-23",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-22",
@@ -294,7 +294,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8673,
+    "views_youtube": 8692,
     "views_tiktok": 14
   }
 }
