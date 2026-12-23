@@ -1,6 +1,6 @@
 {
   "today": "2026-12-23",
-  "last_updated": "2026-12-23 14:15:38 KST",
+  "last_updated": "2026-12-23 14:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,10 +23,10 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1026,
+              "views": 854,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 14:00",
+              "fetched_at": "12-23 14:30",
               "stale": false
             },
             "tiktok": {
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 12,
+              "views": 9,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 14:00",
+              "fetched_at": "12-23 14:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-23 14:00",
+              "fetched_at": "12-23 14:30",
               "stale": false
             }
           }
@@ -131,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1076,
+      "views_youtube": 901,
       "views_tiktok": 1
     },
     {
@@ -154,10 +154,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 106,
+              "views": 114,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 14:00",
+              "fetched_at": "12-23 14:30",
               "stale": false
             },
             "tiktok": null
@@ -186,14 +186,24 @@
         },
         {
           "slot": "14:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in110",
+          "title": "Rohit Snubbed: Iyer Captain Over Him?",
+          "youtube_url": "https://youtube.com/shorts/TRx-L0yA7AY",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "10:30"
+          "published_at": "14:30",
+          "ist": "10:30",
+          "stats": {
+            "youtube": {
+              "views": 2,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-23 14:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "18:30",
@@ -218,7 +228,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 165,
+      "views_youtube": 175,
       "views_tiktok": null
     },
     {
@@ -245,20 +255,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 8,
+    "done": 9,
     "total": 20,
-    "views_youtube": 1241,
+    "views_youtube": 1076,
     "views_tiktok": 1
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "15:00",
     "date": "2026-12-23",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-22",
@@ -268,7 +278,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8290,
+    "views_youtube": 8351,
     "views_tiktok": 14
   }
 }
