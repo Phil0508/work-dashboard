@@ -1,6 +1,6 @@
 {
   "today": "2026-12-23",
-  "last_updated": "2026-12-23 11:30:36 KST",
+  "last_updated": "2026-12-23 11:45:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 0,
+              "views": 4,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-23 11:15",
+              "fetched_at": "12-23 11:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-23 11:15",
+              "fetched_at": "12-23 11:45",
               "stale": false
             }
           }
@@ -115,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 492,
+      "views_youtube": 496,
       "views_tiktok": 0
     },
     {
@@ -149,14 +149,24 @@
         },
         {
           "slot": "11:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in109",
+          "title": "Gambhir Filmer Removed By BCCI?",
+          "youtube_url": "https://youtube.com/shorts/cM0B4y4iVFE",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "08:00"
+          "published_at": "12:00",
+          "ist": "08:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-23 11:45",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "14:00",
@@ -219,20 +229,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 3,
+    "youtube_done": 4,
     "youtube_total": 13,
     "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 5,
+    "done": 6,
     "total": 20,
-    "views_youtube": 598,
+    "views_youtube": 602,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-23",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-22",
@@ -242,7 +252,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 7892,
+    "views_youtube": 7934,
     "views_tiktok": 14
   }
 }
