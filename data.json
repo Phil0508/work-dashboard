@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-23",
-  "last_updated": "2026-12-23 23:45:35 KST",
+  "today": "2026-12-24",
+  "last_updated": "2026-12-24 00:00:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,189 +14,77 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP377",
-          "title": "서울대·이대까지 조희대 탄핵 규탄 결의 9곳, 오늘 신촌 총궐기 근황",
-          "youtube_url": "https://youtube.com/shorts/q8XPKKSSjZ4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587071403267513621",
-          "published_at": "08:30",
-          "stats": {
-            "youtube": {
-              "views": 1089,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP378",
-          "title": "한국은행 세종행 확정, 공공기관 174곳 지방이전 오늘 발표 근황",
-          "youtube_url": "https://youtube.com/shorts/BAALEgtg-rA",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722313718754839860",
-          "published_at": "11:00",
-          "stats": {
-            "youtube": {
-              "views": 80,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 1,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-23 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP379",
-          "title": "롯데 김현우 '폰 도둑맞아 좋아요 눌렸다' 구단 해명에 반응 갈린 근황",
-          "youtube_url": "https://youtube.com/shorts/212gikTiT5I",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722350745290296628",
-          "published_at": "13:30",
-          "stats": {
-            "youtube": {
-              "views": 562,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP380",
-          "title": "허경환 '마지막 키스는 작년' 한 달 만에 결혼·2세 발표 근황",
-          "youtube_url": "https://youtube.com/shorts/QgJ12wy4Lg4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722380298092203265",
-          "published_at": "15:30",
-          "stats": {
-            "youtube": {
-              "views": 749,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP381",
-          "title": "국세청, 명품 9억 압류하고 3조2천억 걷어낸 근황",
-          "youtube_url": "https://youtube.com/shorts/1IrAZZ7ROCY",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722414116052143378",
-          "published_at": "17:30",
-          "stats": {
-            "youtube": {
-              "views": 562,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-23 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP382",
-          "title": "아이유, '국밥 선결제 해줘' 댓글 폭주에 \\",
-          "youtube_url": "https://youtube.com/shorts/jyN29i-A5pc",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722456242483989780",
-          "published_at": "20:30",
-          "stats": {
-            "youtube": {
-              "views": 753,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP383",
-          "title": "장동혁·한동훈 법정 대격돌, '드루킹보다 심각' vs '연좌제' 근황",
-          "youtube_url": "https://youtube.com/shorts/kdFlvXfGai8",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587210909773360392",
-          "published_at": "22:30",
-          "stats": {
-            "youtube": {
-              "views": 101,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 3896,
-      "views_tiktok": 1
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -208,92 +96,52 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in108",
-          "title": "Ashwin: 'Dark Rooms, Six Months'?",
-          "youtube_url": "https://youtube.com/shorts/N7OOWTqAO-w",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:00",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 135,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in109",
-          "title": "Gambhir Filmer Removed By BCCI?",
-          "youtube_url": "https://youtube.com/shorts/cM0B4y4iVFE",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:00",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 362,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in110",
-          "title": "Rohit Snubbed: Iyer Captain Over Him?",
-          "youtube_url": "https://youtube.com/shorts/TRx-L0yA7AY",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "14:30",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 80,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in111",
-          "title": "Fans Slam Latif's Hardik 'Shower' Joke?",
-          "youtube_url": "https://youtube.com/shorts/ZysRKci6v7E",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "19:00",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 127,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-23 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -302,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 704,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -316,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -329,30 +177,30 @@
     }
   ],
   "totals": {
-    "youtube_done": 11,
+    "youtube_done": 0,
     "youtube_total": 13,
-    "tiktok_done": 7,
+    "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 18,
+    "done": 0,
     "total": 20,
-    "views_youtube": 4600,
-    "views_tiktok": 1
+    "views_youtube": null,
+    "views_tiktok": null
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "01:30",
     "date": "2026-12-24",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "youtube_done": 12,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9349,
-    "views_tiktok": 14
+    "views_youtube": 5038,
+    "views_tiktok": 1
   }
 }
