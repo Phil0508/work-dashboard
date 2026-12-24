@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 22:15:36 KST",
+  "last_updated": "2026-12-24 22:30:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -101,17 +101,17 @@
           "published_at": "15:30",
           "stats": {
             "youtube": {
-              "views": 775,
+              "views": 1094,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             }
           }
@@ -127,17 +127,17 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 19,
+              "views": 20,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             }
           }
@@ -153,33 +153,49 @@
           "published_at": "20:30",
           "stats": {
             "youtube": {
-              "views": 154,
+              "views": 259,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             }
           }
         },
         {
           "slot": "22:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP390",
+          "title": "조선팰리스 10만원 타르트, 공식 사진과 실사 차이 논란 근황",
+          "youtube_url": "https://youtube.com/shorts/qnAZyTJA3lI",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722859347453250823",
+          "published_at": "22:30",
+          "stats": {
+            "youtube": {
+              "views": 2,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-24 22:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-24 22:30",
+              "stale": false
+            }
+          }
         }
       ],
-      "views_youtube": 2842,
+      "views_youtube": 3269,
       "views_tiktok": 66
     },
     {
@@ -202,10 +218,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 226,
+              "views": 223,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             },
             "tiktok": null
@@ -244,10 +260,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 86,
+              "views": 121,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             },
             "tiktok": null
@@ -265,10 +281,10 @@
           "ist": "15:00",
           "stats": {
             "youtube": {
-              "views": 320,
+              "views": 349,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 22:00",
+              "fetched_at": "12-24 22:30",
               "stale": false
             },
             "tiktok": null
@@ -286,7 +302,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 995,
+      "views_youtube": 1056,
       "views_tiktok": null
     },
     {
@@ -313,20 +329,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 10,
+    "youtube_done": 11,
     "youtube_total": 13,
-    "tiktok_done": 6,
+    "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 16,
+    "done": 18,
     "total": 20,
-    "views_youtube": 3837,
+    "views_youtube": 4325,
     "views_tiktok": 66
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-24",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-23",
