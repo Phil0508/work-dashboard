@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 11:00:36 KST",
+  "last_updated": "2026-12-24 11:15:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,30 +23,46 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 816,
+              "views": 832,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 10:45",
+              "fetched_at": "12-24 11:15",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 10:45",
+              "fetched_at": "12-24 11:15",
               "stale": false
             }
           }
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP385",
+          "title": "아이유, '국밥 보내라' 댓글 폭주에 결국 인스타 댓글창 닫았다 근황",
+          "youtube_url": "https://youtube.com/shorts/HC4w86bDpRM",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722685101217221895",
+          "published_at": "11:00",
+          "stats": {
+            "youtube": {
+              "views": 5,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-24 11:15",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-24 11:15",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 816,
+      "views_youtube": 837,
       "views_tiktok": 0
     },
     {
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 939,
+    "views_youtube": 960,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-24",
-    "in_minutes": 29
+    "in_minutes": 14
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 7829,
+    "views_youtube": 7828,
     "views_tiktok": 1
   }
 }
