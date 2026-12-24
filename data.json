@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 14:15:41 KST",
+  "last_updated": "2026-12-24 14:30:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -154,10 +154,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 164,
+              "views": 137,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 14:00",
+              "fetched_at": "12-24 14:30",
               "stale": false
             },
             "tiktok": null
@@ -186,14 +186,24 @@
         },
         {
           "slot": "14:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in115",
+          "title": "SRK's King 'Epic Disaster'?",
+          "youtube_url": "https://youtube.com/shorts/dG_ZxRcg3Ok",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "10:30"
+          "published_at": "14:30",
+          "ist": "10:30",
+          "stats": {
+            "youtube": {
+              "views": 2,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-24 14:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "18:30",
@@ -218,7 +228,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 291,
+      "views_youtube": 266,
       "views_tiktok": null
     },
     {
@@ -245,20 +255,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 5,
+    "youtube_done": 6,
     "youtube_total": 13,
     "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 8,
+    "done": 9,
     "total": 20,
-    "views_youtube": 1608,
+    "views_youtube": 1583,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "15:00",
     "date": "2026-12-24",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -268,7 +278,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 7915,
+    "views_youtube": 7927,
     "views_tiktok": 1
   }
 }
