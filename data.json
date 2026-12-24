@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 11:15:36 KST",
+  "last_updated": "2026-12-24 11:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -138,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 123,
+              "views": 164,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 11:00",
+              "fetched_at": "12-24 11:30",
               "stale": false
             },
             "tiktok": null
@@ -150,7 +150,7 @@
         {
           "slot": "11:30",
           "status": "pending",
-          "overdue": false,
+          "overdue": true,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -192,7 +192,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 123,
+      "views_youtube": 164,
       "views_tiktok": null
     },
     {
@@ -225,14 +225,14 @@
     "tiktok_total": 7,
     "done": 5,
     "total": 20,
-    "views_youtube": 960,
+    "views_youtube": 1001,
     "views_tiktok": 0
   },
   "next_slot": {
-    "channel": "Desi Scoop",
-    "time": "11:30",
+    "channel": "짧은 근황",
+    "time": "13:00",
     "date": "2026-12-24",
-    "in_minutes": 14
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -242,7 +242,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 7828,
+    "views_youtube": 7847,
     "views_tiktok": 1
   }
 }
