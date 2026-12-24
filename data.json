@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 11:30:37 KST",
+  "last_updated": "2026-12-24 11:45:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 832,
+              "views": 844,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 11:15",
+              "fetched_at": "12-24 11:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 11:15",
+              "fetched_at": "12-24 11:45",
               "stale": false
             }
           }
@@ -49,17 +49,17 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 5,
+              "views": 18,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 11:15",
+              "fetched_at": "12-24 11:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 11:15",
+              "fetched_at": "12-24 11:45",
               "stale": false
             }
           }
@@ -115,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 837,
+      "views_youtube": 862,
       "views_tiktok": 0
     },
     {
@@ -149,14 +149,24 @@
         },
         {
           "slot": "11:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in114",
+          "title": "MC Stan's Salman 'Joker' Post Fake?",
+          "youtube_url": "https://youtube.com/shorts/lCBiHSzOIVQ",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "08:00"
+          "published_at": "12:00",
+          "ist": "08:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-24 11:45",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "14:00",
@@ -219,20 +229,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 3,
+    "youtube_done": 4,
     "youtube_total": 13,
     "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 5,
+    "done": 6,
     "total": 20,
-    "views_youtube": 1001,
+    "views_youtube": 1026,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-24",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -242,7 +252,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 7847,
+    "views_youtube": 7859,
     "views_tiktok": 1
   }
 }
