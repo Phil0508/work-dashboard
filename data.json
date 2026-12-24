@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 15:15:38 KST",
+  "last_updated": "2026-12-24 15:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -92,13 +92,29 @@
         },
         {
           "slot": "15:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP387",
+          "title": "최태원, 노소영에 9,440억 판결 당일 전액 현금 지급 근황",
+          "youtube_url": "https://youtube.com/shorts/xD8G-sWIuPM",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722752197636656390",
+          "published_at": "15:30",
+          "stats": {
+            "youtube": {
+              "views": 1,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-24 15:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-24 15:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "17:00",
@@ -131,7 +147,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1403,
+      "views_youtube": 1404,
       "views_tiktok": 0
     },
     {
@@ -154,10 +170,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 187,
+              "views": 175,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 15:00",
+              "fetched_at": "12-24 15:30",
               "stale": false
             },
             "tiktok": null
@@ -196,10 +212,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 6,
+              "views": 8,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 15:00",
+              "fetched_at": "12-24 15:30",
               "stale": false
             },
             "tiktok": null
@@ -228,7 +244,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 361,
+      "views_youtube": 351,
       "views_tiktok": null
     },
     {
@@ -255,20 +271,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
-    "tiktok_done": 3,
+    "tiktok_done": 4,
     "tiktok_total": 7,
-    "done": 9,
+    "done": 11,
     "total": 20,
-    "views_youtube": 1764,
+    "views_youtube": 1755,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "17:00",
     "date": "2026-12-24",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -278,7 +294,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 7973,
+    "views_youtube": 8005,
     "views_tiktok": 1
   }
 }
