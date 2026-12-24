@@ -1,6 +1,6 @@
 {
   "today": "2026-12-24",
-  "last_updated": "2026-12-24 20:15:37 KST",
+  "last_updated": "2026-12-24 20:30:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -101,17 +101,17 @@
           "published_at": "15:30",
           "stats": {
             "youtube": {
-              "views": 1061,
+              "views": 1094,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             }
           }
@@ -127,30 +127,46 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 8,
+              "views": 4,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             }
           }
         },
         {
           "slot": "20:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP389",
+          "title": "가비, 크리스마스이브에 결혼·임신 동시 발표…예비신랑은 3세 연하 로브 근황",
+          "youtube_url": "https://youtube.com/shorts/pUoiwZ3fIi4",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722828048680209716",
+          "published_at": "20:30",
+          "stats": {
+            "youtube": {
+              "views": 8,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-24 20:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-24 20:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "22:00",
@@ -163,7 +179,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2901,
+      "views_youtube": 2938,
       "views_tiktok": 66
     },
     {
@@ -186,10 +202,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 210,
+              "views": 226,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             },
             "tiktok": null
@@ -228,10 +244,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 30,
+              "views": 74,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             },
             "tiktok": null
@@ -249,10 +265,10 @@
           "ist": "15:00",
           "stats": {
             "youtube": {
-              "views": 15,
+              "views": 167,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-24 20:00",
+              "fetched_at": "12-24 20:30",
               "stale": false
             },
             "tiktok": null
@@ -270,7 +286,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 489,
+      "views_youtube": 701,
       "views_tiktok": null
     },
     {
@@ -297,20 +313,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 9,
+    "youtube_done": 10,
     "youtube_total": 13,
-    "tiktok_done": 5,
+    "tiktok_done": 6,
     "tiktok_total": 7,
-    "done": 14,
+    "done": 16,
     "total": 20,
-    "views_youtube": 3390,
+    "views_youtube": 3639,
     "views_tiktok": 66
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "22:00",
     "date": "2026-12-24",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -320,7 +336,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8055,
+    "views_youtube": 8067,
     "views_tiktok": 1
   }
 }
