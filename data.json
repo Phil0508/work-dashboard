@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-24",
-  "last_updated": "2026-12-24 23:45:38 KST",
+  "today": "2026-12-25",
+  "last_updated": "2026-12-25 00:00:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,189 +14,77 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP384",
-          "title": "이재명·카리나 거론한 중앙대 학생총회, 항의 전화 빗발 근황",
-          "youtube_url": "https://youtube.com/shorts/8gRyMrTBcb4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722646417520495880",
-          "published_at": "08:30",
-          "stats": {
-            "youtube": {
-              "views": 1248,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP385",
-          "title": "아이유, '국밥 보내라' 댓글 폭주에 결국 인스타 댓글창 닫았다 근황",
-          "youtube_url": "https://youtube.com/shorts/HC4w86bDpRM",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722685101217221895",
-          "published_at": "11:00",
-          "stats": {
-            "youtube": {
-              "views": 510,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP386",
-          "title": "청담르엘, 배달 오토바이 막더니 로봇배달도 만장일치 부결 근황",
-          "youtube_url": "https://youtube.com/shorts/wm4Sc9ujbUI",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722720442439503124",
-          "published_at": "13:30",
-          "stats": {
-            "youtube": {
-              "views": 300,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 66,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP387",
-          "title": "최태원, 노소영에 9,440억 판결 당일 전액 현금 지급 근황",
-          "youtube_url": "https://youtube.com/shorts/xD8G-sWIuPM",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722752197636656390",
-          "published_at": "15:30",
-          "stats": {
-            "youtube": {
-              "views": 1125,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP388",
-          "title": "조석래 효성 명예회장, 서울대병원 의료진 살인 혐의 입건 근황",
-          "youtube_url": "https://youtube.com/shorts/OPDrYYGca0w",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722782629589765384",
-          "published_at": "17:30",
-          "stats": {
-            "youtube": {
-              "views": 20,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP389",
-          "title": "가비, 크리스마스이브에 결혼·임신 동시 발표…예비신랑은 3세 연하 로브 근황",
-          "youtube_url": "https://youtube.com/shorts/pUoiwZ3fIi4",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722828048680209716",
-          "published_at": "20:30",
-          "stats": {
-            "youtube": {
-              "views": 360,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP390",
-          "title": "조선팰리스 10만원 타르트, 공식 사진과 실사 차이 논란 근황",
-          "youtube_url": "https://youtube.com/shorts/qnAZyTJA3lI",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7722859347453250823",
-          "published_at": "22:30",
-          "stats": {
-            "youtube": {
-              "views": 72,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 3635,
-      "views_tiktok": 66
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -208,92 +96,52 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in113",
-          "title": "Gavaskar Was 'Dictator': Malhotra?",
-          "youtube_url": "https://youtube.com/shorts/xnWPAGHGV0A",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:00",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 236,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in114",
-          "title": "MC Stan's Salman 'Joker' Post Fake?",
-          "youtube_url": "https://youtube.com/shorts/lCBiHSzOIVQ",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:00",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 388,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in115",
-          "title": "SRK's King 'Epic Disaster'?",
-          "youtube_url": "https://youtube.com/shorts/dG_ZxRcg3Ok",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "14:30",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 96,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in116",
-          "title": "Alia Banned Ranbir Jokes? Fake!",
-          "youtube_url": "https://youtube.com/shorts/kU_TDtKBf4g",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "19:00",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 320,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-24 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -302,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 1040,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -316,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -329,30 +177,30 @@
     }
   ],
   "totals": {
-    "youtube_done": 11,
+    "youtube_done": 0,
     "youtube_total": 13,
-    "tiktok_done": 7,
+    "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 18,
+    "done": 0,
     "total": 20,
-    "views_youtube": 4675,
-    "views_tiktok": 66
+    "views_youtube": null,
+    "views_tiktok": null
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "01:30",
     "date": "2026-12-25",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "youtube_done": 12,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8098,
-    "views_tiktok": 1
+    "views_youtube": 4700,
+    "views_tiktok": 66
   }
 }
