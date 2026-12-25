@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 10:30:36 KST",
+  "last_updated": "2026-12-25 10:45:33 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,30 +23,46 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 634,
+              "views": 773,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 10:15",
+              "fetched_at": "12-25 10:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-25 10:15",
+              "fetched_at": "12-25 10:45",
               "stale": false
             }
           }
         },
         {
           "slot": "10:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP392",
+          "title": "최시원, '올해 가장 상징적인 사진'에 AI 워터마크 논란 근황",
+          "youtube_url": "https://youtube.com/shorts/OMxy7Jc7nkY",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587479135290604820",
+          "published_at": "11:00",
+          "stats": {
+            "youtube": {
+              "views": 0,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 10:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            }
+          }
         },
         {
           "slot": "13:00",
@@ -99,7 +115,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 634,
+      "views_youtube": 773,
       "views_tiktok": 0
     },
     {
@@ -122,10 +138,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 280,
+              "views": 255,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 10:15",
+              "fetched_at": "12-25 10:45",
               "stale": false
             },
             "tiktok": null
@@ -176,7 +192,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 280,
+      "views_youtube": 255,
       "views_tiktok": null
     },
     {
@@ -203,20 +219,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 2,
+    "youtube_done": 3,
     "youtube_total": 13,
-    "tiktok_done": 1,
+    "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 3,
+    "done": 5,
     "total": 20,
-    "views_youtube": 914,
+    "views_youtube": 1028,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "11:30",
     "date": "2026-12-25",
-    "in_minutes": 59
+    "in_minutes": 44
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -226,7 +242,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 8913,
+    "views_youtube": 9041,
     "views_tiktok": 66
   }
 }
