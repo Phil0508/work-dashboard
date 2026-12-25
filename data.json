@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 19:15:37 KST",
+  "last_updated": "2026-12-25 19:30:35 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -78,14 +78,14 @@
               "views": 291,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 19:00",
+              "fetched_at": "12-25 19:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-25 19:00",
+              "fetched_at": "12-25 19:30",
               "stale": false
             }
           }
@@ -127,10 +127,10 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 221,
+              "views": 260,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 19:00",
+              "fetched_at": "12-25 19:30",
               "stale": false
             },
             "tiktok": {
@@ -163,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 2453,
+      "views_youtube": 2492,
       "views_tiktok": 17
     },
     {
@@ -207,10 +207,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 152,
+              "views": 166,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 19:00",
+              "fetched_at": "12-25 19:30",
               "stale": false
             },
             "tiktok": null
@@ -228,10 +228,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 38,
+              "views": 218,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 19:00",
+              "fetched_at": "12-25 19:30",
               "stale": false
             },
             "tiktok": null
@@ -239,14 +239,24 @@
         },
         {
           "slot": "18:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in121",
+          "title": "Gambhir: 'Inside Kohli's Body'?",
+          "youtube_url": "https://youtube.com/shorts/bDfe7n659Ms",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "15:00"
+          "published_at": "19:00",
+          "ist": "15:00",
+          "stats": {
+            "youtube": {
+              "views": 1,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 19:30",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "23:30",
@@ -260,7 +270,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 540,
+      "views_youtube": 735,
       "views_tiktok": null
     },
     {
@@ -287,20 +297,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 8,
+    "youtube_done": 9,
     "youtube_total": 13,
     "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 13,
+    "done": 14,
     "total": 20,
-    "views_youtube": 2993,
+    "views_youtube": 3227,
     "views_tiktok": 17
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "20:00",
     "date": "2026-12-25",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -310,7 +320,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9565,
+    "views_youtube": 9572,
     "views_tiktok": 66
   }
 }
