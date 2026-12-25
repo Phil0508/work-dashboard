@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 15:30:39 KST",
+  "last_updated": "2026-12-25 15:45:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -23,17 +23,17 @@
           "published_at": "08:30",
           "stats": {
             "youtube": {
-              "views": 1076,
+              "views": 1092,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 15:15",
+              "fetched_at": "12-25 15:45",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-25 15:15",
+              "fetched_at": "12-25 15:45",
               "stale": false
             }
           }
@@ -49,10 +49,10 @@
           "published_at": "11:00",
           "stats": {
             "youtube": {
-              "views": 8,
+              "views": 1,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 15:15",
+              "fetched_at": "12-25 15:45",
               "stale": false
             },
             "tiktok": {
@@ -92,13 +92,29 @@
         },
         {
           "slot": "15:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP394",
+          "title": "임성한, 66세에 미니스커트 뒷모습 최초 공개…엄은향은 2주 만에 5.5kg 근황",
+          "youtube_url": "https://youtube.com/shorts/4ddYUSoeie8",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7723126932124011777",
+          "published_at": "15:30",
+          "stats": {
+            "youtube": {
+              "views": 4,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 15:45",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 2,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-25 15:45",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "17:00",
@@ -131,8 +147,8 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1308,
-      "views_tiktok": 0
+      "views_youtube": 1321,
+      "views_tiktok": 2
     },
     {
       "id": "desi",
@@ -154,10 +170,10 @@
           "ist": "22:00",
           "stats": {
             "youtube": {
-              "views": 311,
+              "views": 292,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 15:15",
+              "fetched_at": "12-25 15:45",
               "stale": false
             },
             "tiktok": null
@@ -228,7 +244,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 423,
+      "views_youtube": 404,
       "views_tiktok": null
     },
     {
@@ -255,20 +271,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 6,
+    "youtube_done": 7,
     "youtube_total": 13,
-    "tiktok_done": 3,
+    "tiktok_done": 4,
     "tiktok_total": 7,
-    "done": 9,
+    "done": 11,
     "total": 20,
-    "views_youtube": 1731,
-    "views_tiktok": 0
+    "views_youtube": 1725,
+    "views_tiktok": 2
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "17:00",
     "date": "2026-12-25",
-    "in_minutes": 89
+    "in_minutes": 74
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -278,7 +294,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9327,
+    "views_youtube": 9373,
     "views_tiktok": 66
   }
 }
