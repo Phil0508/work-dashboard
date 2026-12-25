@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-25",
-  "last_updated": "2026-12-25 23:45:44 KST",
+  "today": "2026-12-26",
+  "last_updated": "2026-12-26 00:00:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -14,189 +14,77 @@
       "slots": [
         {
           "slot": "08:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP391",
-          "title": "보아, 가요대전 뒤 새벽 스토리…'춤추는 내가 대견해' 근황",
-          "youtube_url": "https://youtube.com/shorts/8CnUTaEkO9A",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7723017420851383560",
-          "published_at": "08:30",
-          "stats": {
-            "youtube": {
-              "views": 1112,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "10:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP392",
-          "title": "최시원, '올해 가장 상징적인 사진'에 AI 워터마크 논란 근황",
-          "youtube_url": "https://youtube.com/shorts/OMxy7Jc7nkY",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587479135290604820",
-          "published_at": "11:00",
-          "stats": {
-            "youtube": {
-              "views": 48,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "13:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP393",
-          "title": "파친코, 시즌3 넷플릭스행까지 무산…시즌2로 끝난다 근황",
-          "youtube_url": "https://youtube.com/shorts/JidzlnEE170",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7723092669081111828",
-          "published_at": "13:30",
-          "stats": {
-            "youtube": {
-              "views": 400,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 0,
-              "likes": 0,
-              "comments": 0,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "15:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP394",
-          "title": "임성한, 66세에 미니스커트 뒷모습 최초 공개…엄은향은 2주 만에 5.5kg 근황",
-          "youtube_url": "https://youtube.com/shorts/4ddYUSoeie8",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7723126932124011777",
-          "published_at": "15:30",
-          "stats": {
-            "youtube": {
-              "views": 1119,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": 17,
-              "likes": 1,
-              "comments": 0,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "17:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP395",
-          "title": "허경환, 나고야 식당서 슈퍼스타 대접…'맞절만 최소 20번째' 근황",
-          "youtube_url": "https://youtube.com/shorts/JKZj3aguXx0",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587477748712418580",
-          "published_at": "17:30",
-          "stats": {
-            "youtube": {
-              "views": 1009,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "20:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP396",
-          "title": "권유리, '이번엔 선결제 왜 안 해' 악플에…'선처·합의 없다' 근황",
-          "youtube_url": "https://youtube.com/shorts/pqqoRTTPczk",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587477740524940565",
-          "published_at": "20:30",
-          "stats": {
-            "youtube": {
-              "views": 782,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         },
         {
           "slot": "22:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "EP397",
-          "title": "안유진, 가요대전 생방송 중 얼굴에 붉은 점…'레이저 테러' 의혹 근황",
-          "youtube_url": "https://youtube.com/shorts/quQMdVgDu8E",
-          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587500392095538440",
-          "published_at": "22:30",
-          "stats": {
-            "youtube": {
-              "views": 314,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            },
-            "tiktok": {
-              "views": null,
-              "likes": null,
-              "comments": null,
-              "fetched_at": null,
-              "stale": false
-            }
-          }
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
+          "tiktok_url": null,
+          "published_at": null
         }
       ],
-      "views_youtube": 4784,
-      "views_tiktok": 17
+      "views_youtube": null,
+      "views_tiktok": null
     },
     {
       "id": "desi",
@@ -208,92 +96,52 @@
       "slots": [
         {
           "slot": "01:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in118",
-          "title": "Kohli $50M PSL: 'Arrogance Karma'?",
-          "youtube_url": "https://youtube.com/shorts/2Byrz9Oo3fQ",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "02:00",
-          "ist": "22:00",
-          "stats": {
-            "youtube": {
-              "views": 378,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:45",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "22:00"
         },
         {
           "slot": "11:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in119",
-          "title": "SRK's King Cut By 17 Minutes?",
-          "youtube_url": "https://youtube.com/shorts/6wr3frkpB0w",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "12:00",
-          "ist": "08:00",
-          "stats": {
-            "youtube": {
-              "views": 214,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "08:00"
         },
         {
           "slot": "14:00",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in120",
-          "title": "Steyn: 'You Can't Do That' To IPL Ban?",
-          "youtube_url": "https://youtube.com/shorts/K6skPx61GxM",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "14:30",
-          "ist": "10:30",
-          "stats": {
-            "youtube": {
-              "views": 359,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "10:30"
         },
         {
           "slot": "18:30",
-          "status": "done",
+          "status": "pending",
           "overdue": false,
-          "episode": "in121",
-          "title": "Gambhir: 'Inside Kohli's Body'?",
-          "youtube_url": "https://youtube.com/shorts/bDfe7n659Ms",
+          "episode": null,
+          "title": null,
+          "youtube_url": null,
           "tiktok_url": null,
-          "published_at": "19:00",
-          "ist": "15:00",
-          "stats": {
-            "youtube": {
-              "views": 129,
-              "likes": null,
-              "comments": null,
-              "fetched_at": "12-25 23:30",
-              "stale": false
-            },
-            "tiktok": null
-          }
+          "published_at": null,
+          "ist": "15:00"
         },
         {
           "slot": "23:30",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -302,7 +150,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 1080,
+      "views_youtube": null,
       "views_tiktok": null
     },
     {
@@ -316,7 +164,7 @@
         {
           "slot": "08:00",
           "status": "pending",
-          "overdue": true,
+          "overdue": false,
           "episode": null,
           "title": null,
           "youtube_url": null,
@@ -329,30 +177,30 @@
     }
   ],
   "totals": {
-    "youtube_done": 11,
+    "youtube_done": 0,
     "youtube_total": 13,
-    "tiktok_done": 7,
+    "tiktok_done": 0,
     "tiktok_total": 7,
-    "done": 18,
+    "done": 0,
     "total": 20,
-    "views_youtube": 5864,
-    "views_tiktok": 17
+    "views_youtube": null,
+    "views_tiktok": null
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "01:30",
     "date": "2026-12-26",
-    "in_minutes": 104
+    "in_minutes": 89
   },
   "yesterday": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "youtube_done": 12,
     "youtube_total": 13,
     "tiktok_done": 7,
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9971,
-    "views_tiktok": 66
+    "views_youtube": 6169,
+    "views_tiktok": 17
   }
 }
