@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 13:15:39 KST",
+  "last_updated": "2026-12-25 13:30:38 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -66,13 +66,29 @@
         },
         {
           "slot": "13:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP393",
+          "title": "파친코, 시즌3 넷플릭스행까지 무산…시즌2로 끝난다 근황",
+          "youtube_url": "https://youtube.com/shorts/JidzlnEE170",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7723092669081111828",
+          "published_at": "13:30",
+          "stats": {
+            "youtube": {
+              "views": 12,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 13:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": 0,
+              "likes": 0,
+              "comments": 0,
+              "fetched_at": "12-25 13:30",
+              "stale": false
+            }
+          }
         },
         {
           "slot": "15:00",
@@ -115,7 +131,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 774,
+      "views_youtube": 786,
       "views_tiktok": 0
     },
     {
@@ -159,10 +175,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 16,
+              "views": 37,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 13:00",
+              "fetched_at": "12-25 13:30",
               "stale": false
             },
             "tiktok": null
@@ -202,7 +218,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 318,
+      "views_youtube": 339,
       "views_tiktok": null
     },
     {
@@ -229,20 +245,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 4,
+    "youtube_done": 5,
     "youtube_total": 13,
-    "tiktok_done": 2,
+    "tiktok_done": 3,
     "tiktok_total": 7,
-    "done": 6,
+    "done": 8,
     "total": 20,
-    "views_youtube": 1092,
+    "views_youtube": 1125,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "14:00",
     "date": "2026-12-25",
-    "in_minutes": 44
+    "in_minutes": 29
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -252,7 +268,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9100,
+    "views_youtube": 9165,
     "views_tiktok": 66
   }
 }
