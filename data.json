@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 17:16:14 KST",
+  "last_updated": "2026-12-25 17:30:37 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -75,17 +75,17 @@
           "published_at": "13:30",
           "stats": {
             "youtube": {
-              "views": 283,
+              "views": 300,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 17:00",
+              "fetched_at": "12-25 17:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-25 17:00",
+              "fetched_at": "12-25 17:30",
               "stale": false
             }
           }
@@ -118,13 +118,29 @@
         },
         {
           "slot": "17:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP395",
+          "title": "허경환, 나고야 식당서 슈퍼스타 대접…'맞절만 최소 20번째' 근황",
+          "youtube_url": "https://youtube.com/shorts/JKZj3aguXx0",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587477748712418580",
+          "published_at": "17:30",
+          "stats": {
+            "youtube": {
+              "views": 1,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 17:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            }
+          }
         },
         {
           "slot": "20:00",
@@ -147,7 +163,7 @@
           "published_at": null
         }
       ],
-      "views_youtube": 1817,
+      "views_youtube": 1835,
       "views_tiktok": 14
     },
     {
@@ -191,10 +207,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 117,
+              "views": 67,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 17:00",
+              "fetched_at": "12-25 17:30",
               "stale": false
             },
             "tiktok": null
@@ -212,10 +228,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 38,
+              "views": 16,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 17:00",
+              "fetched_at": "12-25 17:30",
               "stale": false
             },
             "tiktok": null
@@ -244,7 +260,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 482,
+      "views_youtube": 410,
       "views_tiktok": null
     },
     {
@@ -271,20 +287,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 7,
+    "youtube_done": 8,
     "youtube_total": 13,
-    "tiktok_done": 4,
+    "tiktok_done": 5,
     "tiktok_total": 7,
-    "done": 11,
+    "done": 13,
     "total": 20,
-    "views_youtube": 2299,
+    "views_youtube": 2245,
     "views_tiktok": 14
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "18:30",
     "date": "2026-12-25",
-    "in_minutes": 73
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -294,7 +310,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9366,
+    "views_youtube": 9417,
     "views_tiktok": 66
   }
 }
