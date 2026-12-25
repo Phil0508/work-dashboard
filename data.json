@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 22:15:36 KST",
+  "last_updated": "2026-12-25 22:30:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -78,14 +78,14 @@
               "views": 400,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 22:00",
+              "fetched_at": "12-25 22:30",
               "stale": false
             },
             "tiktok": {
               "views": 0,
               "likes": 0,
               "comments": 0,
-              "fetched_at": "12-25 22:00",
+              "fetched_at": "12-25 22:30",
               "stale": false
             }
           }
@@ -127,10 +127,10 @@
           "published_at": "17:30",
           "stats": {
             "youtube": {
-              "views": 721,
+              "views": 758,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 22:00",
+              "fetched_at": "12-25 22:30",
               "stale": false
             },
             "tiktok": {
@@ -170,16 +170,32 @@
         },
         {
           "slot": "22:00",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
-          "tiktok_url": null,
-          "published_at": null
+          "status": "done",
+          "overdue": false,
+          "episode": "EP397",
+          "title": "안유진, 가요대전 생방송 중 얼굴에 붉은 점…'레이저 테러' 의혹 근황",
+          "youtube_url": "https://youtube.com/shorts/quQMdVgDu8E",
+          "tiktok_url": "https://www.tiktok.com/@ullimgeukjang/video/7587500392095538440",
+          "published_at": "22:30",
+          "stats": {
+            "youtube": {
+              "views": 7,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 22:30",
+              "stale": false
+            },
+            "tiktok": {
+              "views": null,
+              "likes": null,
+              "comments": null,
+              "fetched_at": null,
+              "stale": false
+            }
+          }
         }
       ],
-      "views_youtube": 3057,
+      "views_youtube": 3101,
       "views_tiktok": 17
     },
     {
@@ -223,10 +239,10 @@
           "ist": "08:00",
           "stats": {
             "youtube": {
-              "views": 192,
+              "views": 193,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 22:00",
+              "fetched_at": "12-25 22:30",
               "stale": false
             },
             "tiktok": null
@@ -244,10 +260,10 @@
           "ist": "10:30",
           "stats": {
             "youtube": {
-              "views": 283,
+              "views": 322,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 22:00",
+              "fetched_at": "12-25 22:30",
               "stale": false
             },
             "tiktok": null
@@ -265,10 +281,10 @@
           "ist": "15:00",
           "stats": {
             "youtube": {
-              "views": 104,
+              "views": 124,
               "likes": null,
               "comments": null,
-              "fetched_at": "12-25 22:00",
+              "fetched_at": "12-25 22:30",
               "stale": false
             },
             "tiktok": null
@@ -286,7 +302,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 957,
+      "views_youtube": 1017,
       "views_tiktok": null
     },
     {
@@ -313,20 +329,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 10,
+    "youtube_done": 11,
     "youtube_total": 13,
-    "tiktok_done": 6,
+    "tiktok_done": 7,
     "tiktok_total": 7,
-    "done": 16,
+    "done": 18,
     "total": 20,
-    "views_youtube": 4014,
+    "views_youtube": 4118,
     "views_tiktok": 17
   },
   "next_slot": {
     "channel": "Desi Scoop",
     "time": "23:30",
     "date": "2026-12-25",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -336,7 +352,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9872,
+    "views_youtube": 9854,
     "views_tiktok": 66
   }
 }
