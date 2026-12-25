@@ -1,6 +1,6 @@
 {
   "today": "2026-12-25",
-  "last_updated": "2026-12-25 11:45:41 KST",
+  "last_updated": "2026-12-25 12:00:34 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -149,14 +149,24 @@
         },
         {
           "slot": "11:30",
-          "status": "pending",
-          "overdue": true,
-          "episode": null,
-          "title": null,
-          "youtube_url": null,
+          "status": "done",
+          "overdue": false,
+          "episode": "in119",
+          "title": "SRK's King Cut By 17 Minutes?",
+          "youtube_url": "https://youtube.com/shorts/6wr3frkpB0w",
           "tiktok_url": null,
-          "published_at": null,
-          "ist": "08:00"
+          "published_at": "12:00",
+          "ist": "08:00",
+          "stats": {
+            "youtube": {
+              "views": 1,
+              "likes": null,
+              "comments": null,
+              "fetched_at": "12-25 12:00",
+              "stale": false
+            },
+            "tiktok": null
+          }
         },
         {
           "slot": "14:00",
@@ -192,7 +202,7 @@
           "ist": "20:00"
         }
       ],
-      "views_youtube": 294,
+      "views_youtube": 295,
       "views_tiktok": null
     },
     {
@@ -219,20 +229,20 @@
     }
   ],
   "totals": {
-    "youtube_done": 3,
+    "youtube_done": 4,
     "youtube_total": 13,
     "tiktok_done": 2,
     "tiktok_total": 7,
-    "done": 5,
+    "done": 6,
     "total": 20,
-    "views_youtube": 1114,
+    "views_youtube": 1115,
     "views_tiktok": 0
   },
   "next_slot": {
     "channel": "짧은 근황",
     "time": "13:00",
     "date": "2026-12-25",
-    "in_minutes": 74
+    "in_minutes": 59
   },
   "yesterday": {
     "date": "2026-12-24",
@@ -242,7 +252,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9083,
+    "views_youtube": 9056,
     "views_tiktok": 66
   }
 }
