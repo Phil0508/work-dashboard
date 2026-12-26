@@ -1,6 +1,6 @@
 {
   "today": "2026-12-26",
-  "last_updated": "2026-12-26 14:00:35 KST",
+  "last_updated": "2026-12-26 14:15:36 KST",
   "generated_by": "refresh_data.py",
   "channels": [
     {
@@ -200,7 +200,7 @@
     "channel": "짧은 근황",
     "time": "15:00",
     "date": "2026-12-26",
-    "in_minutes": 59
+    "in_minutes": 44
   },
   "yesterday": {
     "date": "2026-12-25",
@@ -210,7 +210,7 @@
     "tiktok_total": 7,
     "done": 19,
     "total": 20,
-    "views_youtube": 9086,
+    "views_youtube": 9085,
     "views_tiktok": 17
   }
 }
